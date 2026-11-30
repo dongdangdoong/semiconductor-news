@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "title": "SK하이닉스, 2026년 말 오하이오 D램 팹 착공 목표",
+    "link": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
+    "short_link": "digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-ma...",
+    "summary": "SK하이닉스는 미국 투자 세금 인센티브를 활용하기 위해 2026년 말까지 오하이오주 뉴올버니 인텔 반도체 캠퍼스에 D램 팹 건설을 시작할 계획을 추진",
+    "published_ago": "5시간 전",
+    "published_at": "2026-11-30T10:19:28+00:00",
+    "published_raw": "Mon, 30 Nov 2026 10:19:28 GMT"
+  },
+  {
+    "title": "전자종이, 이리더 넘어 소매·교육·사무기기 시장 확대",
+    "link": "https://www.digitimes.com/news/a20261130PD220/e-paper-adoption-shipments-iot-market.html",
+    "short_link": "digitimes.com/news/a20261130PD220/e-paper-adoption-shipmen...",
+    "summary": "컬러 디스플레이 발전과 IoT 기기 채택 증가로 전자종이 시장이 이리더를 넘어 소매, 교육, 사무기기 분야로 확장되며 에너지 효율 및 시각적 편안함에 대한 수요가 상승",
+    "published_ago": "7시간 전",
+    "published_at": "2026-11-30T08:30:00+00:00",
+    "published_raw": "Mon, 30 Nov 2026 08:30:00 GMT"
+  },
+  {
+    "title": "구글, 텐서 프로세싱 유닛 10세대 HBM5 설계에 미디어텍 활용 가능성",
+    "link": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html",
+    "short_link": "digitimes.com/news/a20261130VL209/google-design-mediatek-h...",
+    "summary": "구글이 텐서 프로세싱 유닛 10세대에 탑재될 맞춤형 HBM5의 로직 베이스 다이 설계를 위해 미디어텍과 협력할 가능성이 제기되며, 이는 전통적인 메모리 제조업체 역할 변화를 시사",
+    "published_ago": "9시간 전",
+    "published_at": "2026-11-30T06:44:47+00:00",
+    "published_raw": "Mon, 30 Nov 2026 06:44:47 GMT"
+  },
+  {
+    "title": "캐논, 반도체 장비 수요 증가에 ArF 리소그래피 시장 재진입",
+    "link": "https://www.digitimes.com/news/a20261130PD205/canon-arf-equipment-semiconductors-demand.html",
+    "short_link": "digitimes.com/news/a20261130PD205/canon-arf-equipment-semi...",
+    "summary": "캐논이 AI 투자로 인한 반도체 수요 증가에 대응하여 12월 초 신형 FPA-6300AS6 시스템 주문 접수를 시작하며 ArF 반도체 리소그래피 시장에 재진입할 계획을 발표",
+    "published_ago": "11시간 전",
+    "published_at": "2026-11-30T04:43:56+00:00",
+    "published_raw": "Mon, 30 Nov 2026 04:43:56 GMT"
+  },
+  {
+    "title": "삼성전자, AI SSD 수요 예상치 상회",
+    "link": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
+    "short_link": "digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-...",
+    "summary": "삼성전자는 AI 데이터센터용 엔터프라이즈 SSD 수요가 예상을 크게 웃돌며 고용량 드라이브 수요를 견인하고 있다고 발표",
+    "published_ago": "11시간 전",
+    "published_at": "2026-11-30T04:33:43+00:00",
+    "published_raw": "Mon, 30 Nov 2026 04:33:43 GMT"
+  },
+  {
+    "title": "엔비디아, 동남아 AI 서버 공급 중단…中 GPU 우회 임대 경로 차단",
+    "link": "https://www.digitimes.com/news/a20261130VL206/nvidia-chips-asia-shipping-licensing.html",
+    "short_link": "digitimes.com/news/a20261130VL206/nvidia-chips-asia-shippi...",
+    "summary": "엔비디아가 서버 파트너들에게 말레이시아, 싱가포르, 태국, 인도네시아로의 AI 시스템 선적 중단을 지시하며 중국 개발자들의 엔비디아 GPU 우회 임대 경로를 차단하는 조치를 본격화",
+    "published_ago": "11시간 전",
+    "published_at": "2026-11-30T04:00:29+00:00",
+    "published_raw": "Mon, 30 Nov 2026 04:00:29 GMT"
+  }
+]
