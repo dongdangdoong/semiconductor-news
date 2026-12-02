@@ -1,5 +1,68 @@
 [
   {
+    "title": "'낸드 굴기' 매섭다…中 양쯔메모리, 삼전·닉스와 점유율 격차 더 좁혀",
+    "link": "https://www.newsis.com/view/NISX20261201_0003890887",
+    "short_link": "newsis.com/view/NISX20261201_0003890887",
+    "summary": "중국 양쯔메모리가 3분기 낸드플래시 시장에서 내수 기반 성장을 바탕으로 점유율을 확대하며 SK하이닉스와의 격차를 좁힌 것으로 확인",
+    "published_ago": "18시간 전",
+    "published_at": "2026-12-01T09:02:25+00:00",
+    "published_raw": "2026-12-01T09:02:25+00:00"
+  },
+  {
+    "title": "8746억 쏟는 SK하이닉스 '트리니티 팹'…소부장 양산 검증 돕는다",
+    "link": "https://www.newsis.com/view/NISX20261201_0003890705",
+    "short_link": "newsis.com/view/NISX20261201_0003890705",
+    "summary": "에스케이하이닉스가 협력사의 반도체 기술 검증 부담을 덜고 국내 생태계 경쟁력을 강화하기 위해 8746억 원을 투입해 트리니티 팹을 조성하고 양산 검증을 돕기로 지원",
+    "published_ago": "18시간 전",
+    "published_at": "2026-12-01T08:24:24+00:00",
+    "published_raw": "2026-12-01T08:24:24+00:00"
+  },
+  {
+    "title": "전남광주시·시군구, 반도체 조성·한파 대책 협력",
+    "link": "https://www.yna.co.kr/view/AKR20261201160400054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261201160400054",
+    "summary": "전남광주통합시와 27개 시군구가 부단체장 협력회의를 개최해 호남 반도체 클러스터 조성과 입주 기업 유치를 비롯한 겨울철 안전 대책 추진에 협력",
+    "published_ago": "19시간 전",
+    "published_at": "2026-12-01T08:00:36+00:00",
+    "published_raw": "2026-12-01T08:00:36+00:00"
+  },
+  {
+    "title": "반도체 핵심광물, 막혀선 안 된다",
+    "link": "https://www.etnews.com/20261201000401",
+    "short_link": "etnews.com/20261201000401",
+    "summary": "중국과 일본의 갈등으로 촉발된 핵심광물 공급망 위기가 국내 반도체 산업의 생산 차질로 이어지지 않도록 정부와 업계가 긴밀하게 공조하여 수입선 다변화와 대체 기술을 적극적으로 확보",
+    "published_ago": "19시간 전",
+    "published_at": "2026-12-01T08:00:00+00:00",
+    "published_raw": "2026-12-01T08:00:00+00:00"
+  },
+  {
+    "title": "美 수출규제 영향…EDA도 韓 반도체 생태계 안보 위협 부상",
+    "link": "https://www.etnews.com/20261201000323",
+    "short_link": "etnews.com/20261201000323",
+    "summary": "미국의 대중국 첨단 기술 수출통제 강화 기조 속에서 전자설계자동화 소프트웨어의 높은 해외 의존도가 한국 반도체 생태계의 심각한 안보 취약점이자 공급망 리스크로 부각",
+    "published_ago": "19시간 전",
+    "published_at": "2026-12-01T08:00:00+00:00",
+    "published_raw": "2026-12-01T08:00:00+00:00"
+  },
+  {
+    "title": "中 광물 수출 통제, 반도체 소부장 공급망 위기 현실",
+    "link": "https://www.etnews.com/20261201000361",
+    "short_link": "etnews.com/20261201000361",
+    "summary": "중국의 핵심 광물 수출 통제로 저마늄과 갈륨 등 주요 원재료 수급에 차질이 빚어지면서 글로벌 반도체 소부장 공급망 위기가 심화되고 있다는 분석",
+    "published_ago": "19시간 전",
+    "published_at": "2026-12-01T07:30:00+00:00",
+    "published_raw": "2026-12-01T07:30:00+00:00"
+  },
+  {
+    "title": "400단 낸드 넘어선 삼성전자…'온디바이스 AI' 정조준",
+    "link": "https://zdnet.co.kr/view/?no=20261201144809",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "삼성전자가 430단대 10세대 낸드를 차세대 온디바이스 AI용 스토리지인 z낸드에 적용하여 고부가 메모리 시장을 공략할 계획",
+    "published_ago": "20시간 전",
+    "published_at": "2026-12-01T06:52:10+00:00",
+    "published_raw": "2026-12-01T06:52:10+00:00"
+  },
+  {
     "title": "Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion",
     "link": "https://www.digitimes.com/news/a20261201PD227/sumitomo-chemical-photoresist-chips-materials-capacity.html",
     "short_link": "digitimes.com/news/a20261201PD227/sumitomo-chemical-photor...",
@@ -7,6 +70,24 @@
     "published_ago": "21분 전",
     "published_at": "2026-12-01T05:55:22+00:00",
     "published_raw": "Tue, 1 Dec 2026 05:55:22 GMT"
+  },
+  {
+    "title": "전남광주시, 반도체 투자 전담조직 신설…'1실 삼전·2실 닉스'",
+    "link": "https://www.yna.co.kr/view/AKR20261201124600054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261201124600054",
+    "summary": "전남광주통합특별시는 대규모 반도체 투자를 선언한 삼성전자와 SK하이닉스를 각각 전담하여 협력과 투자를 이행 지원하는 조직을 신설하기로 계획",
+    "published_ago": "21시간 전",
+    "published_at": "2026-12-01T05:29:48+00:00",
+    "published_raw": "2026-12-01T05:29:48+00:00"
+  },
+  {
+    "title": "전남광주시, '하수 재이용' 하루 30만t 반도체 산단에 공급",
+    "link": "https://www.yna.co.kr/view/AKR20261201110000054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261201110000054",
+    "summary": "전남광주통합특별시가 7천200억원을 투입해 2030년까지 하루 30만t의 하수 재이용수를 반도체 산업단지에 공급하기 위한 시설 구축을 추진",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-01T05:00:00+00:00",
+    "published_raw": "2026-12-01T05:00:00+00:00"
   },
   {
     "title": "이비덴, AI 기판 수요 대응 위해 2조 엔 규모 공장 확장 계획",
