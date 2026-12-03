@@ -1,10 +1,154 @@
 [
   {
+    "title": "삼성전자 '500단'·SK하이닉스 '375단'…'틈새' 공략하는 키옥시아 ISSCC서 격돌",
+    "link": "https://www.newsis.com/view/NISX20261201_0003890136",
+    "short_link": "newsis.com/view/NISX20261201_0003890136",
+    "summary": "삼성전자와 SK하이닉스에 맞서 원가 경쟁 대신 부가가치 높은 특수 낸드 제품을 통해 수익성을 방어하려는 키옥시아의 ISSCC 격돌 전략 발표",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-02T12:26:24+00:00",
+    "published_raw": "2026-12-02T12:26:24+00:00"
+  },
+  {
+    "title": "엔비디아·세레브라스 동맹…삼성전자·SK하이닉스 'HBM 독주'에 제동 걸리나",
+    "link": "https://www.newsis.com/view/NISX20261202_0003892145",
+    "short_link": "newsis.com/view/NISX20261202_0003892145",
+    "summary": "엔비디아가 우주 기반 데이터센터를 위한 인프라 출시를 발표하면서 삼성전자와 SK하이닉스의 고대역폭메모리 독주 체제에 제동이 걸릴지 주목",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-02T12:24:24+00:00",
+    "published_raw": "2026-12-02T12:24:24+00:00"
+  },
+  {
+    "title": "美 하원 \"젠슨 황, AI 반도체 중국 우회수출 사실상 시인\"",
+    "link": "https://zdnet.co.kr/view/?no=20261202194624",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "젠슨 황 엔비디아 최고경영자가 미 하원 비공개 브리핑에서 인공지능 반도체의 중국 우회수출 사실을 시인하면서 향후 대중국 수출통제 관련 논란이 확대될 전망",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-02T10:47:19+00:00",
+    "published_raw": "2026-12-02T10:47:19+00:00"
+  },
+  {
+    "title": "2027 테크 포럼서 4대 AI 랙 상호연결 프로토콜 주도권 경쟁",
+    "link": "https://www.digitimes.com/news/a20261202PD235/2027-chipmakers-data-center-digitimes-marvell.html",
+    "short_link": "digitimes.com/news/a20261202PD235/2027-chipmakers-data-cen...",
+    "summary": "디지타임스 포럼에서 엔비디아와 구글의 독점 표준 및 AMD와 OCP의 개방형 표준 등 네 가지 인공지능 랙 상호연결 프로토콜이 주도권을 두고 경쟁하는 국면인 것으로 분석",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-02T10:35:18+00:00",
+    "published_raw": "Wed, 2 Dec 2026 10:35:18 GMT"
+  },
+  {
+    "title": "SK하이닉스, 2027년 양산 목표로 PCIe 6.0 SSD 준비 착수",
+    "link": "https://www.digitimes.com/news/a20261202VL228/sk-hynix-pcie-2027-ssd-production.html",
+    "short_link": "digitimes.com/news/a20261202VL228/sk-hynix-pcie-2027-ssd-p...",
+    "summary": "SK하이닉스가 인공지능 스토리지 수요 증가에 대응하기 위해 2027년 하반기 양산을 목표로 차세대 PCIe 6.0 기업용 SSD 개발을 추진",
+    "published_ago": "17시간 전",
+    "published_at": "2026-12-02T09:45:00+00:00",
+    "published_raw": "Wed, 2 Dec 2026 09:45:00 GMT"
+  },
+  {
+    "title": "SK하이닉스 용인 클러스터 테스트 팹, 협력사 검증 기간 30% 단축 목표",
+    "link": "https://www.digitimes.com/news/a20261202VL223/testing-sk-hynix-supplier-fab-production.html",
+    "short_link": "digitimes.com/news/a20261202VL223/testing-sk-hynix-supplie...",
+    "summary": "SK하이닉스가 용인 반도체 클러스터에 8746억원을 투자해 구축하는 테스트 시설을 통해 협력사들의 신제품 양산 검증 소요 시간을 30% 이상 단축할 계획",
+    "published_ago": "17시간 전",
+    "published_at": "2026-12-02T09:25:18+00:00",
+    "published_raw": "Wed, 2 Dec 2026 09:25:18 GMT"
+  },
+  {
+    "title": "후지필름, 2027년 말까지 첨단 패키징 소재 양산 돌입 추진",
+    "link": "https://www.digitimes.com/news/a20261202PD230/fujifilm-advanced-packaging-plant-production-taiwan-2027.html",
+    "short_link": "digitimes.com/news/a20261202PD230/fujifilm-advanced-packag...",
+    "summary": "후지필름이 대만 신주에 신공장을 준공하고 첨단 반도체 공정 수요에 대응하기 위해 2027년 말까지 첨단 패키징 소재의 현지 양산과 생산 능력 확대를 본격화",
+    "published_ago": "17시간 전",
+    "published_at": "2026-12-02T09:12:18+00:00",
+    "published_raw": "Wed, 2 Dec 2026 09:12:18 GMT"
+  },
+  {
+    "title": "HBM 이어 이번엔 'AI 낸드' … 반도체 투톱 초격차 승부수",
+    "link": "https://www.mk.co.kr/news/business/12224226",
+    "short_link": "mk.co.kr/news/business/12224226",
+    "summary": "삼성전자와 SK하이닉스가 고대역폭메모리에 이어 인공지능에 특화된 차세대 낸드플래시 시장을 선점하기 위해 초격차 기술 개발에 본격화",
+    "published_ago": "18시간 전",
+    "published_at": "2026-12-02T08:35:36+00:00",
+    "published_raw": "2026-12-02T08:35:36+00:00"
+  },
+  {
+    "title": "엔비디아 \"메모리 더 필요, 기판은 장기 확보\"…韓 반도체 공급망 주목",
+    "link": "https://www.newsis.com/view/NISX20261202_0003892557",
+    "short_link": "newsis.com/view/NISX20261202_0003892557",
+    "summary": "엔비디아가 더 많은 메모리와 장기적인 기판 확보 방침을 밝힌 가운데 국내 반도체 공급망에 대한 시장의 관심이 집중",
+    "published_ago": "18시간 전",
+    "published_at": "2026-12-02T08:07:15+00:00",
+    "published_raw": "2026-12-02T08:07:15+00:00"
+  },
+  {
+    "title": "저스템 임영진 대표, 반도체 공정 기술 개발 공로로 산업포장 수훈",
+    "link": "https://www.mk.co.kr/news/business/12224087",
+    "short_link": "mk.co.kr/news/business/12224087",
+    "summary": "저스템의 임영진 대표가 반도체 습도 제어 및 정전기 제거 기술을 개발하여 제조 수율을 높이고 벤처산업 발전에 기여한 공로로 산업포장을 수훈한 사실을 발표",
+    "published_ago": "19시간 전",
+    "published_at": "2026-12-02T07:18:33+00:00",
+    "published_raw": "2026-12-02T07:18:33+00:00"
+  },
+  {
+    "title": "곽동신 회장, 한미반도체 주식 100억원 추가 매수 완료",
+    "link": "https://zdnet.co.kr/view/?no=20261202152635",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "한미반도체는 곽동신 회장이 사재로 100억원 규모의 주식을 추가 매수하여 책임경영과 기업가치 제고에 대한 의지를 강조",
+    "published_ago": "20시간 전",
+    "published_at": "2026-12-02T06:34:15+00:00",
+    "published_raw": "2026-12-02T06:34:15+00:00"
+  },
+  {
+    "title": "광주권 6개 시군, 호남 반도체 건설인력 주거대책 협력",
+    "link": "https://www.yna.co.kr/view/AKR20261202131400054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261202131400054",
+    "summary": "전남광주통합특별시와 광주권 6개 시·군이 호남 반도체 클러스터 건설인력의 유입에 따른 주거 수급 불균형을 예방하기 위해 인접 시·군의 주거 자원을 활용한 맞춤형 대책 마련을 본격화",
+    "published_ago": "20시간 전",
+    "published_at": "2026-12-02T06:07:58+00:00",
+    "published_raw": "2026-12-02T06:07:58+00:00"
+  },
+  {
+    "title": "OCI, SK실트론에 반도체용 폴리실리콘 8천억 규모 장기공급",
+    "link": "https://www.yna.co.kr/view/AKR20261202118700003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261202118700003",
+    "summary": "OCI는 SK실트론과 2029년부터 2034년까지 6년간 총 8천65억원 규모의 반도체용 폴리실리콘을 공급하는 장기계약을 체결하고 중장기 사업 안정성을 확보",
+    "published_ago": "21시간 전",
+    "published_at": "2026-12-02T05:26:54+00:00",
+    "published_raw": "2026-12-02T05:26:54+00:00"
+  },
+  {
+    "title": "백석대, 하나마이크론과 인공지능·반도체 전문인력 양성 협약",
+    "link": "https://www.yna.co.kr/view/AKR20261202119500063?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261202119500063",
+    "summary": "백석대는 하나마이크론과 인공지능 및 반도체 분야 전문인력 양성과 산업체 재직자 직무역량 강화를 위한 산학협력 체계를 구축하고 2027학년도 계약학과 개설을 추진",
+    "published_ago": "21시간 전",
+    "published_at": "2026-12-02T05:19:38+00:00",
+    "published_raw": "2026-12-02T05:19:38+00:00"
+  },
+  {
+    "title": "OCI, SK실트론에 반도체용 폴리실리콘 8065억원 공급",
+    "link": "https://zdnet.co.kr/view/?no=20261202140555",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "OCI가 SK실트론과 8065억원 규모의 반도체용 폴리실리콘 장기공급계약을 체결하고 2034년까지 제품을 공급하기로 발표",
+    "published_ago": "21시간 전",
+    "published_at": "2026-12-02T05:05:55+00:00",
+    "published_raw": "2026-12-02T05:05:55+00:00"
+  },
+  {
+    "title": "HBM 이은 '낸드 전쟁'…삼성 'zNAND-O' vs SK 'HBF' 격돌",
+    "link": "https://www.etnews.com/20261202000269",
+    "short_link": "etnews.com/20261202000269",
+    "summary": "삼성전자와 SK하이닉스가 각각 zNAND-O와 HBF를 전면에 내세우며 낸드플래시 기반 차세대 인공지능 메모리 시장을 겨냥한 포스트 HBM 전략을 발표",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-02T04:40:10+00:00",
+    "published_raw": "2026-12-02T04:40:10+00:00"
+  },
+  {
     "title": "호남반도체에 '정치적 운명' 건 대통령…지역은 '상생'으로 화답",
     "link": "https://www.yna.co.kr/view/AKR20261202049000054?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261202049000054",
-    "summary": "이재명 대통령이 호남권 반도체 산업 육성에 강한 의지를 표명한 가운데 전남광주와 무안군이 군공항 이전 합의를 이루며 지역 갈등을 극복하고 상생의 발전 전략을 추진",
-    "published_ago": "19분 전",
+    "summary": "이재명 대통령이 호남권 반도체 산업 육성에 정치적 운명을 걸겠다는 의지를 밝힌 가운데 전남광주와 무안군이 군공항 이전 합의를 이루며 상생의 발전 방안을 모색하고 전망",
+    "published_ago": "23시간 전",
     "published_at": "2026-12-02T02:59:00+00:00",
     "published_raw": "2026-12-02T02:59:00+00:00"
   },
