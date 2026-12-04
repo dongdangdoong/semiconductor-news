@@ -1,10 +1,73 @@
 [
   {
+    "title": "테크 포럼 2027: 엣지 AI 칩 경쟁은 시스템 주도권 싸움으로 전환",
+    "link": "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html",
+    "short_link": "digitimes.com/news/a20261202VL229/2027-industrial-processo...",
+    "summary": "데이터 센터를 넘어 엣지 시장을 공략하는 반도체 공급업체들의 AI 프로세서 개발 경쟁이 전통적인 경계를 넘어 시스템 주도권을 선점하기 위한 싸움으로 본격화",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-04T17:51:00+00:00",
+    "published_raw": "Fri, 4 Dec 2026 17:51:00 GMT"
+  },
+  {
+    "title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
+    "link": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
+    "short_link": "digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packa...",
+    "summary": "중국 최대 OSAT 기업 JCET가 첨단 패키징 컨퍼런스에서 AI 광연결을 위한 광전자 패키징 플랫폼 XDIPE를 공개하며 관련 기술 협력을 본격화",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-04T17:48:00+00:00",
+    "published_raw": "Fri, 4 Dec 2026 17:48:00 GMT"
+  },
+  {
+    "title": "SK하이닉스, 인공지능용 고대역폭 플래시 상용화 과제 직면",
+    "link": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html",
+    "short_link": "digitimes.com/news/a20261204PD208/sk-hynix-nand-developmen...",
+    "summary": "SK하이닉스가 AI 추론용 고대역폭 메모리 수요 대응을 위해 고대역폭 플래시 개발을 추진하고 있으나 기술적 한계로 상용화에 난항을 겪는 것으로 확인",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-04T16:47:00+00:00",
+    "published_raw": "Fri, 4 Dec 2026 16:47:00 GMT"
+  },
+  {
+    "title": "SK하이닉스, 美 60조 규모 낸드공장 접나…뉴욕주 \"트럼프 탓\"",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=04539526645675240&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "SK하이닉스의 미국 자회사 솔리다임이 수출 승인 지연과 시장 둔화로 뉴욕주에 추진하던 60조원 규모의 낸드플래시 공장 건설 계획을 백지화한 것으로 확인",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-04T14:40:44+00:00",
+    "published_raw": "2026-12-04T14:40:44+00:00"
+  },
+  {
+    "title": "SK하이닉스, 450억달러 뉴욕 낸드 반도체 공장 계획 철회…中 다롄 장비 반입 협상 난항",
+    "link": "https://www.dt.co.kr/article/12098966",
+    "short_link": "dt.co.kr/article/12098966",
+    "summary": "SK하이닉스의 미국 계열사 솔리다임이 450억달러를 투자해 뉴욕주에 낸드플래시 메모리 반도체 공장을 건설하려던 계획을 철회하고 중국 다롄 장비 반입 협상 난항을 겪은 사실이 확인",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-04T14:31:24+00:00",
+    "published_raw": "2026-12-04T14:31:24+00:00"
+  },
+  {
+    "title": "SK하이닉스, 450억달러 뉴욕 낸드 반도체 공장 계획 철회…中 다롄 장비 반입 협상 난항",
+    "link": "https://n.news.naver.com/mnews/ranking/article/029/0003062845?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/029/0003062845",
+    "summary": "SK하이닉스의 솔리다임이 450억달러를 들여 뉴욕에 낸드 공장을 짓려던 계획을 철회했으며 중국 다롄 공장의 장비 반입을 위한 미국과의 협상 난항이 영향을 미친 것으로 확인",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-04T14:31:24+00:00",
+    "published_raw": "2026-12-04T14:31:24+00:00"
+  },
+  {
+    "title": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
+    "link": "https://n.news.naver.com/mnews/ranking/article/214/0001540132?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/214/0001540132",
+    "summary": "SK하이닉스의 미국 손자회사 솔리다임이 뉴욕주에 약 59조 원을 투입해 추진하려던 낸드플래시 생산공장 건설 계획을 전면 철회하면서 투자 계획이 백지화될 전망",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-04T13:44:54+00:00",
+    "published_raw": "2026-12-04T13:44:54+00:00"
+  },
+  {
     "title": "공정 논란 속 학력 누락한 한준호 행안부 장관 후보자…'전문대' 졸업사진 찾았다",
     "link": "https://n.news.naver.com/mnews/ranking/article/629/0000558658?ntype=RANKING",
     "short_link": "n.news.naver.com/mnews/ranking/article/629/0000558658",
-    "summary": "한준호 행정안전부 장관 후보자의 인사청문요청안에서 원광보건전문대 졸업 이력이 누락되고 연세대 편입 시기가 오기된 사실이 확인되면서 공정성과 정직성 논란이 확산하고 있는 전망",
-    "published_ago": "1시간 전",
+    "summary": "한준호 행정안전부 장관 후보자가 인사청문요청안에 원광보건전문대 졸업 이력을 누락하고 연세대 편입 시기를 오기한 사실이 드러나면서 공정성과 정직성 논란이 확산하고 있는 전망",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-04T12:20:11+00:00",
     "published_raw": "2026-12-04T12:20:11+00:00"
   },
@@ -12,125 +75,89 @@
     "title": "트럼프 BAAJA법 서명…韓 전력·반도체 對美 투자 시계 빨라질까",
     "link": "https://www.newsis.com/view/NISX20261204_0003895446",
     "short_link": "newsis.com/view/NISX20261204_0003895446",
-    "summary": "도널드 트럼프 미국 대통령이 BAAJA법에 서명하면서 한국의 전력 및 반도체 분야 대미 투자가 더욱 빨라질 것으로 예상",
-    "published_ago": "3시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 BAAJA법에 서명하면서 한국의 전력 및 반도체 분야 대미 투자 시계가 빨라질 것으로 예상",
+    "published_ago": "11시간 전",
     "published_at": "2026-12-04T10:28:49+00:00",
     "published_raw": "2026-12-04T10:28:49+00:00"
   },
   {
-    "title": "\"AIDC 세액공제, 반도체 수준으로 높여야\"",
-    "link": "https://n.news.naver.com/mnews/article/092/0002448365",
-    "short_link": "n.news.naver.com/mnews/article/092/0002448365",
-    "summary": "국내 인공지능 데이터센터 투자를 활성화하기 위해 세액공제율을 반도체 수준으로 상향 조정해야 한다는 의견이 제기됨과 동시에 코로케이션 시설에 대한 세제 지원 확대가 강조",
-    "published_ago": "4시간 전",
-    "published_at": "2026-12-04T09:13:10+00:00",
-    "published_raw": "2026-12-04T09:13:10+00:00"
+    "title": "이석희 인텔 수석부사장 \"레티클 9배 AI 반도체 패키지 양산... 업계 유일\"",
+    "link": "https://n.news.naver.com/mnews/article/469/0000969609",
+    "short_link": "n.news.naver.com/mnews/article/469/0000969609",
+    "summary": "인텔이 레티클 9배 크기의 초대형 인공지능 반도체 패키지 양산을 업계 최초로 시작하며 차세대 기술 확보를 본격화",
+    "published_ago": "12시간 전",
+    "published_at": "2026-12-04T09:10:13+00:00",
+    "published_raw": "2026-12-04T09:10:13+00:00"
   },
   {
-    "title": "미국 대중국 AI 반도체 통제 강화에 중국 CSP 국산화 전환",
+    "title": "미국의 대중국 AI 반도체 통제 강화에 따른 국내산 칩 조달 가속화",
     "link": "https://www.digitimes.com/news/a20261204PD226/ai-chip-chips-alibaba-capacity.html",
     "short_link": "digitimes.com/news/a20261204PD226/ai-chip-chips-alibaba-ca...",
-    "summary": "미국 상무부가 발표한 첨단 반도체 원격 접속 통제 규칙 시행으로 중국 클라우드 서비스 제공업체들이 국산 칩 조달을 본격화",
-    "published_ago": "4시간 전",
+    "summary": "미국 상무부의 첨단 반도체 원격 접근 통제 규정 시행에 따라 중국 클라우드 서비스 제공업체와 인공지능 기업들이 자국산 칩 조달을 확대",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-04T08:55:52+00:00",
     "published_raw": "Fri, 4 Dec 2026 08:55:52 GMT"
   },
   {
-    "title": "키오시아, 일본 기타카미 낸드플래시 공장 인근 산업용지 추가 매입 추진",
+    "title": "키오시아, 일본 기타카미 낸드 플래시 공장 인근 산업용지 추가 매입 추진",
     "link": "https://www.digitimes.com/news/a20261204VL237/kioxia-nand-expansion-plant-manufacturing.html",
     "short_link": "digitimes.com/news/a20261204VL237/kioxia-nand-expansion-pl...",
-    "summary": "키오시아는 일본 기타카미에 위치한 낸드플래시 공장 인근의 15.3헥타르 규모 산업용지를 19억 엔을 투자해 매입하고 향후 공장 확장을 추진",
-    "published_ago": "5시간 전",
+    "summary": "키오시아가 향후 낸드 플래시 생산 능력을 확장하기 위해 일본 기타카미 공장 인근의 산업용지 15.3헥타르를 19억 엔에 매입하는 계획을 발표",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-04T08:45:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 08:45:00 GMT"
-  },
-  {
-    "title": "반도체에 새겨 넣은 DNA...저장·연산·암호화 칩 하나로",
-    "link": "https://n.news.naver.com/mnews/article/009/0005773557",
-    "short_link": "n.news.naver.com/mnews/article/009/0005773557",
-    "summary": "포스텍 연구진이 손톱 크기에 800만 개의 트랜지스터를 집적해 정보 저장과 연산 및 암호화를 하나의 반도체에서 수행할 수 있는 차세대 전자 DNA 유기반도체 기술을 개발",
-    "published_ago": "5시간 전",
-    "published_at": "2026-12-04T08:39:18+00:00",
-    "published_raw": "2026-12-04T08:39:18+00:00"
   },
   {
     "title": "中 YMTC 3분기 낸드 출하량 50%↑…eSSD 부진에 매출은 제자리",
     "link": "https://www.newsis.com/view/NISX20261204_0003896431",
     "short_link": "newsis.com/view/NISX20261204_0003896431",
-    "summary": "카운터포인트리서치에 따르면 올해 3분기 기준 중국 YMTC의 비트 출하량 점유율이 16퍼센트를 기록하며 3위에 오른 것으로 확인",
-    "published_ago": "5시간 전",
+    "summary": "카운터포인트리서치에 따르면 올해 3분기 기준 YMTC의 낸드 비트 출하량 점유율이 16퍼센트를 기록하며 글로벌 3위를 차지한 것으로 분석",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-04T08:32:24+00:00",
     "published_raw": "2026-12-04T08:32:24+00:00"
-  },
-  {
-    "title": "Ex-President Yoon gets reduced sentence of 23 years in appellate trial",
-    "link": "https://n.news.naver.com/mnews/ranking/article/044/0000293077?ntype=RANKING",
-    "short_link": "n.news.naver.com/mnews/ranking/article/044/0000293077",
-    "summary": "법원이 북한 무인기 침투 사건과 관련해 기소된 윤석열 전 대통령의 항소심에서 징역 23년을 선고한 가운데 이에 불복하여 상고할 계획",
-    "published_ago": "5시간 전",
-    "published_at": "2026-12-04T08:20:10+00:00",
-    "published_raw": "2026-12-04T08:20:10+00:00"
   },
   {
     "title": "삼성 협력사 원익아이피에스, 2027년 생산 능력 대부분 판매",
     "link": "https://www.digitimes.com/news/a20261204VL226/equipment-ips-2027-capacity-samsung.html",
     "short_link": "digitimes.com/news/a20261204VL226/equipment-ips-2027-capac...",
-    "summary": "메모리 반도체 제조사들의 신규 팹과 공정 투자가 확대되면서 삼성전자 협력사인 원익아이피에스가 2027년 생산 용량의 대부분에 대한 공급 계약을 체결한 것으로 확인",
-    "published_ago": "5시간 전",
+    "summary": "삼성전자 협력사인 반도체 장비 제조사 원익아이피에스가 메모리 반도체 기업들의 신규 팹 투자 확대로 2027년 생산 능력의 대부분을 차지하는 공급 계약을 체결한 것으로 확인",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-04T08:20:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 08:20:00 GMT"
   },
   {
-    "title": "인텔, HBM 3사 인증 마쳤다… ‘EMIB-T’로 AI 반도체 파운드리 침투 가속",
-    "link": "https://n.news.naver.com/mnews/article/366/0001209533",
-    "short_link": "n.news.naver.com/mnews/article/366/0001209533",
-    "summary": "인텔 파운드리가 삼성전자와 SK하이닉스 및 마이크론의 고대역폭메모리 인증을 모두 마치고 업계에서 유일하게 9배 크기의 인공지능 반도체 패키지 양산에 돌입하면서 시장 공략을 본격화",
-    "published_ago": "6시간 전",
-    "published_at": "2026-12-04T08:01:11+00:00",
-    "published_raw": "2026-12-04T08:01:11+00:00"
+    "title": "인텔, AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
+    "link": "https://www.etnews.com/20261204000307",
+    "short_link": "etnews.com/20261204000307",
+    "summary": "인텔은 인공지능 반도체 시장 대응을 위해 첨단 패키징 역량을 강화하고 내년에 차세대 EMIB-T 기술의 본격적인 대량 생산 전환을 추진",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-04T08:01:00+00:00",
+    "published_raw": "2026-12-04T08:01:00+00:00"
   },
   {
-    "title": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재”",
-    "link": "https://n.news.naver.com/mnews/hotissue/article/138/0002251078?type=series&cid=2000113",
-    "short_link": "n.news.naver.com/mnews/hotissue/article/138/0002251078",
-    "summary": "인텔 파운드리가 차세대 패키징 공정에 글로벌 메모리 3사의 고대역폭메모리 적용을 위한 인증을 모두 완료하고 양산 제품에 탑재할 계획",
-    "published_ago": "6시간 전",
-    "published_at": "2026-12-04T08:01:07+00:00",
-    "published_raw": "2026-12-04T08:01:07+00:00"
-  },
-  {
-    "title": "이석희 SK 전 사장, 인텔 첫 등판 \"9배 레티클 초거대 패키징 최초\"…EMIB-T 내년 양산 본격화",
-    "link": "https://n.news.naver.com/mnews/hotissue/article/138/0002251077?type=series&cid=2000113",
-    "short_link": "n.news.naver.com/mnews/hotissue/article/138/0002251077",
-    "summary": "인텔 파운드리가 인공지능 가속기 대형화에 대응하여 9배 레티클 크기의 초거대 패키징 초기 양산에 돌입하고 차세대 EMIB-T 제품의 내년 본격적인 양산을 추진",
-    "published_ago": "6시간 전",
-    "published_at": "2026-12-04T08:00:07+00:00",
-    "published_raw": "2026-12-04T08:00:07+00:00"
-  },
-  {
-    "title": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재”",
-    "link": "https://www.ddaily.co.kr/page/view/2026120412451302355",
-    "short_link": "ddaily.co.kr/page/view/2026120412451302355",
-    "summary": "인텔 파운드리가 차세대 패키징 공정에 삼성전자와 SK하이닉스 및 마이크론 등 메모리 3사의 고대역폭메모리 인증을 모두 완료하고 실제 양산 제품에 적용할 계획",
-    "published_ago": "6시간 전",
-    "published_at": "2026-12-04T08:00:00+00:00",
-    "published_raw": "2026-12-04T08:00:00+00:00"
+    "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
+    "link": "https://zdnet.co.kr/view/?no=20261204143035",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "인텔이 대면적 인공지능 반도체를 위한 최첨단 패키징 기술인 EMIB-T의 첫 고객사 설계를 마치고 메모리 3사와 고대역폭메모리 검증을 완료하여 내년 본격적인 양산을 추진",
+    "published_ago": "13시간 전",
+    "published_at": "2026-12-04T08:00:01+00:00",
+    "published_raw": "2026-12-04T08:00:01+00:00"
   },
   {
     "title": "이석희 SK 전 사장, 인텔 첫 등판 \"9배 레티클 초거대 패키징 최초\"…EMIB-T 내년 양산 본격화",
     "link": "https://www.ddaily.co.kr/page/view/2026120412420889949",
     "short_link": "ddaily.co.kr/page/view/2026120412420889949",
-    "summary": "인텔이 9배 레티클 크기의 초거대 패키징 제품 초기 양산에 돌입한 가운데 차세대 EMIB-T 기술의 내년 양산을 본격화할 계획",
-    "published_ago": "6시간 전",
+    "summary": "인텔은 9배 레티클 크기의 초거대 패키징 제품 초기 양산에 돌입하며 차세대 EMIB-T 기술의 내년 양산 본격화 계획을 발표",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-04T08:00:00+00:00",
     "published_raw": "2026-12-04T08:00:00+00:00"
   },
   {
-    "title": "이석희 인텔 부사장 \"메모리 3사 HBM 탑재 검증 완료\"…TSMC에 도전장",
-    "link": "https://n.news.naver.com/mnews/article/008/0005450976",
-    "short_link": "n.news.naver.com/mnews/article/008/0005450976",
-    "summary": "인텔이 첨단 패키징 기술인 EMIB-T를 활용해 글로벌 메모리 3사의 고대역폭메모리 탑재 검증을 완료하고 마이크로소프트의 자체 칩 생산을 지원하는 과정에서 협력을 확대",
-    "published_ago": "6시간 전",
+    "title": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재”",
+    "link": "https://www.ddaily.co.kr/page/view/2026120412451302355",
+    "short_link": "ddaily.co.kr/page/view/2026120412451302355",
+    "summary": "인텔이 9배 레티클 패키징 양산을 위해 삼성전자와 SK하이닉스 및 마이크론 등 메모리 3사의 고대역폭메모리 인증을 완료하고 실제 제품에 적용할 예정이라고 발표",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-04T08:00:00+00:00",
     "published_raw": "2026-12-04T08:00:00+00:00"
   },
@@ -138,8 +165,8 @@
     "title": "사피엔반도체, 제63회 무역의 날 '1000만불 수출의 탑' 수상",
     "link": "https://www.etnews.com/20261204000316",
     "short_link": "etnews.com/20261204000316",
-    "summary": "사피엔반도체가 제63회 무역의 날 기념식에서 1000만불 수출의 탑을 수상하고 해외 판로 개척과 수출 증대 공로로 국무총리 표창을 받으며 글로벌 시장 성과를 확인",
-    "published_ago": "6시간 전",
+    "summary": "사피엔반도체가 제63회 무역의 날 기념식에서 천만불 수출의 탑을 수상하고 해외 판로 개척 공로로 국무총리 표창까지 받으며 글로벌 시장에서의 성과를 대외적으로 확인",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-04T07:43:21+00:00",
     "published_raw": "2026-12-04T07:43:21+00:00"
   },
@@ -147,8 +174,8 @@
     "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
     "link": "https://zdnet.co.kr/view/?no=20261204153156",
     "short_link": "zdnet.co.kr/view",
-    "summary": "젠슨 황 엔비디아 최고경영자 관련 청문회 여파에도 불구하고 국내 AI 반도체 업계와의 기술 연동과 실무 협력 행보는 기존 흐름을 이어가며 차질 없이 지속",
-    "published_ago": "6시간 전",
+    "summary": "미국 연방 상원 청문회에서 엔비디아가 대중 우회 반입 논란으로 추궁을 받았으나 국내 팹리스와의 기술 연동과 온디바이스 AI 협력 행보는 기존 흐름을 유지",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-04T07:38:24+00:00",
     "published_raw": "2026-12-04T07:38:24+00:00"
   },
@@ -156,26 +183,26 @@
     "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OcDk3SkgxZVVjcWIzUnZTRGNjWUpQa2hnbUg5VHVFcXpIWG1PdnlpOVpNQ0JoN2lyTDI0dUZYazQ4dEtVZzhIWFhuRTJ1LWg1V25RQVFR?oc=5&hl=ko&gl=KR&ceid=KR:ko",
     "short_link": "news.google.com/rss/articles/CBMiVkFVX3lxTE9OcDk3SkgxZVVjc...",
-    "summary": "미 상원 청문회 출석과 엔비디아 조사 확대 등 미국의 AI 반도체 수출통제 강화 움직임에도 불구하고 한국 반도체 업계와의 긴밀한 협력 관계는 당분간 차질 없이 이어질 전망",
-    "published_ago": "6시간 전",
+    "summary": "젠슨 황 엔비디아 최고경영자의 미 상원 청문회 출석과 대미 AI 반도체 수출 통제 강화 여파에도 불구하고 국내 반도체 업계와의 협력 관계는 지속될 전망",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-04T07:38:24+00:00",
     "published_raw": "Fri, 04 Dec 2026 07:38:24 GMT"
   },
   {
-    "title": "일본 라피더스, 2027년 2나노 양산 목표 및 홋카이도 클러스터 구축",
+    "title": "일본 라피더스, 2027년 2나노 양산 목표로 홋카이도 클러스터 조성 가속",
     "link": "https://www.digitimes.com/news/a20261204PD216/rapidus-2nm-production-2027-development.html",
     "short_link": "digitimes.com/news/a20261204PD216/rapidus-2nm-production-2...",
-    "summary": "일본 라피더스가 2027년 2나노미터 공정 양산을 목표로 홋카이도 지역에 첨단 반도체 제조 생태계 클러스터를 구축하는 방침",
-    "published_ago": "6시간 전",
+    "summary": "일본의 라피더스가 2027년 2나노미터 공정 양산을 목표로 홋카이도 치토세 지역에 반도체 생산 클러스터를 본격적으로 구축하는 추진",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-04T07:33:14+00:00",
     "published_raw": "Fri, 4 Dec 2026 07:33:14 GMT"
   },
   {
-    "title": "샌디스크 CEO, SLC 낸드 전환이 낸드 공급 증가 둔화시킬 수 있어",
+    "title": "샌디스크 CEO, SLC 낸드 전환이 낸드 공급 증가 둔화시킬 것",
     "link": "https://www.digitimes.com/news/a20261204VL230/sandisk-nand-cloud-capacity-growth.html",
     "short_link": "digitimes.com/news/a20261204VL230/sandisk-nand-cloud-capac...",
-    "summary": "클라우드 기업들이 인공지능 추론 성능 향상을 위해 단일레벨셀 낸드 사용을 모색하면서 제조업체들의 생산 확대에도 전 세계 공급 증가세가 둔화될 가능성",
-    "published_ago": "6시간 전",
+    "summary": "클라우드 제공업체가 인공지능 추론 시스템의 속도 향상을 위해 단일레벨셀 낸드 플래시 사용을 모색하면서 낸드 비트 공급 증가가 제한될 것이라는 분석",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-04T07:27:03+00:00",
     "published_raw": "Fri, 4 Dec 2026 07:27:03 GMT"
   },
@@ -183,17 +210,17 @@
     "title": "Hyundai Motor opens Ulsan EV plant with 200,000-unit annual capacity",
     "link": "https://www.digitimes.com/news/a20261204PD201/hyundai-plant-capacity-production-manufacturing.html",
     "short_link": "digitimes.com/news/a20261204PD201/hyundai-plant-capacity-p...",
-    "summary": "현대자동차가 30년 만에 국내 신공장인 연산 20만 대 규모의 울산 전기차 전용 공장을 준공하고 제네시스 GV90 생산을 시작함에 따라 전동화 전략이 본격화",
-    "published_ago": "6시간 전",
+    "summary": "현대자동차가 30년 만에 국내 신공장인 연간 20만 대 규모의 울산 전기차 전용 공장을 준공하고 제네시스 GV90 생산에 착수함에 따라 본격화",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-04T06:59:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 06:59:00 GMT"
   },
   {
-    "title": "치토세와 삿포로가 추진하는 일본 라피두스 반도체 부흥",
+    "title": "라피더스의 일본 반도체 부활 주도 속 지토세와 삿포로의 역할 분담",
     "link": "https://www.digitimes.com/news/a20261203PD229/japan-fab-rapidus-industrial-manufacturing-talent.html",
     "short_link": "digitimes.com/news/a20261203PD229/japan-fab-rapidus-indust...",
-    "summary": "일본의 라피두스 반도체 부흥을 위해 치토세는 제조업을 담당하고 삿포로는 연구개발과 인재 양성에 집중하며 역할을 분담하는 추진",
-    "published_ago": "7시간 전",
+    "summary": "일본이 라피더스를 중심으로 국내 반도체 생태계 재건에 나선 가운데 지토세는 제조에 주력하고 삿포로는 연구개발과 인재 양성에 집중하는 역할 분담을 추진",
+    "published_ago": "15시간 전",
     "published_at": "2026-12-04T06:22:05+00:00",
     "published_raw": "Fri, 4 Dec 2026 06:22:05 GMT"
   },
@@ -201,243 +228,99 @@
     "title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
     "link": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html",
     "short_link": "digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-invest...",
-    "summary": "TSMC가 170억 달러 규모의 투자를 통해 일본 구마모토 제2공장의 공정 기술을 기존 6나노에서 3나노로 상향 조정하고 2028년 양산을 추진",
-    "published_ago": "8시간 전",
+    "summary": "TSMC가 일본 구마모토 제2공장의 공정 기술을 기존 6나노에서 3나노로 격상하고 투자를 170억 달러로 확대",
+    "published_ago": "16시간 전",
     "published_at": "2026-12-04T05:45:30+00:00",
     "published_raw": "Fri, 4 Dec 2026 05:45:30 GMT"
+  },
+  {
+    "title": "무기체계 속 반도체 국산화…법제처·방사청, 제도 정비 나서",
+    "link": "https://zdnet.co.kr/view/?no=20261204142852",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "법제처와 방위사업청이 다가오는 국방반도체 육성법 시행을 앞두고 기술 개발과 국산 제품 사용 확대를 뒷받침하기 위해 제도 정비와 현장 간담회를 추진",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-04T05:28:52+00:00",
+    "published_raw": "2026-12-04T05:28:52+00:00"
   },
   {
     "title": "전남광주시, 반도체 산단 추진 18개 '체크 리스트' 상시 점검",
     "link": "https://www.yna.co.kr/view/AKR20261204097700054?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261204097700054",
-    "summary": "전남광주통합특별시는 부지와 전력 및 용수 등 핵심 사항을 점검하기 위해 호남권 반도체 산업단지 조성사업 추진 상황 보고회를 열고 18개 분야별 체크 리스트를 상시 관리하기로 추진",
-    "published_ago": "9시간 전",
+    "summary": "전남광주통합특별시는 부지와 전력 및 용수 등 호남권 반도체 산업단지 조성사업의 핵심 기반을 점검하기 위해 18개 분야별 체크 리스트를 만들고 상시 관리 체계를 본격화",
+    "published_ago": "16시간 전",
     "published_at": "2026-12-04T05:06:54+00:00",
     "published_raw": "2026-12-04T05:06:54+00:00"
   },
   {
-    "title": "루멘텀 CEO, 마블과의 합병 계약이 50%의 가치 창출을 가져온다고 방어",
+    "title": "딥엑스, 국내 NPU 기업 최초 '수출의 탑' 수상",
+    "link": "https://www.etnews.com/20261204000197",
+    "short_link": "etnews.com/20261204000197",
+    "summary": "신경망처리장치 기업 딥엑스가 제63회 무역의 날 기념식에서 200만불 수출의 탑을 수상하며 직전 년도 대비 500퍼센트 이상 수출액이 증가",
+    "published_ago": "17시간 전",
+    "published_at": "2026-12-04T04:28:36+00:00",
+    "published_raw": "2026-12-04T04:28:36+00:00"
+  },
+  {
+    "title": "루멘텀 CEO, 마벨과의 인수합병 거래는 50% 이익 증가 효과라고 방어",
     "link": "https://www.digitimes.com/news/a20261204VL207/marvell-ceo-market-business-2028.html",
     "short_link": "digitimes.com/news/a20261204VL207/marvell-ceo-market-busin...",
-    "summary": "루멘텀 최고경영자가 마블 테크놀로지와의 기업 결합이 주당 순이익을 크게 높여주는 등 경영 계획을 초과 달성하고 있다고 설명하며 기존 합병 계약의 타당성을 거듭 강조",
-    "published_ago": "9시간 전",
+    "summary": "루멘텀의 마벨 테크놀로지 피인수 거래가 주당 순이익을 50% 이상 끌어올릴 것이라는 CEO의 설명과 함께 향후 인공지능 연결 분야에서의 시너지와 수익성 개선이 기대",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-04T04:18:31+00:00",
     "published_raw": "Fri, 4 Dec 2026 04:18:31 GMT"
   },
   {
-    "title": "ST마이크로일렉트로닉스, PIC애드밴스드 인수 합의",
+    "title": "ST마이크로일렉트로닉스, PIC애드밴스드 인수",
     "link": "https://www.digitimes.com/news/a20261204VL225/photonics-stmicroelectronics-portugal-manufacturing-silicon.html",
     "short_link": "digitimes.com/news/a20261204VL225/photonics-stmicroelectro...",
-    "summary": "에스티마이크로일렉트로닉스가 인공지능 인프라와 데이터센터용 광통신 포트폴리오를 강화하기 위해 포르투갈의 광자학 전문 기업인 피아이씨애드밴스드 인수를 추진",
-    "published_ago": "9시간 전",
+    "summary": "유럽 반도체 기업 ST마이크로일렉트로닉스가 인공지능 인프라와 데이터 센터를 위한 광통신 포트폴리오를 강화하기 위해 포르투갈의 광자학 전문기업 PIC애드밴스드를 인수하기로 협력",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-04T04:10:18+00:00",
     "published_raw": "Fri, 4 Dec 2026 04:10:18 GMT"
-  },
-  {
-    "title": "아마존웹서비스, 삼성전자·SK하이닉스와 차세대 HBM 공급 협상 진행",
-    "link": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
-    "short_link": "digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-...",
-    "summary": "아마존웹서비스가 인공지능 가속기 트레이니움4에 탑재될 HBM4와 HBM4E 등 차세대 고대역폭 메모리 공급을 위해 삼성전자 및 SK하이닉스와 협력",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-04T03:53:14+00:00",
-    "published_raw": "Fri, 4 Dec 2026 03:53:14 GMT"
-  },
-  {
-    "title": "대만 반도체 업계, 에이전틱 AI 도입 속도 세계 2위 기록",
-    "link": "https://www.digitimes.com/news/a20261204PD212/funding-taiwan-adoption-design-mediatek.html",
-    "short_link": "digitimes.com/news/a20261204PD212/funding-taiwan-adoption-...",
-    "summary": "TSMC 등의 투자를 받은 칩에이전츠의 발표에 따르면 대만 반도체 기업들의 에이전틱 AI 도입 속도가 미국에 이어 세계에서 두 번째로 빠른 것으로 확인",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-04T03:35:32+00:00",
-    "published_raw": "Fri, 4 Dec 2026 03:35:32 GMT"
-  },
-  {
-    "title": "Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub",
-    "link": "https://www.digitimes.com/news/a20261204VL216/renesas-plant-lcd-sharp-production.html",
-    "short_link": "digitimes.com/news/a20261204VL216/renesas-plant-lcd-sharp-...",
-    "summary": "르네사스일렉트로닉스가 AI 반도체 생산 거점을 확보하기 위해 샤프의 미에현 액정 공장을 약 700억 엔에 인수하여 관련 시설로 전환을 추진",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-04T03:30:00+00:00",
-    "published_raw": "Fri, 4 Dec 2026 03:30:00 GMT"
-  },
-  {
-    "title": "한국, 메모리 반도체 우위 지킬 시간 1~2년 남았다",
-    "link": "https://www.digitimes.com/news/a20261203PD244/dram-market-share-market-hbm-competitiveness.html",
-    "short_link": "digitimes.com/news/a20261203PD244/dram-market-share-market...",
-    "summary": "한국공학한림원 반도체 특별위원회는 D램과 HBM 등 메모리 반도체 분야에서 한국이 우위를 지킬 수 있는 골든타임이 1~2년 남았다고 분석",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-04T03:07:39+00:00",
-    "published_raw": "Fri, 4 Dec 2026 03:07:39 GMT"
   },
   {
     "title": "“삼성 반도체 핵심기술 유출 연루”…대륙아주 김대희 대표 구속",
     "link": "https://www.ddaily.co.kr/page/view/2026120411531801218",
     "short_link": "ddaily.co.kr/page/view/2026120411531801218",
-    "summary": "법무법인 대륙아주의 김대희 대표변호사가 삼성전자 자회사 세메스의 반도체 핵심기술 유출 사건에 연루된 혐의로 구속되면서 향후 수사와 재판을 통해 실제 가담 여부가 가려질 전망",
-    "published_ago": "11시간 전",
+    "summary": "삼성전자 자회사의 반도체 기술 유출 사건에 연루된 대륙아주 김대희 대표가 구속된 가운데 향후 재판에서 가담 여부가 가려질 전망",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-04T02:53:00+00:00",
     "published_raw": "2026-12-04T02:53:00+00:00"
-  },
-  {
-    "title": "인피니언, 2027년까지 전력 반도체 공급 부족 지속 경고",
-    "link": "https://www.digitimes.com/news/a20261203PD242/data-center-infineon-2027-revenue-demand.html",
-    "short_link": "digitimes.com/news/a20261203PD242/data-center-infineon-202...",
-    "summary": "인피니언 최고경영자는 인공지능 데이터센터 붐으로 발생한 전력 반도체의 수급 불균형과 공급 부족 현상이 2027년까지 지속될 것이라고 전망",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-04T02:52:54+00:00",
-    "published_raw": "Fri, 4 Dec 2026 02:52:54 GMT"
-  },
-  {
-    "title": "Commentary: Can Meta's Muse Charm escape the fate of the Rabbit R1 and Humane AI Pin",
-    "link": "https://www.digitimes.com/news/a20261204VL214/meta-hardware-ai-pin-apps.html",
-    "short_link": "digitimes.com/news/a20261204VL214/meta-hardware-ai-pin-app...",
-    "summary": "메타가 개인용 인공지능 비서를 탑재한 소형 컴패니언 기기인 뮤즈 참을 메타 랩 매장을 통해 한정 수량으로 출시하면서 성패에 대한 관심이 집중",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-04T02:45:00+00:00",
-    "published_raw": "Fri, 4 Dec 2026 02:45:00 GMT"
   },
   {
     "title": "AI 반도체 딥엑스, 200만달러 수출의 탑…전년보다 6배 성장",
     "link": "https://www.yna.co.kr/view/AKR20261204078000017?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261204078000017",
-    "summary": "인공지능 반도체 설계 기업 딥엑스가 제63회 무역의 날 기념식에서 200만달러 수출의 탑을 수상하며 전년 대비 6배 수준의 수출액 증가",
-    "published_ago": "11시간 전",
+    "summary": "인공지능 반도체 설계 기업 딥엑스가 제63회 무역의 날 기념식에서 200만달러 수출의 탑을 수상하며 전년 대비 6배 수준의 수출 성장을 기록해 본격화",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-04T02:36:42+00:00",
     "published_raw": "2026-12-04T02:36:42+00:00"
-  },
-  {
-    "title": "중국 AI 기업, 로보틱스 분야 체화된 지능 인력 채용 본격화",
-    "link": "https://www.digitimes.com/news/a20261204VL210/deepseek-moonshot-robot-hardware-talent.html",
-    "short_link": "digitimes.com/news/a20261204VL210/deepseek-moonshot-robot-...",
-    "summary": "미니맥스 등 중국의 주요 인공지능 기업들이 멀티모달 시스템 확장을 위해 체화된 지능 관련 인력 채용과 내부 이동을 추진",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-04T02:22:13+00:00",
-    "published_raw": "Fri, 4 Dec 2026 02:22:13 GMT"
-  },
-  {
-    "title": "대만 반도체 공급망, 피지컬 AI 상용화 앞두고 3대 시험대 직면",
-    "link": "https://www.digitimes.com/news/a20261204PD205/physical-ai-automotive-commercial-robotics-taiwan-supply-chain.html",
-    "short_link": "digitimes.com/news/a20261204PD205/physical-ai-automotive-c...",
-    "summary": "클라우드에서 피지컬 인공지능으로 전환되는 과정에서 대만 공급망이 유럽과 미국의 높은 지정학적 장벽과 아키텍처 변화 등 세 가지 주요 과제에 직면하면서 본격화",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-04T02:13:13+00:00",
-    "published_raw": "Fri, 4 Dec 2026 02:13:13 GMT"
-  },
-  {
-    "title": "Tech Forum 2027: Google TPU eyes 2029 crossover with Nvidia GPUs, backed by two factors",
-    "link": "https://www.digitimes.com/news/a20261202PD236/google-nvidia-tpu-digitimes-2027.html",
-    "short_link": "digitimes.com/news/a20261202PD236/google-nvidia-tpu-digiti...",
-    "summary": "인공지능 추론 수요 확대와 에너지 효율 개선 압박으로 인해 2029년경 구글의 텐서 처리 장치 시장이 엔비디아의 그래픽 처리 장치 시장을 추월할 가능성",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-04T01:55:42+00:00",
-    "published_raw": "Fri, 4 Dec 2026 01:55:42 GMT"
   },
   {
     "title": "〈10·끝〉멀티스케일인스트루먼트,수정 진동자 기반 반도체 인라인 나노계측 상용화 추진",
     "link": "https://www.etnews.com/20261204000123",
     "short_link": "etnews.com/20261204000123",
-    "summary": "멀티스케일인스트루먼트가 독자적인 수정 진동자 기술을 적용한 멀티헤드 원자현미경을 바탕으로 반도체 인라인 나노계측 장비 상용화와 양산 체제 구축에 투자",
-    "published_ago": "12시간 전",
+    "summary": "멀티스케일인스트루먼트는 수정 진동자 기술을 적용한 멀티헤드 원자현미경을 바탕으로 반도체 인라인 나노계측 장비 상용화와 양산 체제 구축을 추진",
+    "published_ago": "20시간 전",
     "published_at": "2026-12-04T01:53:12+00:00",
     "published_raw": "2026-12-04T01:53:12+00:00"
   },
   {
-    "title": "CXMT's US$135 million ASIC stake hints at AI chip ambitions",
-    "link": "https://www.digitimes.com/news/a20261204PD204/cxmt-asic-dram-chips-3d.html",
-    "short_link": "digitimes.com/news/a20261204PD204/cxmt-asic-dram-chips-3d....",
-    "summary": "중국 D램 제조사 CXMT가 현지 ASIC 설계사 지분 확보를 위해 1억3500만 달러 규모의 투자를 단행하며 인공지능 칩 시장 진출 가능성을 시사",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-04T01:52:25+00:00",
-    "published_raw": "Fri, 4 Dec 2026 01:52:25 GMT"
-  },
-  {
-    "title": "앤스로픽, 2027년 인도에 응용 AI 연구소 설립",
-    "link": "https://www.digitimes.com/news/a20261204VL203/anthropic-government-healthcare-2027.html",
-    "short_link": "digitimes.com/news/a20261204VL203/anthropic-government-hea...",
-    "summary": "앤스로픽이 2027년 초 인도에 응용 프런티어 인공지능 연구소를 신설하여 정부 기관 및 연구소와의 협력을 가속",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-04T01:30:59+00:00",
-    "published_raw": "Fri, 4 Dec 2026 01:30:59 GMT"
-  },
-  {
-    "title": "젠슨 황 엔비디아 최고경영자, 미국 상원 의회 밀수 연루 의혹 청문회 출석",
-    "link": "https://www.digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-huang-2025.html",
-    "short_link": "digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-...",
-    "summary": "젠슨 황 엔비디아 최고경영자가 상원 은행위원회 청문회에 출석해 자사 칩의 밀수 의혹을 해명했으나 여야 의원들로부터 신뢰성에 대한 강도 높은 추궁을 받으며 우려",
-    "published_ago": "14시간 전",
-    "published_at": "2026-12-03T23:53:27+00:00",
-    "published_raw": "Thu, 3 Dec 2026 23:53:27 GMT"
-  },
-  {
-    "title": "한·일 배터리 3사, AI 데이터센터용 전력 공급 확대 추진",
-    "link": "https://www.digitimes.com/news/a20261203PD224/data-production-capacity-panasonic-growth.html",
-    "short_link": "digitimes.com/news/a20261203PD224/data-production-capacity...",
-    "summary": "전기차 수요 성장세 둔화에 대응해 파나소닉과 삼성SDI 및 LG에너지솔루션 등 한일 배터리 기업들이 기존 생산 라인을 재편하고 AI 데이터센터용 고출력 백업 배터리 사업을 본격화",
-    "published_ago": "14시간 전",
-    "published_at": "2026-12-03T23:43:31+00:00",
-    "published_raw": "Thu, 3 Dec 2026 23:43:31 GMT"
-  },
-  {
-    "title": "MA-tek, 미·일 실적 급증 속 실리콘 포토닉스로 성장 엔진 전환",
-    "link": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html",
-    "short_link": "digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-...",
-    "summary": "반도체 분석 기업 MA-tek이 미국과 일본의 매출 급증에 힘입어 자원을 재배치하고 신기술 분야로 성장의 방향을 전환",
-    "published_ago": "14시간 전",
-    "published_at": "2026-12-03T23:39:54+00:00",
-    "published_raw": "Thu, 3 Dec 2026 23:39:54 GMT"
-  },
-  {
-    "title": "중국 핵심 광물 수출 통제로 반도체 장비 공급망 차질",
-    "link": "https://www.digitimes.com/news/a20261203PD233/equipment-supply-chain-materials-exports-component.html",
-    "short_link": "digitimes.com/news/a20261203PD233/equipment-supply-chain-m...",
-    "summary": "중국의 핵심 광물 수출 통제로 인해 일본 부품사들의 원료 부족이 발생하면서 한국 반도체 장비 제조사들의 부품 납기가 최대 4년까지 늘어나 공급망이 위기에 직면한 것으로 분석",
-    "published_ago": "14시간 전",
-    "published_at": "2026-12-03T23:37:22+00:00",
-    "published_raw": "Thu, 3 Dec 2026 23:37:22 GMT"
+    "title": "\"에이전트로 연산 성능 10배↑\"…트레이니엄4 내년 하반기 출시 예고",
+    "link": "https://www.ddaily.co.kr/page/view/2026120403501338701",
+    "short_link": "ddaily.co.kr/page/view/2026120403501338701",
+    "summary": "아마존웹서비스가 AI 에이전트를 활용해 전력 효율을 개선하고 연산 성능을 트레이니엄3의 10배로 높인 자체 AI 칩 트레이니엄4를 내년 하반기에 선보일 계획",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-03T23:41:00+00:00",
+    "published_raw": "2026-12-03T23:41:00+00:00"
   },
   {
     "title": "젠슨 황 엔비디아 CEO, 美 상원 청문회서 AI 칩 대중 밀반입 가능성 인정",
     "link": "https://www.ddaily.co.kr/page/view/2026120408232102964",
     "short_link": "ddaily.co.kr/page/view/2026120408232102964",
-    "summary": "젠슨 황 엔비디아 최고경영자가 미국 상원 청문회에 출석해 인공지능 칩의 대중국 우회 반입 가능성을 공식적으로 인정하며 공급망 통제 강화 대책을 발표",
-    "published_ago": "14시간 전",
+    "summary": "미국 상원 청문회에 출석한 젠슨 황 엔비디아 최고경영자가 인공지능 칩의 중국 우회 반입 가능성을 공식적으로 인정하며 공급망 통제를 강화하기 위한 대책을 발표",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-03T23:23:00+00:00",
     "published_raw": "2026-12-03T23:23:00+00:00"
-  },
-  {
-    "title": "3시간 청문회에도 엔비디아 반도체 우회수출 의혹 여전",
-    "link": "https://zdnet.co.kr/view/?no=20261204064222",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "미국 상원이 엔비디아 젠슨 황 CEO를 상대로 공개청문회를 개최했으나 메가스피드를 통한 반도체 우회수출 경로와 수출통제 절차 등 핵심 의혹이 여전히 해소되지 않았다는 분석",
-    "published_ago": "16시간 전",
-    "published_at": "2026-12-03T21:43:55+00:00",
-    "published_raw": "2026-12-03T21:43:55+00:00"
-  },
-  {
-    "title": "Taiwan's National Development Fund eyes NT$50 billion income from TSMC investment in 2027",
-    "link": "https://www.digitimes.com/news/a20261203PD237/tsmc-investment-2027-taiwan-industrial.html",
-    "short_link": "digitimes.com/news/a20261203PD237/tsmc-investment-2027-tai...",
-    "summary": "대만 국가발전기금은 TSMC의 최대 주주로서 2025년에 막대한 배당 수입을 거둔 데 이어 2027년에는 TSMC 투자를 통해 536억 대만달러 이상의 수입을 거둘 것으로 전망",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-03T18:53:00+00:00",
-    "published_raw": "Thu, 3 Dec 2026 18:53:00 GMT"
-  },
-  {
-    "title": "AI가 설계하는 AI 반도체…AWS '트레이니움' 최적화 속도",
-    "link": "https://zdnet.co.kr/view/?no=20261204033834",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "아마존웹서비스가 자체 인공지능 반도체 트레이니움 개발 과정에 인공지능 에이전트를 도입해 회로 최적화 작업을 단축하고 에너지 효율을 향상하는 방침",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-03T18:39:13+00:00",
-    "published_raw": "2026-12-03T18:39:13+00:00"
-  },
-  {
-    "title": "Tech Forum 2027: CXMT takes its server DRAM global",
-    "link": "https://www.digitimes.com/news/a20261203PD208/cxmt-dram-2027-demand-2026.html",
-    "short_link": "digitimes.com/news/a20261203PD208/cxmt-dram-2027-demand-20...",
-    "summary": "인공지능 수요 확대로 D램 공급이 부족해진 가운데 중국의 메모리 제조사 창신메모리가 해외 서버 제조사와 베트남 연계 고객사를 통해 서버용 D램 공급망을 국외로 확대",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-03T17:51:00+00:00",
-    "published_raw": "Thu, 3 Dec 2026 17:51:00 GMT"
   }
 ]
