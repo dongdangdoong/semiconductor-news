@@ -1,10 +1,55 @@
 [
   {
-    "title": "트럼프, TSMC 애리조나 착공식서 웨이저자 회장 칭찬하며 최대 투자 강조",
+    "title": "TSMC, 美 애리조나 착공식서 1000억달러 추가 투자 발표",
+    "link": "https://n.news.naver.com/mnews/ranking/article/293/0000094329?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/293/0000094329",
+    "summary": "세계 최대 파운드리 기업 TSMC가 미국 애리조나주 피닉스 반도체 생산단지 5단계 착공식에서 1000억달러를 추가로 투자하겠다고 발표",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-05T08:01:09+00:00",
+    "published_raw": "2026-12-05T08:01:09+00:00"
+  },
+  {
+    "title": "경기도, 판교 세 번째 무대는 반도체…일자리 옆 기숙사 조성",
+    "link": "https://www.etnews.com/20261205000075",
+    "short_link": "etnews.com/20261205000075",
+    "summary": "경기도가 성남금토 공공주택지구에 2조2705억원 규모의 제3판교 테크노밸리를 조성해 팹리스 중심의 반도체 설계 거점으로 육성할 계획",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-05T05:59:13+00:00",
+    "published_raw": "2026-12-05T05:59:13+00:00"
+  },
+  {
+    "title": "Advanced crystal materials become strategic assets as Taiwan academia targets TRL 4-7",
+    "link": "https://www.digitimes.com/news/a20261204PD203/crystal-growth-materials-academia-nstc-taiwan.html",
+    "short_link": "digitimes.com/news/a20261204PD203/crystal-growth-materials...",
+    "summary": "대만 국가과학기술위원회가 2027년 첨단 결정 소재 분야의 신규 프로젝트 제안을 공모하며 기술 성숙도 4에서 7단계를 목표로 한 응용 지향 연구를 추진",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-05T04:36:50+00:00",
+    "published_raw": "Sat, 5 Dec 2026 04:36:50 GMT"
+  },
+  {
+    "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+    "link": "https://n.news.naver.com/mnews/article/092/0002448407",
+    "short_link": "n.news.naver.com/mnews/article/092/0002448407",
+    "summary": "에스케이하이닉스의 솔리다임이 낸드플래시 업황 둔화와 미국 정부와의 협상 난항으로 인해 뉴욕주에 오십구조 원 규모로 추진하던 낸드 공장 건설 계획을 백지화한 것으로 확인",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-05T03:48:16+00:00",
+    "published_raw": "2026-12-05T03:48:16+00:00"
+  },
+  {
+    "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+    "link": "https://zdnet.co.kr/view/?no=20261205120307",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "에스케이하이닉스의 자회사 솔리다임이 낸드플래시 업황 둔화와 장비 반입 협상 난항으로 뉴욕주에 59조원을 투입하려던 신규 공장 건설 계획을 전면 철회함에 따른 투자",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-05T03:47:09+00:00",
+    "published_raw": "2026-12-05T03:47:09+00:00"
+  },
+  {
+    "title": "트럼프, TSMC 애리조나 착공식서 웨이저자 회장 칭찬",
     "link": "https://www.digitimes.com/news/a20261205VL201.html",
     "short_link": "digitimes.com/news/a20261205VL201.html",
-    "summary": "도널드 트럼프 미국 대통령이 TSMC 애리조나 공장 착공식에 참석해 웨이저자 회장을 치켜세우며 이번 사업이 미국 역사상 최대 규모의 산업 투자라고 강조",
-    "published_ago": "9분 전",
+    "summary": "도널드 트럼프 미국 대통령이 TSMC 애리조나 공장 착공식에 참석해 웨이저자 회장을 칭찬하며 미국 역사상 최대 규모의 산업 투자라고 평가",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-05T03:04:07+00:00",
     "published_raw": "Sat, 5 Dec 2026 03:04:07 GMT"
   },
@@ -12,8 +57,8 @@
     "title": "'고려대 선후배'가 이끄는 K메모리…삼전·닉스, 70·80년대생도 전진 배치",
     "link": "https://www.newsis.com/view/NISX20261204_0003896523",
     "short_link": "newsis.com/view/NISX20261204_0003896523",
-    "summary": "한국 메모리 반도체 산업을 이끄는 삼성전자와 SK하이닉스가 고려대 출신 선후배를 비롯한 70년대생과 80년대생 인재들을 주요 보직에 전진 배치하며 세대교체와 혁신을 가속",
-    "published_ago": "1시간 전",
+    "summary": "삼성전자와 SK하이닉스가 고려대 출신 선후배를 중심으로 70년대생과 80년대생 임원들을 대거 전진 배치하며 세대교체와 혁신을 본격화",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-05T02:00:00+00:00",
     "published_raw": "2026-12-05T02:00:00+00:00"
   },
@@ -39,8 +84,8 @@
     "title": "빅테크 자체 AI 칩 개발 경쟁에…고성능 MLCC, 내년 1분기도 \"없어서 못 판다\"",
     "link": "https://www.newsis.com/view/NISX20261204_0003895867",
     "short_link": "newsis.com/view/NISX20261204_0003895867",
-    "summary": "빅테크의 자체 인공지능 칩 개발 경쟁으로 인해 초부가가치 시장인 인공지능 서버용 고성능 적층세라믹콘덴서 제품이 내년 일분기까지 지속적인 공급 부족을 겪을 것으로 전망",
-    "published_ago": "3시간 전",
+    "summary": "빅테크 기업들의 자체 인공지능 칩 개발 경쟁이 치열해지면서 고성능 적층세라믹콘덴서 제품이 내년 1분기에도 공급 부족 현상을 지속할 것으로 전망",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-05T00:08:24+00:00",
     "published_raw": "2026-12-05T00:08:24+00:00"
   },
@@ -75,8 +120,8 @@
     "title": "AI·반도체 붐에 부산 특성화고 입학 경쟁률 '쑥쑥'",
     "link": "https://www.yna.co.kr/view/AKR20261204075100051?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261204075100051",
-    "summary": "인공지능과 반도체 붐의 영향으로 2027학년도 부산지역 특성화고 평균 경쟁률이 1.14대 1을 기록하며 지원자가 크게 증가",
-    "published_ago": "4시간 전",
+    "summary": "인공지능과 반도체 붐의 영향으로 부산지역 31개 특성화고의 평균 입학 경쟁률이 전년도 미달을 딛고 크게 증가",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-04T23:05:01+00:00",
     "published_raw": "2026-12-04T23:05:01+00:00"
   },
@@ -84,36 +129,45 @@
     "title": "대전 반도체거점연구소 청신호…'3대 메가' 연관성 강조 통했다",
     "link": "https://www.yna.co.kr/view/AKR20261204102400063?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261204102400063",
-    "summary": "대전시는 정부안에 없던 반도체 거점 연구소 타당성 조사 및 기본계획 수립비 5억원을 국회 심의 과정에서 반영시키며 국가반도체종합연구소 조성을 본격화",
-    "published_ago": "5시간 전",
+    "summary": "대전시는 반도체 거점 연구소 설립을 위한 타당성 조사 및 기본계획 수립비 오억 원을 국회 심의 과정에서 반영시키며 국가반도체종합연구소 조성을 본격화",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-04T22:00:09+00:00",
     "published_raw": "2026-12-04T22:00:09+00:00"
   },
   {
-    "title": "테크 포럼 2027: 엣지 AI 칩 경쟁과 시스템 주도권 확보",
+    "title": "테크 포럼 2027: 에지 AI 칩 경쟁, 시스템 주도권 싸움으로 전환",
     "link": "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html",
     "short_link": "digitimes.com/news/a20261202VL229/2027-industrial-processo...",
-    "summary": "데이터센터를 넘어 엣지 AI 분야로 진출하는 반도체 공급업체들의 경쟁이 단순한 프로세서 성능 개발을 넘어 시스템 전체의 주도권을 차지하기 위한 싸움으로 본격화",
-    "published_ago": "9시간 전",
+    "summary": "반도체 공급업체들이 데이터센터를 넘어 강력한 AI 프로세서 개발을 추진하면서 전통적인 산업 경계가 흐려지고 시스템 주도권을 차지하기 위한 경쟁이 본격화",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-04T17:51:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 17:51:00 GMT"
   },
   {
-    "title": "JCET, TSMC COUPE 대항마 XDIPE 공개 및 3.2T CPO 광엔진 출하",
+    "title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
     "link": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
     "short_link": "digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packa...",
-    "summary": "중국 최대 OSAT 기업인 JCET가 인공지능 광연결을 위한 광전자 패키징 플랫폼인 XDIPE를 공개하고 3.2T CPO 광엔진 출하를 발표",
-    "published_ago": "9시간 전",
+    "summary": "중국 최대 반도체 패키징 기업 JCET가 AI 광학 인터커넥트를 위한 첨단 포토닉스 일체화 패키징 플랫폼인 XDIPE를 선보이고 관련 기술 전략을 본격화",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-04T17:48:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 17:48:00 GMT"
   },
   {
-    "title": "SK하이닉스, 인공지능용 고대역폭플래시 개발 추진",
+    "title": "SK하이닉스, 인공지능용 고대역폭 플래시 상용화 과제 직면",
     "link": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html",
     "short_link": "digitimes.com/news/a20261204PD208/sk-hynix-nand-developmen...",
-    "summary": "에스케이하이닉스는 인공지능 연산을 위한 고대역폭플래시 개발에 속도를 내고 있으나 상용화를 위한 기술적 과제들이 남아있는 가속",
-    "published_ago": "10시간 전",
+    "summary": "SK하이닉스는 인공지능 추론용 고용량 메모리 수요에 대응하기 위해 고대역폭 플래시 개발을 추진하고 있으나 기술적 난제로 인해 상용화에 어려움을 겪고 있는 것으로 확인",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-04T16:47:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 16:47:00 GMT"
+  },
+  {
+    "title": "트럼프 \"TSMC, 텍사스에도 반도체 공장 하나 지을 듯\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vRG43TTNCeHFlSmpSTlo1NkF4TEdFRWNvOGJSUzNEQS1KNEtRcWQyeURtOEM3NkstdjYzYXZUcGc1YmlkM1kwbGJWNnRubEU1aE84bVluQkMyS2_SAWBBVV95cUxQSzczMmQ1cExtSlpXOHB6c2FIMFFPbHZmaC1KUGtIZGRpRzZDdHZQREZBUEx2aDNJcjlCdm1jSnEtbUZQbWRvdGpYVWkyR01mNGRxbmVsZlhSRDBlX0dsbW4?oc=5&hl=ko&gl=KR&ceid=KR:ko",
+    "short_link": "news.google.com/rss/articles/CBMiW0FVX3lxTE1vRG43TTNCeHFlS...",
+    "summary": "트럼프 미국 대통령이 TSMC 공장 기공식에서 애리조나에 이어 텍사스에도 추가 반도체 공장을 지을 것이라고 언급하며 미국 내 투자가 확대될 전망",
+    "published_ago": "20시간 전",
+    "published_at": "2026-12-04T15:35:03+00:00",
+    "published_raw": "Fri, 04 Dec 2026 15:35:03 GMT"
   }
 ]

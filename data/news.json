@@ -1,10 +1,55 @@
 [
   {
-    "title": "트럼프, TSMC 애리조나 착공식서 웨이저자 회장 칭찬하며 최대 투자 강조",
+    "title": "TSMC, 美 애리조나 착공식서 1000억달러 추가 투자 발표",
+    "link": "https://n.news.naver.com/mnews/ranking/article/293/0000094329?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/293/0000094329",
+    "summary": "세계 최대 파운드리 기업 TSMC가 미국 애리조나주 피닉스 반도체 생산단지 5단계 착공식에서 1000억달러를 추가로 투자하겠다고 발표",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-05T08:01:09+00:00",
+    "published_raw": "2026-12-05T08:01:09+00:00"
+  },
+  {
+    "title": "경기도, 판교 세 번째 무대는 반도체…일자리 옆 기숙사 조성",
+    "link": "https://www.etnews.com/20261205000075",
+    "short_link": "etnews.com/20261205000075",
+    "summary": "경기도가 성남금토 공공주택지구에 2조2705억원 규모의 제3판교 테크노밸리를 조성해 팹리스 중심의 반도체 설계 거점으로 육성할 계획",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-05T05:59:13+00:00",
+    "published_raw": "2026-12-05T05:59:13+00:00"
+  },
+  {
+    "title": "Advanced crystal materials become strategic assets as Taiwan academia targets TRL 4-7",
+    "link": "https://www.digitimes.com/news/a20261204PD203/crystal-growth-materials-academia-nstc-taiwan.html",
+    "short_link": "digitimes.com/news/a20261204PD203/crystal-growth-materials...",
+    "summary": "대만 국가과학기술위원회가 2027년 첨단 결정 소재 분야의 신규 프로젝트 제안을 공모하며 기술 성숙도 4에서 7단계를 목표로 한 응용 지향 연구를 추진",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-05T04:36:50+00:00",
+    "published_raw": "Sat, 5 Dec 2026 04:36:50 GMT"
+  },
+  {
+    "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+    "link": "https://n.news.naver.com/mnews/article/092/0002448407",
+    "short_link": "n.news.naver.com/mnews/article/092/0002448407",
+    "summary": "에스케이하이닉스의 솔리다임이 낸드플래시 업황 둔화와 미국 정부와의 협상 난항으로 인해 뉴욕주에 오십구조 원 규모로 추진하던 낸드 공장 건설 계획을 백지화한 것으로 확인",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-05T03:48:16+00:00",
+    "published_raw": "2026-12-05T03:48:16+00:00"
+  },
+  {
+    "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+    "link": "https://zdnet.co.kr/view/?no=20261205120307",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "에스케이하이닉스의 자회사 솔리다임이 낸드플래시 업황 둔화와 장비 반입 협상 난항으로 뉴욕주에 59조원을 투입하려던 신규 공장 건설 계획을 전면 철회함에 따른 투자",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-05T03:47:09+00:00",
+    "published_raw": "2026-12-05T03:47:09+00:00"
+  },
+  {
+    "title": "트럼프, TSMC 애리조나 착공식서 웨이저자 회장 칭찬",
     "link": "https://www.digitimes.com/news/a20261205VL201.html",
     "short_link": "digitimes.com/news/a20261205VL201.html",
-    "summary": "도널드 트럼프 미국 대통령이 TSMC 애리조나 공장 착공식에 참석해 웨이저자 회장을 치켜세우며 이번 사업이 미국 역사상 최대 규모의 산업 투자라고 강조",
-    "published_ago": "9분 전",
+    "summary": "도널드 트럼프 미국 대통령이 TSMC 애리조나 공장 착공식에 참석해 웨이저자 회장을 칭찬하며 미국 역사상 최대 규모의 산업 투자라고 평가",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-05T03:04:07+00:00",
     "published_raw": "Sat, 5 Dec 2026 03:04:07 GMT"
   },
@@ -12,71 +57,26 @@
     "title": "'고려대 선후배'가 이끄는 K메모리…삼전·닉스, 70·80년대생도 전진 배치",
     "link": "https://www.newsis.com/view/NISX20261204_0003896523",
     "short_link": "newsis.com/view/NISX20261204_0003896523",
-    "summary": "한국 메모리 반도체 산업을 이끄는 삼성전자와 SK하이닉스가 고려대 출신 선후배를 비롯한 70년대생과 80년대생 인재들을 주요 보직에 전진 배치하며 세대교체와 혁신을 가속",
-    "published_ago": "1시간 전",
+    "summary": "삼성전자와 SK하이닉스가 고려대 출신 선후배를 중심으로 70년대생과 80년대생 임원들을 대거 전진 배치하며 세대교체와 혁신을 본격화",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-05T02:00:00+00:00",
     "published_raw": "2026-12-05T02:00:00+00:00"
-  },
-  {
-    "title": "트럼프 “반도체 지배하는 자가 미래 지배”…TSMC 애리조나 1.4나노 공장 ‘첫 삽’",
-    "link": "https://n.news.naver.com/mnews/article/009/0005773706",
-    "short_link": "n.news.naver.com/mnews/article/009/0005773706",
-    "summary": "트럼프 미국 대통령이 TSMC의 애리조나 1.4나노 반도체 공장 기공식에 참석해 첨단산업 주도권 확보 의지를 드러내며 대미 투자가 3650억달러로 늘어날 것이라고 강조",
-    "published_ago": "2시간 전",
-    "published_at": "2026-12-05T01:09:06+00:00",
-    "published_raw": "2026-12-05T01:09:06+00:00"
-  },
-  {
-    "title": "트럼프 “TSMC, 텍사스에도 공장 하나 지을 것”",
-    "link": "https://n.news.naver.com/mnews/article/029/0003062851",
-    "short_link": "n.news.naver.com/mnews/article/029/0003062851",
-    "summary": "도널드 트럼프 미국 대통령이 대만 TSMC가 애리조나주에 이어 텍사스주에도 반도체 공장을 추가로 건설할 가능성을 언급하며 미국 내 생산 시설 확대 방침을 시사",
-    "published_ago": "3시간 전",
-    "published_at": "2026-12-05T00:15:48+00:00",
-    "published_raw": "2026-12-05T00:15:48+00:00"
   },
   {
     "title": "빅테크 자체 AI 칩 개발 경쟁에…고성능 MLCC, 내년 1분기도 \"없어서 못 판다\"",
     "link": "https://www.newsis.com/view/NISX20261204_0003895867",
     "short_link": "newsis.com/view/NISX20261204_0003895867",
-    "summary": "빅테크의 자체 인공지능 칩 개발 경쟁으로 인해 초부가가치 시장인 인공지능 서버용 고성능 적층세라믹콘덴서 제품이 내년 일분기까지 지속적인 공급 부족을 겪을 것으로 전망",
-    "published_ago": "3시간 전",
+    "summary": "빅테크 기업들의 자체 인공지능 칩 개발 경쟁이 치열해지면서 고성능 적층세라믹콘덴서 제품이 내년 1분기에도 공급 부족 현상을 지속할 것으로 전망",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-05T00:08:24+00:00",
     "published_raw": "2026-12-05T00:08:24+00:00"
-  },
-  {
-    "title": "“SK하이닉스, 美 뉴욕 60조 규모 낸드 공장 계획 접었다”",
-    "link": "https://n.news.naver.com/mnews/article/030/0003493506",
-    "short_link": "n.news.naver.com/mnews/article/030/0003493506",
-    "summary": "SK하이닉스의 미국 자회사 솔리다임이 뉴욕주에 추진하던 59조원 규모의 낸드플래시 공장 건설 계획을 철회한 것으로 알려지면서 향후 투자 전략에 대한 검토가 지속",
-    "published_ago": "3시간 전",
-    "published_at": "2026-12-04T23:37:09+00:00",
-    "published_raw": "2026-12-04T23:37:09+00:00"
-  },
-  {
-    "title": "“SK하이닉스, 美 뉴욕 60조 규모 낸드 공장 계획 접었다”",
-    "link": "https://www.etnews.com/20261205000039",
-    "short_link": "etnews.com/20261205000039",
-    "summary": "SK하이닉스의 미국 자회사 솔리다임이 시장 성장 둔화와 대중국 장비 수출 규제로 인해 뉴욕주에 추진하던 약 59조4000억원 규모의 낸드플래시 공장 건설 계획을 철회한 것으로 분석",
-    "published_ago": "3시간 전",
-    "published_at": "2026-12-04T23:36:16+00:00",
-    "published_raw": "2026-12-04T23:36:16+00:00"
-  },
-  {
-    "title": "트럼프와 미국 빅테크 TSMC 애리조나 공장 확장 행사 참석",
-    "link": "https://www.digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-chips-ceo.html",
-    "short_link": "digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-c...",
-    "summary": "도널드 트럼프 미국 대통령과 주요 기술 기업들이 첨단 반도체의 미국 내 생산을 목표로 진행되는 대만 TSMC의 애리조나 공장 확장 기념 행사에 참석한 사실을 확인",
-    "published_ago": "3시간 전",
-    "published_at": "2026-12-04T23:23:31+00:00",
-    "published_raw": "Fri, 4 Dec 2026 23:23:31 GMT"
   },
   {
     "title": "AI·반도체 붐에 부산 특성화고 입학 경쟁률 '쑥쑥'",
     "link": "https://www.yna.co.kr/view/AKR20261204075100051?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261204075100051",
-    "summary": "인공지능과 반도체 붐의 영향으로 2027학년도 부산지역 특성화고 평균 경쟁률이 1.14대 1을 기록하며 지원자가 크게 증가",
-    "published_ago": "4시간 전",
+    "summary": "인공지능과 반도체 붐의 영향으로 부산지역 31개 특성화고의 평균 입학 경쟁률이 전년도 미달을 딛고 크게 증가",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-04T23:05:01+00:00",
     "published_raw": "2026-12-04T23:05:01+00:00"
   },
@@ -84,207 +84,54 @@
     "title": "대전 반도체거점연구소 청신호…'3대 메가' 연관성 강조 통했다",
     "link": "https://www.yna.co.kr/view/AKR20261204102400063?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261204102400063",
-    "summary": "대전시는 정부안에 없던 반도체 거점 연구소 타당성 조사 및 기본계획 수립비 5억원을 국회 심의 과정에서 반영시키며 국가반도체종합연구소 조성을 본격화",
-    "published_ago": "5시간 전",
+    "summary": "대전시는 반도체 거점 연구소 설립을 위한 타당성 조사 및 기본계획 수립비 오억 원을 국회 심의 과정에서 반영시키며 국가반도체종합연구소 조성을 본격화",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-04T22:00:09+00:00",
     "published_raw": "2026-12-04T22:00:09+00:00"
   },
   {
-    "title": "테크 포럼 2027: 엣지 AI 칩 경쟁과 시스템 주도권 확보",
+    "title": "테크 포럼 2027: 에지 AI 칩 경쟁, 시스템 주도권 싸움으로 전환",
     "link": "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html",
     "short_link": "digitimes.com/news/a20261202VL229/2027-industrial-processo...",
-    "summary": "데이터센터를 넘어 엣지 AI 분야로 진출하는 반도체 공급업체들의 경쟁이 단순한 프로세서 성능 개발을 넘어 시스템 전체의 주도권을 차지하기 위한 싸움으로 본격화",
-    "published_ago": "9시간 전",
+    "summary": "반도체 공급업체들이 데이터센터를 넘어 강력한 AI 프로세서 개발을 추진하면서 전통적인 산업 경계가 흐려지고 시스템 주도권을 차지하기 위한 경쟁이 본격화",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-04T17:51:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 17:51:00 GMT"
   },
   {
-    "title": "JCET, TSMC COUPE 대항마 XDIPE 공개 및 3.2T CPO 광엔진 출하",
+    "title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
     "link": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
     "short_link": "digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packa...",
-    "summary": "중국 최대 OSAT 기업인 JCET가 인공지능 광연결을 위한 광전자 패키징 플랫폼인 XDIPE를 공개하고 3.2T CPO 광엔진 출하를 발표",
-    "published_ago": "9시간 전",
+    "summary": "중국 최대 반도체 패키징 기업 JCET가 AI 광학 인터커넥트를 위한 첨단 포토닉스 일체화 패키징 플랫폼인 XDIPE를 선보이고 관련 기술 전략을 본격화",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-04T17:48:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 17:48:00 GMT"
   },
   {
-    "title": "SK하이닉스, 인공지능용 고대역폭플래시 개발 추진",
+    "title": "SK하이닉스, 인공지능용 고대역폭 플래시 상용화 과제 직면",
     "link": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html",
     "short_link": "digitimes.com/news/a20261204PD208/sk-hynix-nand-developmen...",
-    "summary": "에스케이하이닉스는 인공지능 연산을 위한 고대역폭플래시 개발에 속도를 내고 있으나 상용화를 위한 기술적 과제들이 남아있는 가속",
-    "published_ago": "10시간 전",
+    "summary": "SK하이닉스는 인공지능 추론용 고용량 메모리 수요에 대응하기 위해 고대역폭 플래시 개발을 추진하고 있으나 기술적 난제로 인해 상용화에 어려움을 겪고 있는 것으로 확인",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-04T16:47:00+00:00",
     "published_raw": "Fri, 4 Dec 2026 16:47:00 GMT"
   },
   {
-    "title": "트럼프 BAAJA법 서명…韓 전력·반도체 對美 투자 시계 빨라질까",
-    "link": "https://www.newsis.com/view/NISX20261204_0003895446",
-    "short_link": "newsis.com/view/NISX20261204_0003895446",
-    "summary": "도널드 트럼프 미국 대통령이 BAAJA법에 서명하면서 한국의 전력 및 반도체 분야 대미 투자 시계가 한층 빨라질 것으로 전망",
-    "published_ago": "16시간 전",
-    "published_at": "2026-12-04T10:28:49+00:00",
-    "published_raw": "2026-12-04T10:28:49+00:00"
-  },
-  {
-    "title": "\"AIDC 세액공제, 반도체 수준으로 높여야\"",
-    "link": "https://zdnet.co.kr/view/?no=20261204172653",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "AI 데이터센터 투자를 유치하기 위해 세액공제율을 반도체 수준으로 높이고 지원을 확대할 필요성이 제기됨에 따라 관련 제도 정비가 추진",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-04T09:12:50+00:00",
-    "published_raw": "2026-12-04T09:12:50+00:00"
-  },
-  {
-    "title": "미국의 대중국 AI 칩 통제 강화에 따른 중국 CSP의 자국산 조달 확대",
-    "link": "https://www.digitimes.com/news/a20261204PD226/ai-chip-chips-alibaba-capacity.html",
-    "short_link": "digitimes.com/news/a20261204PD226/ai-chip-chips-alibaba-ca...",
-    "summary": "미국 상무부의 첨단 반도체 원격 접근 통제 규정 시행으로 인해 중국 클라우드 서비스 제공업체와 인공지능 기업들이 자국산 칩 조달을 적극적으로 늘리고 있는 추세 강화",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-04T08:55:52+00:00",
-    "published_raw": "Fri, 4 Dec 2026 08:55:52 GMT"
-  },
-  {
-    "title": "키오시아, 일본 기타카미 낸드 플래시 공장 인근 산업용지 매입",
-    "link": "https://www.digitimes.com/news/a20261204VL237/kioxia-nand-expansion-plant-manufacturing.html",
-    "short_link": "digitimes.com/news/a20261204VL237/kioxia-nand-expansion-pl...",
-    "summary": "일본의 메모리 반도체 기업 키오시아가 미래의 생산 시설 확장을 대비하기 위하여 기타카미 공장 인근의 산업용지를 매입하는 계획을 발표",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-04T08:45:00+00:00",
-    "published_raw": "Fri, 4 Dec 2026 08:45:00 GMT"
-  },
-  {
-    "title": "中 YMTC 3분기 낸드 출하량 50%↑…eSSD 부진에 매출은 제자리",
-    "link": "https://www.newsis.com/view/NISX20261204_0003896431",
-    "short_link": "newsis.com/view/NISX20261204_0003896431",
-    "summary": "중국 YMTC가 올해 3분기 비트 출하량 점유율 16퍼센트로 글로벌 3위를 기록했으나 eSSD 부진으로 매출은 제자리에 머문 것으로 분석",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-04T08:32:24+00:00",
-    "published_raw": "2026-12-04T08:32:24+00:00"
-  },
-  {
-    "title": "삼성 협력사 원익아이피에스, 2027년 생산 능 대부분 계약 확보",
-    "link": "https://www.digitimes.com/news/a20261204VL226/equipment-ips-2027-capacity-samsung.html",
-    "short_link": "digitimes.com/news/a20261204VL226/equipment-ips-2027-capac...",
-    "summary": "메모리 반도체 제조사들의 신규 팹 투자와 공정 고도화에 힘입어 국내 장비 기업 원익아이피에스가 2027년 생산 능력의 대부분에 해당하는 공급 계약을 선제적으로 확보",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-04T08:20:00+00:00",
-    "published_raw": "Fri, 4 Dec 2026 08:20:00 GMT"
-  },
-  {
-    "title": "인텔, HBM 3사 인증 마쳤다… ‘EMIB-T’로 AI 반도체 파운드리 침투 가속",
-    "link": "https://n.news.naver.com/mnews/article/366/0001209533",
-    "short_link": "n.news.naver.com/mnews/article/366/0001209533",
-    "summary": "인텔 파운드리가 삼성전자와 SK하이닉스 및 마이크론의 고대역폭메모리 인증을 모두 마치고 업계 유일의 9배 크기 인공지능 반도체 패키지 양산에 돌입해 시장 공략을 가속",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-04T08:01:11+00:00",
-    "published_raw": "2026-12-04T08:01:11+00:00"
-  },
-  {
-    "title": "인텔, AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
-    "link": "https://www.etnews.com/20261204000307",
-    "short_link": "etnews.com/20261204000307",
-    "summary": "인텔은 인공지능 반도체 시장의 핵심 경쟁력인 첨단 패키징 역량을 강화하기 위해 내년에 차세대 기술인 이엠아이비티의 대량 생산 전환을 추진",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-04T08:01:00+00:00",
-    "published_raw": "2026-12-04T08:01:00+00:00"
-  },
-  {
-    "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
-    "link": "https://zdnet.co.kr/view/?no=20261204143035",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "인텔이 대면적 인공지능 반도체를 위한 첨단 패키징 EMIB-T의 첫 설계 완료와 내년 양산 본격화 및 메모리 빅3와의 고대역폭메모리 검증을 발표",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-04T08:00:01+00:00",
-    "published_raw": "2026-12-04T08:00:01+00:00"
-  },
-  {
-    "title": "사피엔반도체, 제63회 무역의 날 '1000만불 수출의 탑' 수상",
-    "link": "https://www.etnews.com/20261204000316",
-    "short_link": "etnews.com/20261204000316",
-    "summary": "사피엔반도체가 제63회 무역의 날 기념식에서 1000만불 수출의 탑을 받았으며 글로벌 AI 글라스 시장에서의 기술 고도화 성과를 인정받은 것으로 확인",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-04T07:43:21+00:00",
-    "published_raw": "2026-12-04T07:43:21+00:00"
-  },
-  {
-    "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
-    "link": "https://zdnet.co.kr/view/?no=20261204153156",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "젠슨 황 엔비디아 최고경영자가 미국 상원 청문회에서 중국 우회 반입 논란으로 추궁을 받았으나 국내 AI 반도체 업계와의 기술 연동은 차질 없이 이어질 전망",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-04T07:38:24+00:00",
-    "published_raw": "2026-12-04T07:38:24+00:00"
-  },
-  {
-    "title": "일본 라피더스, 2027년 2나노 양산 목표 및 홋카이도 클러스터 조성 본격화",
-    "link": "https://www.digitimes.com/news/a20261204PD216/rapidus-2nm-production-2027-development.html",
-    "short_link": "digitimes.com/news/a20261204PD216/rapidus-2nm-production-2...",
-    "summary": "일본의 첨단 반도체 재건을 주도하는 라피더스가 2027년 2나노 공정 양산을 목표로 홋카이도 지토세 지역에 인프라와 협력 체계를 구축하며 클러스터 조성을 본격화",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-04T07:33:14+00:00",
-    "published_raw": "Fri, 4 Dec 2026 07:33:14 GMT"
-  },
-  {
-    "title": "샌디스크 CEO, SLC 낸드 전환이 낸드 공급 증가 둔화시킬 것",
-    "link": "https://www.digitimes.com/news/a20261204VL230/sandisk-nand-cloud-capacity-growth.html",
-    "short_link": "digitimes.com/news/a20261204VL230/sandisk-nand-cloud-capac...",
-    "summary": "클라우드 제공업체들이 인공지능 추론 시스템의 속도와 내구성을 향상하기 위해 단일레벨셀 낸드 플래시의 사용을 확대하면서 전 세계 낸드 비트 공급 증가율이 제한될 것이라는 관측",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-04T07:27:03+00:00",
-    "published_raw": "Fri, 4 Dec 2026 07:27:03 GMT"
-  },
-  {
-    "title": "Hyundai Motor opens Ulsan EV plant with 200,000-unit annual capacity",
-    "link": "https://www.digitimes.com/news/a20261204PD201/hyundai-plant-capacity-production-manufacturing.html",
-    "short_link": "digitimes.com/news/a20261204PD201/hyundai-plant-capacity-p...",
-    "summary": "현대자동차가 30년 만에 국내 신공장인 울산 전기차 전용 공장을 준공하고 연간 20만 대 규모의 생산 체제를 갖추며 본격화",
+    "title": "트럼프 \"TSMC, 텍사스에도 반도체 공장 하나 지을 듯\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vRG43TTNCeHFlSmpSTlo1NkF4TEdFRWNvOGJSUzNEQS1KNEtRcWQyeURtOEM3NkstdjYzYXZUcGc1YmlkM1kwbGJWNnRubEU1aE84bVluQkMyS2_SAWBBVV95cUxQSzczMmQ1cExtSlpXOHB6c2FIMFFPbHZmaC1KUGtIZGRpRzZDdHZQREZBUEx2aDNJcjlCdm1jSnEtbUZQbWRvdGpYVWkyR01mNGRxbmVsZlhSRDBlX0dsbW4?oc=5&hl=ko&gl=KR&ceid=KR:ko",
+    "short_link": "news.google.com/rss/articles/CBMiW0FVX3lxTE1vRG43TTNCeHFlS...",
+    "summary": "트럼프 미국 대통령이 TSMC 공장 기공식에서 애리조나에 이어 텍사스에도 추가 반도체 공장을 지을 것이라고 언급하며 미국 내 투자가 확대될 전망",
     "published_ago": "20시간 전",
-    "published_at": "2026-12-04T06:59:00+00:00",
-    "published_raw": "Fri, 4 Dec 2026 06:59:00 GMT"
+    "published_at": "2026-12-04T15:35:03+00:00",
+    "published_raw": "Fri, 04 Dec 2026 15:35:03 GMT"
   },
   {
-    "title": "라피더스 중심 일본 반도체 부활, 치토세 생산과 삿포로 연구개발 분담",
-    "link": "https://www.digitimes.com/news/a20261203PD229/japan-fab-rapidus-industrial-manufacturing-talent.html",
-    "short_link": "digitimes.com/news/a20261203PD229/japan-fab-rapidus-indust...",
-    "summary": "일본의 라피더스 중심 반도체 부활을 위해 치토세는 제조를 담당하고 삿포로는 연구개발과 인재 양성에 집중",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-04T06:22:05+00:00",
-    "published_raw": "Fri, 4 Dec 2026 06:22:05 GMT"
-  },
-  {
-    "title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
-    "link": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html",
-    "short_link": "digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-invest...",
-    "summary": "TSMC가 170억 달러의 투자를 통해 일본 구마모토 제2공장의 공정 기술을 기존 6나노에서 3나노 첨단 공정으로 업그레이드할 계획이라고 발표",
+    "title": "SK하이닉스, 450억달러 뉴욕 낸드 반도체 공장 계획 철회…中 다롄 장비 반입 협상 난항",
+    "link": "https://www.dt.co.kr/article/12098966",
+    "short_link": "dt.co.kr/article/12098966",
+    "summary": "SK하이닉스의 미국 계열사 솔리다임이 450억달러를 투자해 뉴욕주에 낸드플래시 공장을 건설하려던 계획을 철회하고 다롄 장비 반입 협상 난항으로 자금 조달에 차질을 빚은 사실을 확인",
     "published_ago": "21시간 전",
-    "published_at": "2026-12-04T05:45:30+00:00",
-    "published_raw": "Fri, 4 Dec 2026 05:45:30 GMT"
-  },
-  {
-    "title": "전남광주시, 반도체 산단 추진 18개 '체크 리스트' 상시 점검",
-    "link": "https://www.yna.co.kr/view/AKR20261204097700054?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261204097700054",
-    "summary": "전남광주통합 특별시가 반도체 산업단지 조성을 위해 부지와 전력 및 용수 등 핵심 사항이 포함된 18개 분야별 체크 리스트를 상시 점검하기로 추진",
-    "published_ago": "22시간 전",
-    "published_at": "2026-12-04T05:06:54+00:00",
-    "published_raw": "2026-12-04T05:06:54+00:00"
-  },
-  {
-    "title": "루멘텀 CEO, 마블과의 50% 인수 계약 옹호 및 레이저 팹 계획 달성 강조",
-    "link": "https://www.digitimes.com/news/a20261204VL207/marvell-ceo-market-business-2028.html",
-    "short_link": "digitimes.com/news/a20261204VL207/marvell-ceo-market-busin...",
-    "summary": "루멘텀 최고경영자가 마블 테크놀로지와 추진 중인 50퍼센트 가치 상승 효과가 기대되는 인수 계약을 적극 옹호하고 레이저 팹 가동이 계획을 상회하고 있음을 확인",
-    "published_ago": "22시간 전",
-    "published_at": "2026-12-04T04:18:31+00:00",
-    "published_raw": "Fri, 4 Dec 2026 04:18:31 GMT"
-  },
-  {
-    "title": "ST마이크로일렉트로닉스, PIC애드밴스드 인수 합의",
-    "link": "https://www.digitimes.com/news/a20261204VL225/photonics-stmicroelectronics-portugal-manufacturing-silicon.html",
-    "short_link": "digitimes.com/news/a20261204VL225/photonics-stmicroelectro...",
-    "summary": "유럽 반도체 기업 ST마이크로일렉트로닉스가 인공지능 인프라용 광통신 포트폴리오를 강화하기 위해 포르투갈의 광자학 기업 PIC애드밴스드를 인수하기로 발표",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-04T04:10:18+00:00",
-    "published_raw": "Fri, 4 Dec 2026 04:10:18 GMT"
+    "published_at": "2026-12-04T14:31:24+00:00",
+    "published_raw": "2026-12-04T14:31:24+00:00"
   }
 ]
