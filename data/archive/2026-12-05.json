@@ -21,8 +21,8 @@
     "title": "안성시·SK하이닉스, 반도체 방류수 '물길 변경' 추진…농업용수 취수도 개편",
     "link": "https://www.etnews.com/20261205000088",
     "short_link": "etnews.com/20261205000088",
-    "summary": "SK하이닉스가 용인 반도체클러스터 방류수로 인한 농업 및 환경 피해를 막기 위해 고삼저수지를 우회하여 하류로 배출하는 관로 공사와 한천 취수시설 개편을 추진",
-    "published_ago": "13시간 전",
+    "summary": "SK하이닉스가 용인 반도체클러스터 방류수가 고삼저수지로 유입되지 않도록 별도 우회관로를 통해 안성시 한천 하류로 배출하는 방안을 추진",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-05T07:20:33+00:00",
     "published_raw": "2026-12-05T07:20:33+00:00"
   },
@@ -30,19 +30,28 @@
     "title": "경기도, 판교 세 번째 무대는 반도체…일자리 옆 기숙사 조성",
     "link": "https://www.etnews.com/20261205000075",
     "short_link": "etnews.com/20261205000075",
-    "summary": "경기도가 2조2705억원 규모의 제3판교 테크노밸리를 시스템반도체 팹리스 중심의 설계 거점으로 육성하기 위해 1000호의 기숙사를 포함한 복합 단지를 조성할 계획",
-    "published_ago": "14시간 전",
+    "summary": "경기도가 2조2705억원을 투입해 성남금토 공공주택지구에 제3판교 테크노밸리를 조성하고 팹리스 중심의 반도체 설계 거점으로 육성할 계획",
+    "published_ago": "20시간 전",
     "published_at": "2026-12-05T05:59:13+00:00",
     "published_raw": "2026-12-05T05:59:13+00:00"
   },
   {
-    "title": "대만 학계, 첨단 결정 소재 분야 TRL 4-7 목표로 연구 추진",
+    "title": "대만 학계, 첨단 결정 소재 연구개발 및 기술 성숙도 TRL 4-7 목표 설정",
     "link": "https://www.digitimes.com/news/a20261204PD203/crystal-growth-materials-academia-nstc-taiwan.html",
     "short_link": "digitimes.com/news/a20261204PD203/crystal-growth-materials...",
-    "summary": "대만 국가과학기술위원회가 2027년 첨단 결정 소재 분야의 응용 지향형 연구를 대상으로 신규 프로젝트 제안을 요구하며 기술 성숙도 TRL 4에서 7단계를 목표로 본격화",
-    "published_ago": "16시간 전",
+    "summary": "대만 국가과학기술위원회는 양자 소재와 단결정 합성 등 기초과학 분야인 첨단 결정 소재 연구를 대상으로 2027년 신규 프로젝트 공모를 추진",
+    "published_ago": "21시간 전",
     "published_at": "2026-12-05T04:36:50+00:00",
     "published_raw": "Sat, 5 Dec 2026 04:36:50 GMT"
+  },
+  {
+    "title": "TSMC 애리조나 공장 기공식 보도자료에 젠슨 황 언급",
+    "link": "https://www.digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huang-nvidia-taiwan.html",
+    "short_link": "digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huan...",
+    "summary": "대만 TSMC가 애리조나 제5공장 기공식 보도자료를 통해 엔비디아의 젠슨 황 최고경영자를 주요 고객으로 언급하며 긴밀한 협력 관계를 확인",
+    "published_ago": "21시간 전",
+    "published_at": "2026-12-05T04:33:24+00:00",
+    "published_raw": "Sat, 5 Dec 2026 04:33:24 GMT"
   },
   {
     "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
@@ -63,11 +72,11 @@
     "published_raw": "2026-12-05T03:47:09+00:00"
   },
   {
-    "title": "트럼프, TSMC 애리조나 기공식서 위철가 칭찬",
+    "title": "트럼프, TSMC 애리조나 기공식서 위철가 칭찬 및 미국 반도체 역사상 최대 투자 강조",
     "link": "https://www.digitimes.com/news/a20261205VL201.html",
     "short_link": "digitimes.com/news/a20261205VL201.html",
-    "summary": "트럼프 미국 대통령이 TSMC의 애리조나 공장 기공식에 참석해 위철가 회장을 칭찬하며 이번 투자가 미국 역사상 최대 규모의 산업 투자라고 강조",
-    "published_ago": "17시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 TSMC 애리조나 기공식에 참석해 위철가 회장을 칭찬하고 대만이 미국 반도체 산업을 빼앗아 갔다는 기존의 비난을 반복하지 않으며 강조",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-05T03:04:07+00:00",
     "published_raw": "Sat, 5 Dec 2026 03:04:07 GMT"
   },
