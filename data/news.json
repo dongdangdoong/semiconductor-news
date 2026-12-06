@@ -1,73 +1,109 @@
 [
   {
+    "title": "삼성전자 차세대 낸드 '원가 절감형' 패키징…실리콘 인터포저 빼고 '오가닉 기판' 승부수",
+    "link": "https://n.news.naver.com/mnews/article/030/0003493745",
+    "short_link": "n.news.naver.com/mnews/article/030/0003493745",
+    "summary": "삼성전자가 온디바이스 인공지능용 차세대 z낸드에 오가닉 기판을 채택하여 메모리 원가를 낮추는 전략을 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-06T08:01:15+00:00",
+    "published_raw": "2026-12-06T08:01:15+00:00"
+  },
+  {
+    "title": "삼성전자 차세대 낸드 '원가 절감형' 패키징…실리콘 인터포저 빼고 '오가닉 기판' 승부수",
+    "link": "https://www.etnews.com/20261204000207",
+    "short_link": "etnews.com/20261204000207",
+    "summary": "삼성전자가 가격 경쟁력을 확보하기 위해 온디바이스 인공지능용 차세대 고대역폭 플래시 메모리 신제품에 실리콘 인터포저 대신 유기 기판을 채택하고 2029년 상용화를 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "published_raw": "2026-12-06T08:00:00+00:00"
+  },
+  {
+    "title": "호주 계열사 거쳐 영풍 의결권 봉쇄…공정위 판단 주목",
+    "link": "https://www.etnews.com/20261204000232",
+    "short_link": "etnews.com/20261204000232",
+    "summary": "고려아연이 호주 계열사를 거쳐 영풍의 의결권을 제한한 순환출자 논란과 관련해 공정거래위원회의 탈법행위 해당 여부 판단에 업계의 이목이 집중",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "published_raw": "2026-12-06T08:00:00+00:00"
+  },
+  {
+    "title": "바로AI, 수냉식 GPU 서버 특허로 'AI 인프라 풀스택' 키운다",
+    "link": "https://www.etnews.com/20261203000373",
+    "short_link": "etnews.com/20261203000373",
+    "summary": "바로에이아이가 자체 개발한 수랭식 특허 기술을 적용한 GPU 서버 포세이돈을 필두로 클라우드와 모듈형 컴퓨팅센터까지 사업 영역을 넓히며 AI 인프라 풀스택 구축을 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "published_raw": "2026-12-06T08:00:00+00:00"
+  },
+  {
+    "title": "미국 수출통제의 역설…한국 낸드 증설 제동걸린 사이 중국 ‘맹추격’",
+    "link": "https://n.news.naver.com/mnews/article/032/0003487258",
+    "short_link": "n.news.naver.com/mnews/article/032/0003487258",
+    "summary": "미국의 대중국 반도체 수출통제로 한국의 신규 낸드 투자에 제동이 걸린 사이 중국 양쯔메모리가 정부 지원을 바탕으로 출하량과 점유율을 크게 높이며 위협적인 추격을 지속",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-06T07:47:01+00:00",
+    "published_raw": "2026-12-06T07:47:01+00:00"
+  },
+  {
+    "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
+    "link": "https://n.news.naver.com/mnews/article/030/0003493731",
+    "short_link": "n.news.naver.com/mnews/article/030/0003493731",
+    "summary": "삼성전자와 SK하이닉스가 AI 열풍에 따른 범용 메모리 기판의 공급 부족을 해결하기 위해 가격을 연이어 인상하면서 국내 주요 기판 업체들의 실적이 크게 개선",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-06T07:01:20+00:00",
+    "published_raw": "2026-12-06T07:01:20+00:00"
+  },
+  {
+    "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
+    "link": "https://www.etnews.com/20261204000269",
+    "short_link": "etnews.com/20261204000269",
+    "summary": "삼성전자와 SK하이닉스가 범용 D램 패키지 기판 가격을 추가로 인상하면서 인공지능 호황에 따른 온기가 국내 기판 업체들의 실적 개선으로 이어지고 있는 전망",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-06T07:00:00+00:00",
+    "published_raw": "2026-12-06T07:00:00+00:00"
+  },
+  {
+    "title": "반도체 곳간으로 미래 저축…성수석 이천시장, '1조9450억 기금' 조성 추진",
+    "link": "https://www.etnews.com/20261206000066",
+    "short_link": "etnews.com/20261206000066",
+    "summary": "경기 이천시는 반도체 경기 변동에 대비하고 세입 감소에 대응하기 위하여 1조9450억원의 통합재정안정화기금을 조성하는 방침",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-06T03:19:14+00:00",
+    "published_raw": "2026-12-06T03:19:14+00:00"
+  },
+  {
     "title": "삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
     "link": "https://www.mk.co.kr/news/business/12227016",
     "short_link": "mk.co.kr/news/business/12227016",
-    "summary": "삼성전자가 메모리사업부 솔루션개발실 산하에 차세대 커스텀 고대역폭메모리 개발을 전담할 로직개발팀을 신설하고 박진표 부사장을 팀장으로 임명해 경쟁력 확보에 투자",
-    "published_ago": "21분 전",
+    "summary": "삼성전자가 메모리사업부 솔루션개발실 산하에 차세대 메모리용 로직개발팀을 신설하고 박진표 부사장을 팀장으로 임명해 맞춤형 고대역폭메모리 개발과 경쟁력 확보에 주력하고 있다고 분석",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-06T01:39:03+00:00",
     "published_raw": "2026-12-06T01:39:03+00:00"
-  },
-  {
-    "title": "TSMC '1000억달러'의 진실…트럼프 앞 발표는 '재탕'",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=01318566645675896&mediaCodeNo=257",
-    "short_link": "edaily.co.kr/News/Read",
-    "summary": "대만 TSMC가 트럼프 대통령 앞에서 밝힌 1000억달러의 미국 애리조나 공장 투자가 신규 증액이 아닌 기존 계획을 재발표한 것으로 확인",
-    "published_ago": "40분 전",
-    "published_at": "2026-12-06T01:25:26+00:00",
-    "published_raw": "2026-12-06T01:25:26+00:00"
-  },
-  {
-    "title": "\"반도체 지배하는 자가 미래 지배\"…트럼프, TSMC 공장 착공식서 자신감",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T1VESy0zOTIzTnp2WkloLU1DVzRMX3B2cXlIRnBkYzA3V2R5Zi03YTZkU0FQZWRSaE10cXhETnVYQnExaVRpSXdsYlNWeXhNSTJIdmx5eEVJd3NwS0RB0gFuQVVfeXFMT1RPUFJmS1Fjb3AtUU5uMW8zZGpQZ1RGQUFhVV9EeDRaMnBYZ0wxcDdZSkN4QTkwZkJCSk1TX280eGQwcnhFRVgwek1VQWIwVzlWa2dzazYwQ1dQOVdzQ1htMndwWXFXMWo2MEUyeFE?oc=5&hl=ko&gl=KR&ceid=KR:ko",
-    "short_link": "news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T...",
-    "summary": "도널드 트럼프 대통령이 TSMC의 미국 공장 기공식에 참석해 반도체 패권 장악의 중요성을 강조하고 추가 투자 가능성을 시사",
-    "published_ago": "36분 전",
-    "published_at": "2026-12-06T01:22:04+00:00",
-    "published_raw": "Sun, 06 Dec 2026 01:22:04 GMT"
-  },
-  {
-    "title": "로오딘, OLED 난제 청색 인광 수명 개선…글로벌 패널사와 양산 협의",
-    "link": "https://www.etnews.com/20261204000041",
-    "short_link": "etnews.com/20261204000041",
-    "summary": "국내 유기전자 원천기술 기업 로오딘이 유기발광다이오드의 25년간 난제였던 청색 인광 소재 수명 문제를 개선하고 글로벌 패널사와 양산을 협력",
-    "published_ago": "1시간 전",
-    "published_at": "2026-12-06T00:30:00+00:00",
-    "published_raw": "2026-12-06T00:30:00+00:00"
   },
   {
     "title": "호남반도체 실행 국면…기업 입주협약 등 핵심 절차 속도",
     "link": "https://www.yna.co.kr/view/AKR20261204133400054?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261204133400054",
-    "summary": "광주 군공항 이전 합의와 기업 입주협약 등 핵심 절차에 속도가 붙으면서 호남권 반도체 클러스터 조성 사업이 본격적인 실행 단계에 진입",
-    "published_ago": "2시간 전",
+    "summary": "호남권 반도체 클러스터 조성 사업이 기업 입주협약과 특별법 개정 등 핵심 절차를 거치며 본격적인 실행 단계로 접어들고 있어 내년 산단 조성과 착공에 대한 기대감이 커지는 전망",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-05T23:42:00+00:00",
     "published_raw": "2026-12-05T23:42:00+00:00"
   },
   {
-    "title": "호남반도체 실행 국면…기업 입주협약 등 핵심 절차 속도",
-    "link": "https://n.news.naver.com/mnews/article/001/0016482417",
-    "short_link": "n.news.naver.com/mnews/article/001/0016482417",
-    "summary": "호남권 반도체 클러스터 조성 사업이 기업 입주협약과 특별법 개정 등 핵심 절차를 거쳐 본격적인 실행 단계로 접어들며 추진에 속도가 붙을 전망",
-    "published_ago": "2시간 전",
-    "published_at": "2026-12-05T23:42:00+00:00",
-    "published_raw": "2026-12-05T23:42:00+00:00"
-  },
-  {
-    "title": "한국 반도체 수출과 대중국 출하량 11월 역대 최고 기록",
+    "title": "한국 반도체 수출 대중국 기록 행진 속 2027년 리스크 분석",
     "link": "https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html",
     "short_link": "digitimes.com/news/a20261204VL238/exports-shipments-nand-c...",
-    "summary": "한국의 반도체 수출이 최고치를 경신했으나 중국의 추격과 가격 약세로 삼성전자와 SK하이닉스의 2027년 성장이 둔화될 우려",
-    "published_ago": "3시간 전",
+    "summary": "한국의 11월 반도체 수출이 역대 최고치를 기록했으나 중국 기업과의 경쟁 심화와 범용 메모리 가격 약세로 삼성전자와 SK하이닉스의 2027년 성장이 둔화될 것이라는 분석",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-05T22:53:12+00:00",
     "published_raw": "Sat, 5 Dec 2026 22:53:12 GMT"
   },
   {
-    "title": "양자 컴퓨터, 2035년까지 RSA 암호화 무력화 가능성",
+    "title": "양자컴퓨터, 2035년까지 RSA 암호화 무력화 가능성 대두",
     "link": "https://www.digitimes.com/news/a20261204PD218/quantum-data-manufacturing-materials-finance.html",
     "short_link": "digitimes.com/news/a20261204PD218/quantum-data-manufacturi...",
-    "summary": "전문가에 따르면 양자 컴퓨터와 인공지능의 결합으로 현재 널리 사용되는 RSA 암호화가 2030년에서 2035년 사이에 위협받을 것으로 전망",
-    "published_ago": "3시간 전",
+    "summary": "양자컴퓨터와 인공지능의 결합으로 현재 가장 널리 쓰이는 RSA 암호화가 2030년부터 2035년 사이에 큰 위협을 맞이할 것이라는 전문가 관측",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-05T22:52:42+00:00",
     "published_raw": "Sat, 5 Dec 2026 22:52:42 GMT"
   },
@@ -75,8 +111,8 @@
     "title": "韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
     "link": "https://www.yna.co.kr/view/AKR20261205039900003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261205039900003",
-    "summary": "산업연구원 보고서에 따르면 한국의 대 베트남 반도체 수출이 전체의 14.2퍼센트를 차지하며 베트남이 아세안 지역의 핵심 공급망 거점으로 부상하고 있다는 분석",
-    "published_ago": "4시간 전",
+    "summary": "산업연구원 보고서에 따르면 지난해 한국의 대베트남 반도체 수출 비중이 전체의 14.2퍼센트를 기록하며 아세안 지역의 핵심 공급망 거점으로 부상하고 있음이 확인",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-05T21:25:01+00:00",
     "published_raw": "2026-12-05T21:25:01+00:00"
   },
@@ -84,81 +120,27 @@
     "title": "SK하이닉스, 일본 조직도 격상…메모리 개발부터 현지 밀착",
     "link": "https://www.yna.co.kr/view/AKR20261205043200003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261205043200003",
-    "summary": "SK하이닉스가 AI 메모리 시장 진화에 대응해 일본 조직을 부문장급으로 격상하고 현지 소재 업체와의 선행 기술 연구 및 산학협력을 확대",
-    "published_ago": "4시간 전",
+    "summary": "SK하이닉스가 AI 메모리 시장의 맞춤형 제품 수요에 대응하기 위해 일본 조직을 부문장급으로 격상하고 현지 소재 업체와의 선행 기술 연구 및 산학협력을 확대할 계획",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-05T21:11:01+00:00",
     "published_raw": "2026-12-05T21:11:01+00:00"
   },
   {
-    "title": "DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan",
+    "title": "OCP, AI 데이터센터용 신규 사양 공개 및 800VDC·액체냉각 표준 제시",
     "link": "https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html",
     "short_link": "digitimes.com/news/a20261203PD228/data-center-taiwan-digit...",
-    "summary": "구글과 메타를 비롯한 주요 빅테크 기업들이 AI 컴퓨팅 전력 수요 증가에 대응하기 위해 오픈컴퓨트프로젝트를 통해 새로운 데이터센터 규격을 최초로 발표",
-    "published_ago": "8시간 전",
+    "summary": "구글과 메타를 비롯한 빅테크 기업들이 AI 데이터센터의 전력 문제 해결을 위해 개방형 컴퓨팅 프로젝트를 통해 새로운 사양을 발표",
+    "published_ago": "15시간 전",
     "published_at": "2026-12-05T17:47:00+00:00",
     "published_raw": "Sat, 5 Dec 2026 17:47:00 GMT"
   },
   {
-    "title": "Tech Forum 2027: AI 광학용 레이저 부족 2029년까지 지속",
+    "title": "2027년 인공지능 광학 부품용 레이저 부족 현상 2029년까지 지속",
     "link": "https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html",
     "short_link": "digitimes.com/news/a20261202VL235/laser-optics-cpo-product...",
-    "summary": "AI 데이터센터용 핵심 부품 확보 노력에도 불구하고 레이저 공급 부족 현상이 2029년까지 이어질 것으로 전망",
-    "published_ago": "9시간 전",
+    "summary": "인공지능 데이터센터용 핵심 부품 수요가 급증하면서 2027년 광트랜시버 출하량의 주요 제약 요인인 레이저 부족 현상이 2029년까지 지속될 전망",
+    "published_ago": "16시간 전",
     "published_at": "2026-12-05T16:45:00+00:00",
     "published_raw": "Sat, 5 Dec 2026 16:45:00 GMT"
-  },
-  {
-    "title": "미 의원, 엔비디아의 대중국 칩 판매가 동맹국 수출 통제 동참을 저해한다고 지적",
-    "link": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html",
-    "short_link": "digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sal...",
-    "summary": "미국 의회 인사가 엔비디아의 대중국 칩 판매 추진이 동맹국들의 수출 통제 공조를 가로막고 있다고 지적하여 규제 실효성 관련 우려",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-05T15:27:33+00:00",
-    "published_raw": "Sat, 5 Dec 2026 15:27:33 GMT"
-  },
-  {
-    "title": "안성시·SK하이닉스, 반도체 방류수 '물길 변경' 추진…농업용수 취수도 개편",
-    "link": "https://www.etnews.com/20261205000088",
-    "short_link": "etnews.com/20261205000088",
-    "summary": "SK하이닉스가 용인 반도체클러스터 방류수가 고삼저수지로 유입되지 않도록 별도 우회관로를 통해 안성시 한천 하류로 배출하는 방안을 추진",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-05T07:20:33+00:00",
-    "published_raw": "2026-12-05T07:20:33+00:00"
-  },
-  {
-    "title": "경기도, 판교 세 번째 무대는 반도체…일자리 옆 기숙사 조성",
-    "link": "https://www.etnews.com/20261205000075",
-    "short_link": "etnews.com/20261205000075",
-    "summary": "경기도가 2조2705억원을 투입해 성남금토 공공주택지구에 제3판교 테크노밸리를 조성하고 팹리스 중심의 반도체 설계 거점으로 육성할 계획",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-05T05:59:13+00:00",
-    "published_raw": "2026-12-05T05:59:13+00:00"
-  },
-  {
-    "title": "대만 학계, 첨단 결정 소재 연구개발 및 기술 성숙도 TRL 4-7 목표 설정",
-    "link": "https://www.digitimes.com/news/a20261204PD203/crystal-growth-materials-academia-nstc-taiwan.html",
-    "short_link": "digitimes.com/news/a20261204PD203/crystal-growth-materials...",
-    "summary": "대만 국가과학기술위원회는 양자 소재와 단결정 합성 등 기초과학 분야인 첨단 결정 소재 연구를 대상으로 2027년 신규 프로젝트 공모를 추진",
-    "published_ago": "21시간 전",
-    "published_at": "2026-12-05T04:36:50+00:00",
-    "published_raw": "Sat, 5 Dec 2026 04:36:50 GMT"
-  },
-  {
-    "title": "TSMC 애리조나 공장 기공식 보도자료에 젠슨 황 언급",
-    "link": "https://www.digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huang-nvidia-taiwan.html",
-    "short_link": "digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huan...",
-    "summary": "대만 TSMC가 애리조나 제5공장 기공식 보도자료를 통해 엔비디아의 젠슨 황 최고경영자를 주요 고객으로 언급하며 긴밀한 협력 관계를 확인",
-    "published_ago": "21시간 전",
-    "published_at": "2026-12-05T04:33:24+00:00",
-    "published_raw": "Sat, 5 Dec 2026 04:33:24 GMT"
-  },
-  {
-    "title": "트럼프, TSMC 애리조나 기공식서 위철가 칭찬 및 미국 반도체 역사상 최대 투자 강조",
-    "link": "https://www.digitimes.com/news/a20261205VL201.html",
-    "short_link": "digitimes.com/news/a20261205VL201.html",
-    "summary": "도널드 트럼프 미국 대통령이 TSMC 애리조나 기공식에 참석해 위철가 회장을 칭찬하고 대만이 미국 반도체 산업을 빼앗아 갔다는 기존의 비난을 반복하지 않으며 강조",
-    "published_ago": "22시간 전",
-    "published_at": "2026-12-05T03:04:07+00:00",
-    "published_raw": "Sat, 5 Dec 2026 03:04:07 GMT"
   }
 ]
