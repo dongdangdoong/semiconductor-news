@@ -1,5 +1,23 @@
 [
   {
+    "title": "ASolid Technology eyes Macronix 96-layer 3D NAND eMMC order for 1H27",
+    "link": "https://www.digitimes.com/news/a20261204PD227/nand-3d-emmc-2026-market.html",
+    "short_link": "digitimes.com/news/a20261204PD227/nand-3d-emmc-2026-market...",
+    "summary": "에이솔리드테크놀로지가 비AI용 낸드 플래시 공급망의 보수적 기조 속에서도 2027년 상반기 매크로닉스의 96단 3D 낸드 컨트롤러 협력을 통한 양산 공급 물량 확보 추진",
+    "published_ago": "11시간 전",
+    "published_at": "2026-12-06T12:58:41+00:00",
+    "published_raw": "Sun, 6 Dec 2026 12:58:41 GMT"
+  },
+  {
+    "title": "미국 FCC의 UWB 규제 개편과 차세대 표준 추진",
+    "link": "https://www.digitimes.com/news/a20261204PD224/uwb-digitimes-wireless-market-growth.html",
+    "short_link": "digitimes.com/news/a20261204PD224/uwb-digitimes-wireless-m...",
+    "summary": "미국 연방통신위원회가 초광대역 규제 정비를 추진하며 시장 성장은 다중 무선 통합에 달려 있다는 전망",
+    "published_ago": "11시간 전",
+    "published_at": "2026-12-06T12:57:34+00:00",
+    "published_raw": "Sun, 6 Dec 2026 12:57:34 GMT"
+  },
+  {
     "title": "트럼프, TSMC 애리조나 5공장 기공식 참석…“관세 정책 성과” 강조",
     "link": "https://n.news.naver.com/mnews/article/030/0003493756",
     "short_link": "n.news.naver.com/mnews/article/030/0003493756",
@@ -12,10 +30,19 @@
     "title": "트럼프, TSMC 애리조나 5공장 기공식 참석…“관세 정책 성과” 강조",
     "link": "https://www.etnews.com/20261206000096",
     "short_link": "etnews.com/20261206000096",
-    "summary": "도널드 트럼프 미국 대통령이 TSMC의 애리조나 제5공장 기공식에 참석해 자국 반도체 제조업 부활과 관세 정책의 성과를 강조",
-    "published_ago": "8시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 대만 TSMC의 애리조나주 제5공장 기공식에 참석해 자국 내 첨단 반도체 제조업 부활과 관세 정책의 성과를 부각",
+    "published_ago": "15시간 전",
     "published_at": "2026-12-06T09:29:38+00:00",
     "published_raw": "2026-12-06T09:29:38+00:00"
+  },
+  {
+    "title": "美 또 '관세협박' … 난감한 K반도체",
+    "link": "https://www.mk.co.kr/news/business/12227309",
+    "short_link": "mk.co.kr/news/business/12227309",
+    "summary": "미국이 반도체 최대 삼백퍼센트 관세 부과 가능성을 언급하며 압박하자 삼성전자와 에스케이하이닉스의 투자 전략이 불확실성에 직면할 것으로 전망",
+    "published_ago": "15시간 전",
+    "published_at": "2026-12-06T08:40:06+00:00",
+    "published_raw": "2026-12-06T08:40:06+00:00"
   },
   {
     "title": "삼성전자 차세대 낸드 '원가 절감형' 패키징…실리콘 인터포저 빼고 '오가닉 기판' 승부수",
@@ -75,8 +102,8 @@
     "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
     "link": "https://www.etnews.com/20261204000269",
     "short_link": "etnews.com/20261204000269",
-    "summary": "삼성전자와 SK하이닉스가 범용 D램 패키지 기판 가격을 추가로 인상하면서 인공지능 호황에 따른 온기가 국내 기판 업체들의 실적 개선으로 이어지고 있는 전망",
-    "published_ago": "2시간 전",
+    "summary": "삼성전자와 SK하이닉스가 AI 열풍에 따른 공급 부족으로 서버용 DDR5 등 범용 메모리 기판 가격을 추가로 인상하면서 국내 주요 기판 업체들의 실적이 크게 개선",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-06T07:00:00+00:00",
     "published_raw": "2026-12-06T07:00:00+00:00"
   },
@@ -93,8 +120,8 @@
     "title": "삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
     "link": "https://www.mk.co.kr/news/business/12227016",
     "short_link": "mk.co.kr/news/business/12227016",
-    "summary": "삼성전자가 메모리사업부 솔루션개발실 산하에 차세대 메모리용 로직개발팀을 신설하고 박진표 부사장을 팀장으로 임명해 맞춤형 고대역폭메모리 개발과 경쟁력 확보에 주력하고 있다고 분석",
-    "published_ago": "8시간 전",
+    "summary": "삼성전자가 메모리사업부 솔루션개발실 산하에 차세대 커스텀 고대역폭메모리 개발을 주도할 로직개발팀을 신설하고 박진표 부사장을 팀장으로 임명해 경쟁력 확보에 나설 전망",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-06T01:39:03+00:00",
     "published_raw": "2026-12-06T01:39:03+00:00"
   },
