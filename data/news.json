@@ -1,362 +1,407 @@
 [
   {
-    "title": "가온칩스, KAI·수퍼게이트와 항공우주·방산용 AI 반도체 개발",
-    "link": "https://www.etnews.com/20261209000496",
-    "short_link": "etnews.com/20261209000496",
-    "summary": "가온칩스가 한국항공우주산업 및 수퍼게이트와 항공우주와 방산용 인공지능 시스템반도체 공동 개발을 위한 협력",
+    "title": "SK하이닉스, 말레이시아에 메모리 후공정 거점 구축 검토",
+    "link": "https://www.dt.co.kr/article/12100063",
+    "short_link": "dt.co.kr/article/12100063",
+    "summary": "SK하이닉스가 메모리 생산 확대에 따른 후공정 물량 증가에 대응하고 공급망 다변화를 위해 말레이시아에 새로운 생산시설 구축을 검토",
+    "published_ago": "7분 전",
+    "published_at": "2026-12-10T07:45:15+00:00",
+    "published_raw": "2026-12-10T07:45:15+00:00"
+  },
+  {
+    "title": "아이에이클라우드, GPU·NPU 함께 쓰는 기술 개발…운영 효율 높인다",
+    "link": "https://www.mk.co.kr/news/business/12231092",
+    "short_link": "mk.co.kr/news/business/12231092",
+    "summary": "아이에이클라우드가 그래픽처리장치와 신경망처리장치를 통합 관리하는 운영 기술을 개발하고 실증을 마친 뒤 데이터센터 및 기업용 인공지능 시장 공략을 본격화",
+    "published_ago": "38분 전",
+    "published_at": "2026-12-10T07:13:06+00:00",
+    "published_raw": "2026-12-10T07:13:06+00:00"
+  },
+  {
+    "title": "코윈로보틱스, 내년 반도체 공장용 자율이동 로봇 공급 확대",
+    "link": "https://zdnet.co.kr/view/?no=20261210151713",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "코윈로보틱스가 국내 반도체 제조사 협력사 등록 평가를 완료하고 내년부터 웨이퍼 이송 자율이동로봇의 공급을 확대할 계획",
+    "published_ago": "54분 전",
+    "published_at": "2026-12-10T06:59:51+00:00",
+    "published_raw": "2026-12-10T06:59:51+00:00"
+  },
+  {
+    "title": "브로드컴 AI 칩 매출 3배 넘게 급증… 삼성전자, 메모리·파운드리 ‘패키지 수주’ 노린다",
+    "link": "https://n.news.naver.com/mnews/article/366/0001210832",
+    "short_link": "n.news.naver.com/mnews/article/366/0001210832",
+    "summary": "브로드컴의 인공지능 칩 매출이 크게 증가한 가운데 삼성전자는 메모리와 파운드리 및 패키징을 한 번에 맡는 원스톱 수주를 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:49:14+00:00",
+    "published_raw": "2026-12-10T06:49:14+00:00"
+  },
+  {
+    "title": "에이직랜드, 디노티시아와 218억원 규모 AI 반도체 개발 계약",
+    "link": "https://www.ddaily.co.kr/page/view/2026121015192060506",
+    "short_link": "ddaily.co.kr/page/view/2026121015192060506",
+    "summary": "에이직랜드가 디노티시아와 약 218억원 규모의 인공지능 반도체 개발 계약을 체결하며 고부가가치 프로젝트 수주를 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:49:00+00:00",
+    "published_raw": "2026-12-10T06:49:00+00:00"
+  },
+  {
+    "title": "파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동개발",
+    "link": "https://www.ddaily.co.kr/page/view/2026121015021616158",
+    "short_link": "ddaily.co.kr/page/view/2026121015021616158",
+    "summary": "파네시아가 미국 원스톱시스템즈와 손잡고 자체 개발한 퓨전 스위치를 탑재한 인공지능 데이터센터용 씨엑스엘 스위치 트레이를 공동으로 개발할 계획",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:49:00+00:00",
+    "published_raw": "2026-12-10T06:49:00+00:00"
+  },
+  {
+    "title": "코윈로보틱스, 반도체 웨이퍼 이송 로봇 사업 본격화…내년 공급 확대",
+    "link": "https://www.ddaily.co.kr/page/view/2026121015121002027",
+    "short_link": "ddaily.co.kr/page/view/2026121015121002027",
+    "summary": "코윈로보틱스가 반도체 팹 내 물류 자동화를 위한 웨이퍼 이송용 자율이동로봇 사업을 본격화하며 내년 공정용 로봇 공급 확대",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:48:00+00:00",
+    "published_raw": "2026-12-10T06:48:00+00:00"
+  },
+  {
+    "title": "NEDO 프로젝트, 12인치 반도체 웨이퍼 저온 3차원 본딩 기술 진전",
+    "link": "https://www.digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semiconductors-development.html",
+    "short_link": "digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semicond...",
+    "summary": "NEDO와 RaaS가 AI 반도체와 고성능 컴퓨팅을 위한 12인치 웨이퍼 기반의 직접 본딩 3차원 적층 핵심 기술을 개발하고 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:40:00+00:00",
+    "published_raw": "Thu, 10 Dec 2026 06:40:00 GMT"
+  },
+  {
+    "title": "반도체 제조도 AI 경쟁…日 추격에 삼성·SK 속도전",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=03411206645677208&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "일본이 인공지능을 활용한 첨단 반도체 제조 공정 혁신에 속도를 내는 가운데 삼성전자와 에스케이하이닉스도 자율형 공장 구축에 나서며 경쟁이 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:28:07+00:00",
+    "published_raw": "2026-12-10T06:28:07+00:00"
+  },
+  {
+    "title": "TSMC 11월 매출 전년 동기 대비 63.5퍼센트 증가",
+    "link": "https://www.digitimes.com/news/a20261210VL226/tsmc-revenue-guidance-taiwan-chips.html",
+    "short_link": "digitimes.com/news/a20261210VL226/tsmc-revenue-guidance-ta...",
+    "summary": "TSMC가 미국 수출 규제에도 불구하고 11월에 전년 동기 대비 63.5퍼센트 급증한 매출을 기록하며 4분기 실적 가이드라인 달성 가능성을 높이고 있는 것으로 확인",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:23:01+00:00",
+    "published_raw": "Thu, 10 Dec 2026 06:23:01 GMT"
+  },
+  {
+    "title": "獨 'EUV 광원' 트럼프, 차세대 AI 광패키징 시장 공략 본격화",
+    "link": "https://n.news.naver.com/mnews/article/092/0002449069",
+    "short_link": "n.news.naver.com/mnews/article/092/0002449069",
+    "summary": "독일 레이저 기업 트럼프가 차세대 인공지능 반도체 시대의 핵심 기술로 광패키징을 제시하며 관련 시장 공략에 나섰다 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:19:14+00:00",
+    "published_raw": "2026-12-10T06:19:14+00:00"
+  },
+  {
+    "title": "에이직랜드, 디노티시아와 218억 규모 AI 반도체 개발 계약",
+    "link": "https://zdnet.co.kr/view/?no=20261210145910",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "국내 유일 TSMC VCA 협력사인 에이직랜드가 디노티시아와 약 218억원 규모의 인공지능 반도체 개발 계약을 체결하고 고부가가치 프로젝트 중심의 사업을 확대",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-10T06:12:53+00:00",
+    "published_raw": "2026-12-10T06:12:53+00:00"
+  },
+  {
+    "title": "반도체 주문 3배 폭증한 트럼프… \"합성다이아몬드·광패키징으로 AI 칩 난제 푼다\"",
+    "link": "https://www.ddaily.co.kr/page/view/2026121014490515597",
+    "short_link": "ddaily.co.kr/page/view/2026121014490515597",
+    "summary": "트럼프 최고기술책임자가 반도체 고객사 주문의 급증에 대응해 합성다이아몬드와 광패키징 등 레이저 신공정을 활용한 인공지능 칩 제조 난제 해결 방안을 발표",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-10T05:53:00+00:00",
+    "published_raw": "2026-12-10T05:53:00+00:00"
+  },
+  {
+    "title": "전남광주시, 호남 반도체 용수 시설 국비 70% 이상 확보 기대",
+    "link": "https://www.yna.co.kr/view/AKR20261210121200054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261210121200054",
+    "summary": "전남광주통합 특별시가 삼성전자와 에스케이하이닉스 반도체 산단 공업용수 공급을 위한 하수 재이용시설 구축 사업에서 국비 지원율을 70퍼센트 이상 확보할 것으로 기대",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-10T05:28:30+00:00",
+    "published_raw": "2026-12-10T05:28:30+00:00"
+  },
+  {
+    "title": "코윈로보틱스, 반도체 웨이퍼 이송 로봇 사업 본격화",
+    "link": "https://www.etnews.com/20261210000355",
+    "short_link": "etnews.com/20261210000355",
+    "summary": "코윈로보틱스가 웨이퍼 이송 자율이동로봇과 모바일 매니퓰레이터를 중심으로 반도체 로봇 시장에 진출하여 내년부터 공급을 본격화할 계획",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-10T05:20:28+00:00",
+    "published_raw": "2026-12-10T05:20:28+00:00"
+  },
+  {
+    "title": "네오시스 테크놀로지, 2027년 방산·반도체 응용처 성장 전망",
+    "link": "https://www.digitimes.com/news/a20261209PD240/growth-business-price-2027-2026.html",
+    "short_link": "digitimes.com/news/a20261209PD240/growth-business-price-20...",
+    "summary": "견고한 임베디드 시스템 제조사인 네오시스 테크놀로지가 2026년 11월까지 누적 매출 24억 1300만 대만달러를 기록하며 55퍼센트 증가",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-10T04:17:57+00:00",
+    "published_raw": "Thu, 10 Dec 2026 04:17:57 GMT"
+  },
+  {
+    "title": "ASML, 첨단 반도체 對中 수출 통제 “중국만 이롭게 할 것”",
+    "link": "https://www.etnews.com/20261210000257",
+    "short_link": "etnews.com/20261210000257",
+    "summary": "ASML 임원이 미국의 대중국 첨단 반도체 수출 통제 조치가 오히려 중국의 기술 자급자족을 돕고 역효과를 낼 것이라고 지적하며 우려",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-10T04:11:00+00:00",
+    "published_raw": "2026-12-10T04:11:00+00:00"
+  },
+  {
+    "title": "파네시아, 美 OSS와 손잡고 AI 데이터센터 시장 공략…CXL 스위치 트레이 공동 개발",
+    "link": "https://www.etnews.com/20261210000065",
+    "short_link": "etnews.com/20261210000065",
+    "summary": "인공지능 기업 파네시아가 미국 OSS와 협력해 퓨전 스위치 기반의 스위치 트레이를 공동 개발하며 차세대 메모리 확장 솔루션을 통해 데이터센터 시장 공략을 본격화",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-10T04:00:00+00:00",
+    "published_raw": "2026-12-10T04:00:00+00:00"
+  },
+  {
+    "title": "로옴, AI 광수신기용 초소형 실리콘 커패시터 양산 돌입",
+    "link": "https://www.digitimes.com/news/a20261210VL220/silicon-production-capacitor-communications-demand.html",
+    "short_link": "digitimes.com/news/a20261210VL220/silicon-production-capac...",
+    "summary": "일본 반도체 기업 로옴이 고속 광수신기를 위한 초소형 실리콘 커패시터의 양산에 돌입하며 인공지능 데이터센터의 광네트워크 고도화 수요에 대응하기로 양산",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-10T03:51:37+00:00",
+    "published_raw": "Thu, 10 Dec 2026 03:51:37 GMT"
+  },
+  {
+    "title": "올해 경상흑자 급증, 반도체 기업 '여윳돈'이 키웠다…\"투자·배당까지 시차\"",
+    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026121012512388537",
+    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612101251238853...",
+    "summary": "한국은행은 반도체 기업들이 투자와 배당 시차로 유보금을 쌓으면서 올해 경상수지 흑자 규모가 사상 유례없는 수준으로 확대되었다고 분석",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-10T03:51:23+00:00",
+    "published_raw": "2026-12-10T03:51:23+00:00"
+  },
+  {
+    "title": "Siward targets 1.6T optical communications with NT$200 million capacity expansion",
+    "link": "https://www.digitimes.com/news/a20261209PD238/communications-siward-2027-quartz-component.html",
+    "short_link": "digitimes.com/news/a20261209PD238/communications-siward-20...",
+    "summary": "대만 석영 부품 제조업체 시워드가 2027년에 2억 대만달러를 투자하여 월 200만 개 규모의 1.6T 광통신 부품 생산능력을 확충할 계획",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-10T03:32:34+00:00",
+    "published_raw": "Thu, 10 Dec 2026 03:32:34 GMT"
+  },
+  {
+    "title": "AI 슈퍼사이클 조기 종료 전망 속 메모리 반도체 가격 하락",
+    "link": "https://www.digitimes.com/news/a20261209VL231/chipmakers-nand-flash-demand-market-price.html",
+    "short_link": "digitimes.com/news/a20261209VL231/chipmakers-nand-flash-de...",
+    "summary": "인공지능 붐을 이끌던 메모리 반도체 산업에서 낸드플래시와 서버용 디램 현물 가격이 떨어지며 시장 정점 시기가 앞당겨질 것이라는 분석",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-10T03:08:30+00:00",
+    "published_raw": "Thu, 10 Dec 2026 03:08:30 GMT"
+  },
+  {
+    "title": "반도체로 번 추정 이익 360조, 두 기업 곳간에 잠겨있다",
+    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291374.html",
+    "short_link": "hani.co.kr/arti/economy/economy_general/1291374.html",
+    "summary": "한국은행 분석에 따르면 삼성전자와 SK하이닉스 등 두 반도체 기업의 올해 연간 순대출 규모가 삼백육십조원을 넘어 수출 호황의 과실이 기업 곳간에 집중",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-10T03:04:00+00:00",
+    "published_raw": "2026-12-10T03:04:00+00:00"
+  },
+  {
+    "title": "Lite-On November revenue hits record high as cloud and IoT rise nearly 130%",
+    "link": "https://www.digitimes.com/news/a20261210PD204/lite-on-iot-pmic-revenue-2026.html",
+    "short_link": "digitimes.com/news/a20261210PD204/lite-on-iot-pmic-revenue...",
+    "summary": "라이트온의 2026년 11월 연결 매출이 인공지능과 클라우드 부문의 강력한 수요에 힘입어 전년 동기 대비 54퍼센트 증가",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-10T02:56:16+00:00",
+    "published_raw": "Thu, 10 Dec 2026 02:56:16 GMT"
+  },
+  {
+    "title": "브로드컴, 2028년까지 웨이퍼 및 메모리 공급업체에 선결제 추진",
+    "link": "https://www.digitimes.com/news/a20261210VL211/broadcom-2028-2027-demand-chips.html",
+    "short_link": "digitimes.com/news/a20261210VL211/broadcom-2028-2027-deman...",
+    "summary": "브로드컴이 맞춤형 인공지능 칩 수요 급증에 대응하기 위해 2027년과 2028년 물량을 확보하고자 공급업체들에 대금을 미리 지급하기로 추진",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-10T02:49:26+00:00",
+    "published_raw": "Thu, 10 Dec 2026 02:49:26 GMT"
+  },
+  {
+    "title": "Broadcom assumes 4 out of 10 customer AI sites won't be ready in 2028",
+    "link": "https://www.digitimes.com/news/a20261210VL209/broadcom-data-center-outlook-revenue-2028.html",
+    "short_link": "digitimes.com/news/a20261210VL209/broadcom-data-center-out...",
+    "summary": "브로드컴은 2028년에 구축 예정인 약 40개의 고객 데이터센터 사이트 중 60퍼센트 정도만 실제로 가동될 것이라는 보수적인 가정을 바탕으로 인공지능 매출 전망을 수립했다고 발표",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-10T02:38:30+00:00",
+    "published_raw": "Thu, 10 Dec 2026 02:38:30 GMT"
+  },
+  {
+    "title": "그래피, 글로벌 인증기관 Applus+와 협력 강화…유럽 인허가 대응 속도",
+    "link": "https://pharm.edaily.co.kr/News/Read?newsId=02676486645677208",
+    "short_link": "pharm.edaily.co.kr/News/Read",
+    "summary": "그래피가 글로벌 인증기관 아플러스와 의료기기 인허가 관련 협력을 강화하며 치과용 핵심 소재의 유럽 인증 획득에 이어 국제 규제 대응 효율성을 높여 나갈 계획",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-10T02:16:00+00:00",
+    "published_raw": "2026-12-10T02:16:00+00:00"
+  },
+  {
+    "title": "애플, 10월 중국 스마트폰 시장 점유율 30% 육박",
+    "link": "https://www.digitimes.com/news/a20261209PD225/apple-2026-demand-sales-iphone.html",
+    "short_link": "digitimes.com/news/a20261209PD225/apple-2026-demand-sales-...",
+    "summary": "애플이 고가 라인업 중심의 출고 전략 변화와 강력한 신제품 수요에 힘입어 10월 중국 스마트폰 시장에서 약 30퍼센트의 점유율을 기록하면서 상승",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-10T02:03:05+00:00",
+    "published_raw": "Thu, 10 Dec 2026 02:03:05 GMT"
+  },
+  {
+    "title": "딥엑스, CES서 로봇 개발 플랫폼·5W급 AI반도체 로드맵 공개",
+    "link": "https://www.yna.co.kr/view/AKR20261210077900017?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261210077900017",
+    "summary": "인공지능 반도체 기업 딥엑스가 CES 2027에서 로봇 개발용 소프트웨어 플랫폼 DX-뉴턴과 삼성전자 2나노 공정 기반 차세대 AI 반도체 DX-M2 로드맵을 공개할 계획",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-10T01:46:30+00:00",
+    "published_raw": "2026-12-10T01:46:30+00:00"
+  },
+  {
+    "title": "일본 도쿄일렉트론, 신규 공장에 인공지능과 로봇 도입 추진",
+    "link": "https://www.digitimes.com/news/a20261210PD205/tokyo-electron-nvidia-plant-equipment-digital-transformation.html",
+    "short_link": "digitimes.com/news/a20261210PD205/tokyo-electron-nvidia-pl...",
+    "summary": "도쿄일렉트론의 도시키 가와이 사장은 세미콘 재팬에서 반도체 제조 공정의 디지털 전환을 가속하기 위해 인공지능과 로봇을 신규 공장에 도입할 방침",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-10T01:41:18+00:00",
+    "published_raw": "Thu, 10 Dec 2026 01:41:18 GMT"
+  },
+  {
+    "title": "미국 NSA의 경고와 빅테크 공동 성명으로 가속화되는 PQC 전환",
+    "link": "https://www.digitimes.com/news/a20261210PD208/taiwan-growth-technology-security-chips.html",
+    "short_link": "digitimes.com/news/a20261210PD208/taiwan-growth-technology...",
+    "summary": "미국 국가안보국의 경고와 주요 기술 기업들의 공동 성명에 힘입어 포스트 양자 암호 전환이 가속화되면서 대만 반도체 기업들에게 새로운 성장 기회가 열릴 것으로 전망",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-10T01:13:08+00:00",
+    "published_raw": "Thu, 10 Dec 2026 01:13:08 GMT"
+  },
+  {
+    "title": "백악관·실리콘밸리는 반겼지만…미국인 10명 중 7명 \"젠슨 황 복귀 압박 부적절\"",
+    "link": "https://www.ddaily.co.kr/page/view/2026121010012512407",
+    "short_link": "ddaily.co.kr/page/view/2026121010012512407",
+    "summary": "미국 성인 대상 여론조사 결과 응답자의 71퍼센트가 트럼프 대통령의 젠슨 황 엔비디아 최고경영자 복귀 독려를 부적절하다고 평가",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-10T01:02:00+00:00",
+    "published_raw": "2026-12-10T01:02:00+00:00"
+  },
+  {
+    "title": "일본 라피더스, 2나노 양산 위해 파트너십 37개사로 확대",
+    "link": "https://www.digitimes.com/news/a20261209PD242/rapidus-2nm-design-production-ip.html",
+    "short_link": "digitimes.com/news/a20261209PD242/rapidus-2nm-design-produ...",
+    "summary": "일본의 라피더스는 2027년 후반기 2나노미터 반도체 양산을 목표로 설계와 제조 및 패키징 분야의 파트너십 참여 기업을 총 37개사로 확대",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-10T00:54:32+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:54:32 GMT"
+  },
+  {
+    "title": "Cadence CEO says AI chip design demand is unaffected by capex jitters, with growth running at about 21%",
+    "link": "https://www.digitimes.com/news/a20261209VL213/design-cadence-growth-ceo-capex.html",
+    "short_link": "digitimes.com/news/a20261209VL213/design-cadence-growth-ce...",
+    "summary": "케이던스는 인공지능 투자 우려에도 불구하고 칩 설계 수요가 영향을 받지 않아 이익 기반의 성장이 지속될 것이라는 전망",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-10T00:54:03+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:54:03 GMT"
+  },
+  {
+    "title": "KLA expects to outgrow a US$200 billion equipment market in 2027 as its service business strains to staff new fabs",
+    "link": "https://www.digitimes.com/news/a20261209VL214/kla-equipment-2027-market-staff.html",
+    "short_link": "digitimes.com/news/a20261209VL214/kla-equipment-2027-marke...",
+    "summary": "KLA는 2027년 웨이퍼 팹 장비 지출이 2000억 달러를 넘어설 것으로 예상하며 자사의 서비스 사업 부문이 신규 팹 인력 수급 문제에 직면해 있음을 전망",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-10T00:51:21+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:51:21 GMT"
+  },
+  {
+    "title": "미니맥스 오픈소스 MFlashKV 추론 엔진의 중국산 SSD 탑재",
+    "link": "https://www.digitimes.com/news/a20261209VL216/minimax-flash-ai-inference-ymtc-revenue.html",
+    "short_link": "digitimes.com/news/a20261209VL216/minimax-flash-ai-inferen...",
+    "summary": "미니맥스의 새로운 추론 엔진이 고대역폭 메모리의 역할을 플래시 스토리지로 대체하여 저장 비용을 대폭 절감하고 관련 시장을 개척할 것으로 전망",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-10T00:51:10+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:51:10 GMT"
+  },
+  {
+    "title": "바이트댄스 CEO, AI 조직 직접 지휘 체제로 개편",
+    "link": "https://www.digitimes.com/news/a20261209VL218/bytedance-ceo-business.html",
+    "short_link": "digitimes.com/news/a20261209VL218/bytedance-ceo-business.h...",
+    "summary": "바이트댄스 최고경영자가 대형 모델 부문을 직접 맡고 주요 제품과 엔지니어링 팀을 통합하는 대규모 조직 개편을 단행하여 인공지능 역량 강화",
     "published_ago": "7시간 전",
-    "published_at": "2026-12-09T10:32:23+00:00",
-    "published_raw": "2026-12-09T10:32:23+00:00"
+    "published_at": "2026-12-10T00:41:40+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:41:40 GMT"
+  },
+  {
+    "title": "미국의 대중국 수출 통제로 TSMC와 삼성전자 반도체 생산 차질",
+    "link": "https://www.digitimes.com/news/a20261209VL225/chips-samsung-tsmc.html",
+    "short_link": "digitimes.com/news/a20261209VL225/chips-samsung-tsmc.html",
+    "summary": "미국의 새로운 수출 통제 규제로 인해 인공지능 칩을 넘어 TSMC와 삼성전자에서 생산되던 중국의 스마트 주행용 반도체까지 타격을 입으면서 생산 차질이 발생하고 있다는 분석",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-10T00:41:26+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:41:26 GMT"
+  },
+  {
+    "title": "마이크론, 서울에서 고대역폭 메모리 설계 엔지니어 채용 추진",
+    "link": "https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html",
+    "short_link": "digitimes.com/news/a20261209VL240/micron-hbm-design-dram-s...",
+    "summary": "마이크론이 한국 지사의 전통적인 판매 및 고객 지원 업무에서 벗어나 서울에서 고대역폭 메모리 설계 엔지니어 직무를 새롭게 공고하며 R&D 인재 확보 본격화",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-10T00:40:50+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:40:50 GMT"
+  },
+  {
+    "title": "엔비디아, 젠슨 황 CEO 기본급 1달러로 삭감하고 임원 주식 보상",
+    "link": "https://www.digitimes.com/news/a20261210VL202/nvidia-salary-jensen-huang-president-2028.html",
+    "short_link": "digitimes.com/news/a20261210VL202/nvidia-salary-jensen-hua...",
+    "summary": "엔비디아가 젠슨 황 최고경영자의 기본급을 1달러로 줄이고 임원 네 명에게 각각 1500만 달러 규모의 주식 보상을 지급하기로 발표",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-10T00:39:30+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:39:30 GMT"
+  },
+  {
+    "title": "브로드컴, AI 칩 수요 급증에 힘입어 1월 분기 고속 성장 전망",
+    "link": "https://www.digitimes.com/news/a20261210VL200/broadcom-revenue-sales-chips-growth.html",
+    "short_link": "digitimes.com/news/a20261210VL200/broadcom-revenue-sales-c...",
+    "summary": "브로드컴은 4분기 매출을 거의 두 배로 끌어올린 인공지능 반도체 수요에 힘입어 내년 1월 분기에도 가파른 성장세를 이어갈 것으로 전망",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-10T00:38:10+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:38:10 GMT"
+  },
+  {
+    "title": "AMD, AI 고객 맞춤형 칩렛 유연성에 투자",
+    "link": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
+    "short_link": "digitimes.com/news/a20261210VL203/amd-data-center-chips-pa...",
+    "summary": "AMD는 인공지능 고객의 맞춤형 실리콘 수요가 공급을 초과하는 상황에서 생산 능력을 얼마나 확보하느냐가 향후 성장의 핵심 요인이라고 분석",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-10T00:36:33+00:00",
+    "published_raw": "Thu, 10 Dec 2026 00:36:33 GMT"
+  },
+  {
+    "title": "브로드컴, 내년 1분기 매출 전망 387억달러…AI 반도체 수요로 월가 예상 웃돌아",
+    "link": "https://www.ddaily.co.kr/page/view/2026121006542494368",
+    "short_link": "ddaily.co.kr/page/view/2026121006542494368",
+    "summary": "브로드컴이 인공지능 반도체와 네트워킹 장비의 견조한 수요에 힘입어 내년 1분기 매출 전망치를 387억달러로 제시하며 월가 예상치를 웃도는 실적을 기록할 것으로 전망",
+    "published_ago": "9시간 전",
+    "published_at": "2026-12-09T21:55:00+00:00",
+    "published_raw": "2026-12-09T21:55:00+00:00"
+  },
+  {
+    "title": "공공기관이 반도체 '퍼스트 펭귄'으로…공공구매 활성화",
+    "link": "https://www.yna.co.kr/view/AKR20261209168900003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261209168900003",
+    "summary": "산업통상부가 관계 부처 및 주요 팹리스 기업과 간담회를 열고 2030년까지 백 개 공공기관의 국산 반도체 도입을 목표로 하는 활성화 방안을 발표",
+    "published_ago": "10시간 전",
+    "published_at": "2026-12-09T21:00:04+00:00",
+    "published_raw": "2026-12-09T21:00:04+00:00"
   },
   {
     "title": "美국방수권법안에 中견제 '반도체 3법'…삼성·SK 中 공장은 예외",
     "link": "https://www.newsis.com/view/NISX20261209_0003902180",
     "short_link": "newsis.com/view/NISX20261209_0003902180",
-    "summary": "미국 하원 군사위원장이 중국을 견제하는 반도체 관련 법안을 국방수권법 최종 문안에 포함하면서 한국의 삼성전자와 에스케이하이닉스의 중국 공장은 예외 대상으로 반영한 사실을 확인",
-    "published_ago": "9시간 전",
+    "summary": "미국 하원 군사위원장이 중국을 견제하는 내용의 반도체 3법이 포함된 국방수권법안 최종 문안을 공개하면서 국내 기업인 삼성전자와 에스케이하이닉스의 중국 공장은 예외로 지정될 전망",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-09T09:22:24+00:00",
     "published_raw": "2026-12-09T09:22:24+00:00"
-  },
-  {
-    "title": "한국 정부, 반도체 기업의 미국 투자 여부는 기업이 결정할 사안이라고 언급",
-    "link": "https://www.digitimes.com/news/a20261209VL239/chipmakers-sk-hynix-investment-manufacturing-production.html",
-    "short_link": "digitimes.com/news/a20261209VL239/chipmakers-sk-hynix-inve...",
-    "summary": "미국이 삼성전자와 SK하이닉스에 현지 반도체 생산 확대 압박을 가하는 가운데 한국 무역장관이 대미 투자 결정은 기업 스스로 내려야 한다는 입장을 발표",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-09T09:06:16+00:00",
-    "published_raw": "Wed, 9 Dec 2026 09:06:16 GMT"
-  },
-  {
-    "title": "AMD, 로봇 로보텍 인수하며 엔비디아의 풀스택 로보틱스 시스템에 도전",
-    "link": "https://www.digitimes.com/news/a20261209VL238/amd-nvidia-hardware-software-testing.html",
-    "short_link": "digitimes.com/news/a20261209VL238/amd-nvidia-hardware-soft...",
-    "summary": "AMD가 폴란드의 로봇 시뮬레이션 기업 로보텍을 인수하며 엔비디아가 장악한 로보틱스 소프트웨어와 하드웨어 시장에서의 경쟁을 본격화",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-09T09:02:33+00:00",
-    "published_raw": "Wed, 9 Dec 2026 09:02:33 GMT"
-  },
-  {
-    "title": "삼성전자, 반도체 넘어 AI 인프라 시장서도 '초격차' 노린다",
-    "link": "https://www.mk.co.kr/news/business/12230226",
-    "short_link": "mk.co.kr/news/business/12230226",
-    "summary": "삼성전자가 19조원에 모덱서스 솔루션스를 인수하며 반도체 중심의 사업 구조를 인공지능 데이터센터 냉각 시장으로 다변화하여 새로운 성장 동력을 확보할 전망",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-09T08:40:20+00:00",
-    "published_raw": "2026-12-09T08:40:20+00:00"
-  },
-  {
-    "title": "대만 경제부, K자형 산업 발전 회피 및 AI 인프라 확충 촉구",
-    "link": "https://www.digitimes.com/news/a20261209PD202/taiwan-development-2026-chips-chairman.html",
-    "short_link": "digitimes.com/news/a20261209PD202/taiwan-development-2026-...",
-    "summary": "대만 경제부가 산업 및 중소기업 고도화를 논의하는 자문회의를 개최하고 2년 내 인공지능 채택률을 50퍼센트 이상으로 높이기 위한 새로운 십대 인공지능 기반시설 프로젝트 추진",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-09T08:20:00+00:00",
-    "published_raw": "Wed, 9 Dec 2026 08:20:00 GMT"
-  },
-  {
-    "title": "은행권 AI, 추론은 '국산 NPU'로",
-    "link": "https://www.etnews.com/20261209000233",
-    "short_link": "etnews.com/20261209000233",
-    "summary": "금융권이 인공지능 에이전트 도입에 따른 연산 비용 부담을 줄이기 위해 추론 인프라에 국산 신경망처리장치를 도입하며 협력과 투자를 확대",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-09T07:30:00+00:00",
-    "published_raw": "2026-12-09T07:30:00+00:00"
-  },
-  {
-    "title": "첨단 반도체 검증",
-    "link": "https://www.etnews.com/20261209000415",
-    "short_link": "etnews.com/20261209000415",
-    "summary": "한국전자기술연구원이 산업통상부의 지원으로 구축한 에뮬레이터를 활용해 반도체 설계 완성도를 높이고 개발 기간을 단축하기 위한 첨단 반도체 검증을 본격화",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-09T07:29:08+00:00",
-    "published_raw": "2026-12-09T07:29:08+00:00"
-  },
-  {
-    "title": "AI 반도체칩 설계 검증",
-    "link": "https://www.etnews.com/20261209000413",
-    "short_link": "etnews.com/20261209000413",
-    "summary": "AI 반도체 개발의 활성화로 팹리스 기업들의 설계 검증 수요가 매년 늘어나는 가운데 관련 기관이 첨단 장비를 활용한 지원을 지속",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-09T07:24:29+00:00",
-    "published_raw": "2026-12-09T07:24:29+00:00"
-  },
-  {
-    "title": "가정용 로봇 반도체 시장을 두고 중앙 컴퓨팅과 인식을 위한 칩 제조사들의 경쟁 본격화",
-    "link": "https://www.digitimes.com/news/a20261208PD227/digitimes-sensor-data-software-ai-inference.html",
-    "short_link": "digitimes.com/news/a20261208PD227/digitimes-sensor-data-so...",
-    "summary": "범용 가정용 로봇의 환경 인식과 실시간 반응 요구가 높아지면서 칩 제조사들이 시스템온칩과 컴퓨팅 플랫폼의 역할 확대를 추진",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-09T07:20:00+00:00",
-    "published_raw": "Wed, 9 Dec 2026 07:20:00 GMT"
-  },
-  {
-    "title": "천안 군서일반산업단지 조성 본격화…반도체 후공정 소부장 거점",
-    "link": "https://www.yna.co.kr/view/AKR20261209143100063?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261209143100063",
-    "summary": "충남 천안시가 서북구 직산읍 일대에 총사업비 3540억원을 투입해 반도체 후공정 소부장 특화단지 거점인 군서일반산업단지 조성을 본격적으로 추진",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-09T07:07:03+00:00",
-    "published_raw": "2026-12-09T07:07:03+00:00"
-  },
-  {
-    "title": "KAI, 수퍼게이트·가온칩스와 방산 AI 반도체 개발 MOU 체결",
-    "link": "https://www.mt.co.kr/industry/2026/12/09/2026120915230155855",
-    "short_link": "mt.co.kr/industry/2026/12/09/2026120915230155855",
-    "summary": "한국항공우주산업이 수퍼게이트 및 가온칩스와 방산용 온디바이스 인공지능 반도체 기술 개발과 사업화를 위한 업무협약을 체결하고 협력 방침",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-09T07:04:35+00:00",
-    "published_raw": "2026-12-09T07:04:35+00:00"
-  },
-  {
-    "title": "SEMI “3분기 세계 반도체 장비 매출 규모 488억달러…전년 比 45% 증가”",
-    "link": "https://www.etnews.com/20261209000394",
-    "short_link": "etnews.com/20261209000394",
-    "summary": "올해 3분기 전 세계 반도체 장비 매출액이 전년 동기 대비 45퍼센트 증가한 488억달러를 기록하면서 3개 분기 연속으로 사상 최고치를 경신했다고 SEMI가 발표",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-09T06:44:07+00:00",
-    "published_raw": "2026-12-09T06:44:07+00:00"
-  },
-  {
-    "title": "KAI, 무기체계에 국산 AI 반도체 넣는다…수퍼게이트·가온칩스와 협력",
-    "link": "https://zdnet.co.kr/view/?no=20261209154050",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "한국항공우주산업이 무기체계용 인공지능 반도체 개발과 사업화를 위해 수퍼게이트 및 가온칩스와 업무협약을 체결하고 협력",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-09T06:40:50+00:00",
-    "published_raw": "2026-12-09T06:40:50+00:00"
-  },
-  {
-    "title": "엔비디아 칩 대중국 밀반출 혐의로 기소된 샘 샤오, 미사일 부품 제조사 회장으로 밝혀져",
-    "link": "https://www.digitimes.com/news/a20261209VL222/nvidia-chairman-2025-chips.html",
-    "short_link": "digitimes.com/news/a20261209VL222/nvidia-chairman-2025-chi...",
-    "summary": "연방 검찰이 싱가포르 클라우드 업체를 통해 엔비디아 칩이 장착된 서버를 중국으로 불법 반출한 중국계 사업가를 기소한 사건이 미사일 부품 제조사 회장 연루 정황으로 수사 확대",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-09T06:22:35+00:00",
-    "published_raw": "Wed, 9 Dec 2026 06:22:35 GMT"
-  },
-  {
-    "title": "KAI, 수퍼게이트·가온칩스와 방산 AI 반도체 개발 '맞손'",
-    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026120915103040852",
-    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612091510304085...",
-    "summary": "한국항공우주산업이 수퍼게이트 및 가온칩스와 업무협약을 체결하고 방산용 온디바이스 인공지능 반도체 공동 개발과 공급망 구축을 추진",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-09T06:10:30+00:00",
-    "published_raw": "2026-12-09T06:10:30+00:00"
-  },
-  {
-    "title": "3분기 글로벌 반도체 장비 매출 488억4000만달러… 3개 분기 연속 사상 최고치 경신",
-    "link": "https://www.ddaily.co.kr/page/view/2026120914095551590",
-    "short_link": "ddaily.co.kr/page/view/2026120914095551590",
-    "summary": "AI와 첨단 컴퓨팅 수요로 설비투자가 이어지면서 올해 3분기 글로벌 반도체 장비 매출액이 작년 동기 대비 증가",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-09T06:02:00+00:00",
-    "published_raw": "2026-12-09T06:02:00+00:00"
-  },
-  {
-    "title": "글로벌 AI 서버 공급망 아시아 재편",
-    "link": "https://www.digitimes.com/news/a20261209VL212/asia-supply-chain-demand-manufacturing-pcb.html",
-    "short_link": "digitimes.com/news/a20261209VL212/asia-supply-chain-demand...",
-    "summary": "세계 클라우드 서비스 제공업체들의 급증하는 자본 지출과 미중 기술 규제로 인해 아시아 전역에서 AI 서버 공급망 재편과 공장 투자가 본격화",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-09T05:58:13+00:00",
-    "published_raw": "Wed, 9 Dec 2026 05:58:13 GMT"
-  },
-  {
-    "title": "일본, 배터리 및 반도체 장비 해외 기술 이전 보고 규제 확대",
-    "link": "https://www.digitimes.com/news/a20261209VL217/production-technology-materials-government-2026.html",
-    "short_link": "digitimes.com/news/a20261209VL217/production-technology-ma...",
-    "summary": "일본 정부가 2027년 1월 30일부터 배터리 소재와 반도체 장비 부품 등의 해외 기술 이전 시 사전 신고를 의무화하는 규제를 확대",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-09T05:50:00+00:00",
-    "published_raw": "Wed, 9 Dec 2026 05:50:00 GMT"
-  },
-  {
-    "title": "문혁수 LG이노텍 사장, 대한전자공학회 '해동기술상' 수상",
-    "link": "https://www.ddaily.co.kr/page/view/2026120909295536083",
-    "short_link": "ddaily.co.kr/page/view/2026120909295536083",
-    "summary": "문혁수 LG이노텍 사장이 모바일 광학과 반도체 기판 분야의 기술 경쟁력을 높인 공로를 인정받아 제36회 해동기술상을 수상하는 것으로 확인",
-    "published_ago": "13시간 전",
-    "published_at": "2026-12-09T05:00:00+00:00",
-    "published_raw": "2026-12-09T05:00:00+00:00"
-  },
-  {
-    "title": "Counterpoint Research: memory crunch reshapes 3Q26 smartphone and chipset markets",
-    "link": "https://www.digitimes.com/news/a20261209VL224/2026-dram-chipset-nand-shipments.html",
-    "short_link": "digitimes.com/news/a20261209VL224/2026-dram-chipset-nand-s...",
-    "summary": "카운터포인트리서치는 2026년 3분기 심각한 메모리 부족 현상으로 부품 비용이 급등하여 글로벌 스마트폰 출하량이 전년 동기 대비 약 20% 감소했다고 발표",
-    "published_ago": "13시간 전",
-    "published_at": "2026-12-09T04:57:42+00:00",
-    "published_raw": "Wed, 9 Dec 2026 04:57:42 GMT"
-  },
-  {
-    "title": "일본, 2035년 회계연도까지 20GW 이상 AI 데이터센터 확충 추진",
-    "link": "https://www.digitimes.com/news/a20261209VL221/data-center-capacity-2035-government-investment.html",
-    "short_link": "digitimes.com/news/a20261209VL221/data-center-capacity-203...",
-    "summary": "일본은 새로운 성장 전략을 통해 2035년 회계연도까지 20기가와트 이상의 인공지능 데이터센터 용량을 추가할 계획이며 이를 뒷받침할 전력 인프라 확보가 핵심 과제로 부각",
-    "published_ago": "13시간 전",
-    "published_at": "2026-12-09T04:30:00+00:00",
-    "published_raw": "Wed, 9 Dec 2026 04:30:00 GMT"
-  },
-  {
-    "title": "테슬라와 스페이스X의 합병 협상 결렬",
-    "link": "https://www.digitimes.com/news/a20261209PD217/tesla-spacex-merger-elon-musk-production.html",
-    "short_link": "digitimes.com/news/a20261209PD217/tesla-spacex-merger-elon...",
-    "summary": "일론 머스크가 이끄는 테슬라와 스페이스X가 주식 교환 비율과 기업 지배구조 등에 대한 이견을 좁히지 못하면서 합병을 위한 공식 협상이 최종 결렬된 것으로 확인",
-    "published_ago": "13시간 전",
-    "published_at": "2026-12-09T04:21:29+00:00",
-    "published_raw": "Wed, 9 Dec 2026 04:21:29 GMT"
-  },
-  {
-    "title": "중국, 삼성전자와 SK하이닉스 겨냥 NAND 기술 수출 제한 검토",
-    "link": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
-    "short_link": "digitimes.com/news/a20261209VL220/samsung-technology-nand-...",
-    "summary": "중국이 삼성전자와 SK하이닉스에 타격을 줄 수 있는 낸드플래시 설계 기술의 수출 제한을 검토",
-    "published_ago": "14시간 전",
-    "published_at": "2026-12-09T03:55:00+00:00",
-    "published_raw": "Wed, 9 Dec 2026 03:55:00 GMT"
-  },
-  {
-    "title": "어플라이드 머티어리얼즈 서비스 인력 분기당 1,000명 채용",
-    "link": "https://www.digitimes.com/news/a20261209VL211/applied-materials-fab-equipment-online-capacity.html",
-    "short_link": "digitimes.com/news/a20261209VL211/applied-materials-fab-eq...",
-    "summary": "어플라이드 머티어리얼즈는 신규 팹 가동 확대로 인한 장비 지원 수요 급증에 대응하기 위해 서비스 부문 인력을 분기당 약 1,000명씩 채용하고 있다고 발표",
-    "published_ago": "14시간 전",
-    "published_at": "2026-12-09T03:45:48+00:00",
-    "published_raw": "Wed, 9 Dec 2026 03:45:48 GMT"
-  },
-  {
-    "title": "인텔, 2027년 서버 성장의 핵심은 로드맵이 아닌 인텔 3 공급",
-    "link": "https://www.digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadmap-growth.html",
-    "short_link": "digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadm...",
-    "summary": "인텔은 2027년 급성장하는 서버 CPU 시장에서 시장 점유율 확대를 결정짓는 요인이 로드맵 경쟁력보다 인텔 3 웨이퍼와 첨단 패키징 기판의 신속한 공급 능력에 달려 있다고 전망",
-    "published_ago": "15시간 전",
-    "published_at": "2026-12-09T02:47:33+00:00",
-    "published_raw": "Wed, 9 Dec 2026 02:47:33 GMT"
-  },
-  {
-    "title": "14억 정부안에 86억 얹은 국회…반도체 공장 지을 '용접·배관공' 키운다",
-    "link": "https://view.asiae.co.kr/article/2026120908361669834",
-    "short_link": "view.asiae.co.kr/article/2026120908361669834",
-    "summary": "삼성전자와 에스케이하이닉스의 반도체 공장 건설에 투입할 내국인 숙련공 부족을 해결하고자 국회가 100억원의 예산을 확정하고 전문 기능인 양성을 본격화",
-    "published_ago": "16시간 전",
-    "published_at": "2026-12-09T01:55:36+00:00",
-    "published_raw": "2026-12-09T01:55:36+00:00"
-  },
-  {
-    "title": "실탄 215兆 장전한 삼성…반도체 초호황에 투자 시계 빨라진다",
-    "link": "https://n.news.naver.com/mnews/ranking/article/293/0000094470?ntype=RANKING",
-    "short_link": "n.news.naver.com/mnews/ranking/article/293/0000094470",
-    "summary": "삼성전자가 반도체 초호황에 힘입어 215조원에 육박하는 막대한 현금을 확보하면서 미래 성장동력 확보를 위한 대규모 인수합병과 설비투자를 본격화",
-    "published_ago": "16시간 전",
-    "published_at": "2026-12-09T01:36:17+00:00",
-    "published_raw": "2026-12-09T01:36:17+00:00"
-  },
-  {
-    "title": "중국 JCET, AI·HPC·HBM 대응 첨단 패키징 전략 5선 공개",
-    "link": "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
-    "short_link": "digitimes.com/news/a20261208PD225/packaging-jcet-hpc-deman...",
-    "summary": "글로벌 반도체 시장에서 인공지능과 고성능 컴퓨팅 수요가 증가하는 가운데 중국의 OSAT 기업 JCET가 컴퓨팅 전력과 메모리 등을 아우르는 다섯 가지 첨단 패키징 전략을 발표",
-    "published_ago": "16시간 전",
-    "published_at": "2026-12-09T01:22:30+00:00",
-    "published_raw": "Wed, 9 Dec 2026 01:22:30 GMT"
-  },
-  {
-    "title": "미니맥스, AI 추론에서 SSD가 HBM보다 우수하며 비용은 대폭 절감된다고 주장",
-    "link": "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html",
-    "short_link": "digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-infe...",
-    "summary": "중국 모델 개발사인 미니맥스가 KV 캐시를 국산 NVMe 드라이브로 이동시켜 기가바이트당 메모리 비용을 99.4퍼센트 절감하고 처리량을 향상시킨다고 발표",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-09T01:11:18+00:00",
-    "published_raw": "Wed, 9 Dec 2026 01:11:18 GMT"
-  },
-  {
-    "title": "LCY그룹 회장, 세미콘 재팬서 대만·일본 반도체 소재 협력 제안",
-    "link": "https://www.digitimes.com/news/a20261209PD206/materials-lcy-technology-taiwan-manufacturing.html",
-    "short_link": "digitimes.com/news/a20261209PD206/materials-lcy-technology...",
-    "summary": "LCY그룹 보웨이 리 회장이 도쿄에서 열리는 세미콘 재팬 기조연설을 통해 기술 협력과 합작 생산을 통한 대만과 일본 간의 반도체 소재 파트너십 구축을 촉구할 계획",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-09T01:10:26+00:00",
-    "published_raw": "Wed, 9 Dec 2026 01:10:26 GMT"
-  },
-  {
-    "title": "\"한국 반도체, 선수는 있지만 팀이 없어…시스템적 경쟁력 필요\"",
-    "link": "https://www.yna.co.kr/view/AKR20261209047500003?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261209047500003",
-    "summary": "최종현학술원 보고서는 AI 반도체 산업의 경쟁 구도가 개별 칩 성능에서 시스템 경쟁으로 전환됨에 따라 한국이 개별 기업의 역량을 결집해 시스템 단위의 경쟁력을 확보해야 한다고 분석",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-09T01:04:44+00:00",
-    "published_raw": "2026-12-09T01:04:44+00:00"
-  },
-  {
-    "title": "번스틴, 메모리 반도체 가격 2027년 정점 도달 경고",
-    "link": "https://www.digitimes.com/news/a20261208VL220/2027-price-dram-micron-nand-flash.html",
-    "short_link": "digitimes.com/news/a20261208VL220/2027-price-dram-micron-n...",
-    "summary": "번스틴 애널리스트 마크 리는 낸드플래시 가격이 6개월 내에, D램 가격이 1년 안에 정점에 도달할 것으로 전망",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-09T00:55:00+00:00",
-    "published_raw": "Wed, 9 Dec 2026 00:55:00 GMT"
-  },
-  {
-    "title": "사라이언트 반도체, CG세미와 인도 반도체 테스트 협력",
-    "link": "https://www.digitimes.com/news/a20261208VL223/testing-silicon-manufacturing-partnership-design.html",
-    "short_link": "digitimes.com/news/a20261208VL223/testing-silicon-manufact...",
-    "summary": "사라이언트 반도체는 인도 내 파블리스 반도체 기업 성장을 위해 후공정 전문 기업 CG세미와 양해각서를 체결하고 현지 제조 파트너십을 추진",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-09T00:37:43+00:00",
-    "published_raw": "Wed, 9 Dec 2026 00:37:43 GMT"
-  },
-  {
-    "title": "인벤텍, 범용 및 ASIC 서버로 성장 모멘텀 유지",
-    "link": "https://www.digitimes.com/news/a20261208PD238/inventec-shipments-asic-growth-odm.html",
-    "short_link": "digitimes.com/news/a20261208PD238/inventec-shipments-asic-...",
-    "summary": "인벤텍은 2026년 4분기 서버 출하량이 강세를 유지하고 2027년 1분기에도 두 자릿수 성장을 기록할 것으로 전망",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-09T00:36:26+00:00",
-    "published_raw": "Wed, 9 Dec 2026 00:36:26 GMT"
-  },
-  {
-    "title": "한국 펨트론, 대만 거점 구축으로 HBM 및 첨단 패키징 검사 수요 공략",
-    "link": "https://www.digitimes.com/news/a20261208PD232/inspection-taiwan-hbm-equipment-abf-substrate.html",
-    "short_link": "digitimes.com/news/a20261208PD232/inspection-taiwan-hbm-eq...",
-    "summary": "한국의 검사 장비 업체 펨트론이 대만에 새로운 거점을 구축하고 고대역폭 메모리와 첨단 패키징 기판 분야의 검사 장비 수요를 적극적으로 공략할 계획",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-09T00:34:20+00:00",
-    "published_raw": "Wed, 9 Dec 2026 00:34:20 GMT"
-  },
-  {
-    "title": "2028년 맞춤형 AI 칩 HBM 수요 57% 전망",
-    "link": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
-    "short_link": "digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-go...",
-    "summary": "HSBC는 2028년까지 맞춤형 인공지능 칩이 글로벌 고대역폭 메모리 전체 수요의 57퍼센트를 차지할 것으로 전망",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-09T00:20:00+00:00",
-    "published_raw": "Wed, 9 Dec 2026 00:20:00 GMT"
-  },
-  {
-    "title": "\"AI 반도체, 선수는 있는데 팀이 없다\"…최종현학술원, 시스템 경쟁력 주문",
-    "link": "https://www.ddaily.co.kr/page/view/2026120909153274428",
-    "short_link": "ddaily.co.kr/page/view/2026120909153274428",
-    "summary": "한국이 AI 반도체 경쟁에서 생존하려면 개별 칩 성능 확보를 넘어 생태계와 소프트웨어 호환성 등을 통합한 시스템 경쟁력을 높여야 한다는 최종현학술원의 제언이 발표",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-09T00:17:00+00:00",
-    "published_raw": "2026-12-09T00:17:00+00:00"
-  },
-  {
-    "title": "ETRI, 美 실리콘밸리에 첨단 반도체 패키징 공동연구실 구축",
-    "link": "https://www.yna.co.kr/view/AKR20261208121300063?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261208121300063",
-    "summary": "한국전자통신연구원은 미국 스탠퍼드연구소 인터내셔널과 협약을 맺고 내년 6월 실리콘밸리 연구시설 내에 첨단 반도체 패키징 공동연구실을 설립할 계획",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-08T23:33:00+00:00",
-    "published_raw": "2026-12-08T23:33:00+00:00"
-  },
-  {
-    "title": "대만 AI 쿨링 부품사, 11월 역대 최고 매출과 2027년 성장 전망",
-    "link": "https://www.digitimes.com/news/a20261208PD230/revenue-taiwan-cooling-2027-fositek.html",
-    "short_link": "digitimes.com/news/a20261208PD230/revenue-taiwan-cooling-2...",
-    "summary": "대만의 주요 인공지능 냉각 부품 공급업체들이 2026년 11월에 역대 최고 매출을 기록하며 2027년에도 성장세를 이어갈 것으로 전망",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-08T18:36:00+00:00",
-    "published_raw": "Tue, 8 Dec 2026 18:36:00 GMT"
   }
 ]
