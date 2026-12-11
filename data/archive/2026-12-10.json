@@ -1,10 +1,109 @@
 [
   {
+    "title": "대만과 독일, 반도체 및 인공지능 연구 협력 확대",
+    "link": "https://www.digitimes.com/news/a20261209PD244/taiwan-germany-academia-partnership-nstc.html",
+    "short_link": "digitimes.com/news/a20261209PD244/taiwan-germany-academia-...",
+    "summary": "대만과 독일이 타이베이에서 제2차 기술협력 회의를 개최하고 반도체와 인공지능 분야의 양국 연구 협력을 강화",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-10T10:31:14+00:00",
+    "published_raw": "Thu, 10 Dec 2026 10:31:14 GMT"
+  },
+  {
+    "title": "시스텍, AI 및 반도체 수요 급증에 11월 역대 최고 매출 기록",
+    "link": "https://www.digitimes.com/news/a20261209PD243/systex-revenue-demand-infrastructure-2026.html",
+    "short_link": "digitimes.com/news/a20261209PD243/systex-revenue-demand-in...",
+    "summary": "시스텍은 인공지능과 반도체 산업의 지속적인 성장에 힘입어 11월 연결 기준 매출이 49억 2200만 대만달러를 기록하며 사상 최고치를 경신했다고 발표",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-10T10:23:14+00:00",
+    "published_raw": "Thu, 10 Dec 2026 10:23:14 GMT"
+  },
+  {
+    "title": "삼성전자·SK하이닉스·마이크론, CES 2027서 AI 메모리 공개",
+    "link": "https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html",
+    "short_link": "digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-...",
+    "summary": "삼성전자와 SK하이닉스 및 마이크론이 미국 라스베이거스에서 개최되는 CES 2027 행사에서 차세대 인공지능 서버용 메모리 신제품을 대거 선보일 것으로 전망",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-10T10:19:05+00:00",
+    "published_raw": "Thu, 10 Dec 2026 10:19:05 GMT"
+  },
+  {
+    "title": "SK하이닉스 말레이시아에 반도체 후공정 팹 만든다",
+    "link": "https://www.mk.co.kr/news/business/12231337",
+    "short_link": "mk.co.kr/news/business/12231337",
+    "summary": "에스케이하이닉스가 최근 이사회를 열고 말레이시아에 범용 메모리 반도체 패키징과 테스트 등을 담당하는 신규 생산시설을 구축하기로 결정하면서 글로벌 생산망 다변화가 본격화",
+    "published_ago": "15시간 전",
+    "published_at": "2026-12-10T09:40:04+00:00",
+    "published_raw": "2026-12-10T09:40:04+00:00"
+  },
+  {
+    "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
+    "link": "https://www.yna.co.kr/view/AKR20261210187800003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261210187800003",
+    "summary": "에스케이하이닉스가 최근 이사회를 열고 말레이시아에 범용 메모리 패키징 생산 시설을 구축하여 글로벌 생산망 다변화와 후공정 경쟁력 강화를 본격화",
+    "published_ago": "15시간 전",
+    "published_at": "2026-12-10T09:37:11+00:00",
+    "published_raw": "2026-12-10T09:37:11+00:00"
+  },
+  {
+    "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 생산 거점 추진",
+    "link": "https://www.etnews.com/20261210000504",
+    "short_link": "etnews.com/20261210000504",
+    "summary": "에스케이하이닉스가 늘어나는 메모리 수요에 유연하게 대응하고 공급망 환경을 다변화하기 위하여 말레이시아 지역에 범용 메모리 후공정 패키징과 테스트 생산 거점을 구축하는 방침",
+    "published_ago": "15시간 전",
+    "published_at": "2026-12-10T09:00:56+00:00",
+    "published_raw": "2026-12-10T09:00:56+00:00"
+  },
+  {
+    "title": "테슬라·TSMC \"인력 빼오자\"… 삼성 테일러팹 2나노 양산 먹구름",
+    "link": "https://www.mk.co.kr/news/business/12231279",
+    "short_link": "mk.co.kr/news/business/12231279",
+    "summary": "미국 테슬라와 TSMC 등의 공격적인 인재 영입으로 삼성전자의 텍사스 테일러팹에서 숙련 엔지니어 이탈이 가속화되면서 내년 2나노 공정 양산과 초기 가동에 차질이 생길 우려",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-10T08:38:22+00:00",
+    "published_raw": "2026-12-10T08:38:22+00:00"
+  },
+  {
+    "title": "니콘, 대형 패널 리소그래피 장비로 AI 칩 패키징 시장 공략",
+    "link": "https://www.digitimes.com/news/a20261210VL230/nikon-packaging-equipment-ai-chip-panel.html",
+    "short_link": "digitimes.com/news/a20261210VL230/nikon-packaging-equipmen...",
+    "summary": "니콘이 복잡해지는 AI 칩 생산을 위한 대형 패널 리소그래피 장비의 수요 증가에 맞춰 2027년 4월에 신모델을 도입할 계획",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-10T08:20:00+00:00",
+    "published_raw": "Thu, 10 Dec 2026 08:20:00 GMT"
+  },
+  {
+    "title": "중국 YMTC, 우한에 낸드 플래시 공장 4곳 추가 건설 계획 추진",
+    "link": "https://www.digitimes.com/news/a20261210VL229/ymtc-nand-capacity-kioxia-2027.html",
+    "short_link": "digitimes.com/news/a20261210VL229/ymtc-nand-capacity-kioxi...",
+    "summary": "중국 최대 플래시메모리 제조사인 YMTC가 우한에 4개의 공장을 추가로 건설할 계획인 가운데 낸드 가격 하락이 예상되는 시점에 새로운 생산 능력이 시장에 진입할 것으로 관측",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-10T07:55:00+00:00",
+    "published_raw": "Thu, 10 Dec 2026 07:55:00 GMT"
+  },
+  {
+    "title": "일본 HTL, 인도 타타 일렉트로닉스 반도체 공장 지원 시설 구축",
+    "link": "https://www.digitimes.com/news/a20261210VL207/photomask-equipment-supplier-india-fab-manufacturing.html",
+    "short_link": "digitimes.com/news/a20261210VL207/photomask-equipment-supp...",
+    "summary": "일본의 포토마스크 장비 업체 HTL이 인도 구자라트주 돌레라에 타타 일렉트로닉스의 반도체 공장을 지원할 시설을 구축할 계획",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-10T07:53:35+00:00",
+    "published_raw": "Thu, 10 Dec 2026 07:53:35 GMT"
+  },
+  {
+    "title": "SK하이닉스, 중국 의존도 낮추고 말레이시아 메모리 패키징 공장 신설 검토",
+    "link": "https://www.digitimes.com/news/a20261210VL222/sk-hynix-packaging-plant-testing-capacity.html",
+    "short_link": "digitimes.com/news/a20261210VL222/sk-hynix-packaging-plant...",
+    "summary": "SK하이닉스는 D램 생산 능력의 급격한 확대를 대비하고 중국에 집중된 해외 패키징 거점 다변화를 위해 말레이시아에 메모리 반도체 패키징 및 테스트 공장 건립을 검토",
+    "published_ago": "17시간 전",
+    "published_at": "2026-12-10T07:46:35+00:00",
+    "published_raw": "Thu, 10 Dec 2026 07:46:35 GMT"
+  },
+  {
     "title": "SK하이닉스, 말레이시아에 메모리 후공정 거점 구축 검토",
     "link": "https://www.dt.co.kr/article/12100063",
     "short_link": "dt.co.kr/article/12100063",
-    "summary": "SK하이닉스가 메모리 생산 확대에 따른 후공정 물량 증가에 대응하고 공급망 다변화를 위해 말레이시아에 새로운 생산시설 구축을 검토",
-    "published_ago": "7분 전",
+    "summary": "에스케이하이닉스가 인공지능 확산에 따른 메모리 수요 증가에 대응하고 공급망 유연성을 높이기 위해 말레이시아에 범용 메모리 반도체 후공정 생산시설을 새롭게 구축하는 방안을 검토",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-10T07:45:15+00:00",
     "published_raw": "2026-12-10T07:45:15+00:00"
   },
@@ -12,8 +111,8 @@
     "title": "아이에이클라우드, GPU·NPU 함께 쓰는 기술 개발…운영 효율 높인다",
     "link": "https://www.mk.co.kr/news/business/12231092",
     "short_link": "mk.co.kr/news/business/12231092",
-    "summary": "아이에이클라우드가 그래픽처리장치와 신경망처리장치를 통합 관리하는 운영 기술을 개발하고 실증을 마친 뒤 데이터센터 및 기업용 인공지능 시장 공략을 본격화",
-    "published_ago": "38분 전",
+    "summary": "아이에이클라우드가 그래픽처리장치와 신경망처리장치를 통합 운영하고 장애 시 자동 전환을 지원하는 기술을 개발해 데이터센터 효율성을 강화",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-10T07:13:06+00:00",
     "published_raw": "2026-12-10T07:13:06+00:00"
   },
@@ -21,8 +120,8 @@
     "title": "코윈로보틱스, 내년 반도체 공장용 자율이동 로봇 공급 확대",
     "link": "https://zdnet.co.kr/view/?no=20261210151713",
     "short_link": "zdnet.co.kr/view",
-    "summary": "코윈로보틱스가 국내 반도체 제조사 협력사 등록 평가를 완료하고 내년부터 웨이퍼 이송 자율이동로봇의 공급을 확대할 계획",
-    "published_ago": "54분 전",
+    "summary": "코윈로보틱스가 국내 반도체 제조사 협력사 등록 평가를 마치고 내년부터 웨이퍼 이송 자율이동 로봇 공급을 본격화",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-10T06:59:51+00:00",
     "published_raw": "2026-12-10T06:59:51+00:00"
   },
@@ -36,11 +135,20 @@
     "published_raw": "2026-12-10T06:49:14+00:00"
   },
   {
+    "title": "대만 TSMC 11월 매출 63.5% 증가…AI 붐 수혜",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96cTVkRzMwQWFIT245b285OXFmd21UV0dHN1MwZnVZaExnMWlicGJxb1RmMkF3LTJOaHlrdDhIWlJCNHhaV2VTdHUwazVjWEU0RnJIZUZwdGVOdGfSAWBBVV95cUxOMllST25aUmkwN3RlQnlpeklBVm5zS05BVVdjWnhhNUxrN1pFQjZjTGRHS2pvVGxFNnJDd3hLcEM3U3ItNjNYVDBVUWdldmdYWENlUTE0ZC1pczVVTTFWXzQ?oc=5&hl=ko&gl=KR&ceid=KR:ko",
+    "short_link": "news.google.com/rss/articles/CBMiW0FVX3lxTE96cTVkRzMwQWFIT...",
+    "summary": "대만 TSMC의 11월 매출이 AI 수요 확대에 힘입어 전년 동기 대비 63.5% 급증하며 역대 두 번째로 높은 실적을 기록해 삼성전자와의 파운드리 시장 격차 확대를 시사",
+    "published_ago": "18시간 전",
+    "published_at": "2026-12-10T06:49:09+00:00",
+    "published_raw": "Thu, 10 Dec 2026 06:49:09 GMT"
+  },
+  {
     "title": "에이직랜드, 디노티시아와 218억원 규모 AI 반도체 개발 계약",
     "link": "https://www.ddaily.co.kr/page/view/2026121015192060506",
     "short_link": "ddaily.co.kr/page/view/2026121015192060506",
-    "summary": "에이직랜드가 디노티시아와 약 218억원 규모의 인공지능 반도체 개발 계약을 체결하며 고부가가치 프로젝트 수주를 본격화",
-    "published_ago": "1시간 전",
+    "summary": "에이직랜드가 디노티시아와 218억원 규모의 인공지능 반도체 개발 계약을 체결하면서 고부가가치 프로젝트 수주를 지속",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-10T06:49:00+00:00",
     "published_raw": "2026-12-10T06:49:00+00:00"
   },
@@ -48,8 +156,8 @@
     "title": "파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동개발",
     "link": "https://www.ddaily.co.kr/page/view/2026121015021616158",
     "short_link": "ddaily.co.kr/page/view/2026121015021616158",
-    "summary": "파네시아가 미국 원스톱시스템즈와 손잡고 자체 개발한 퓨전 스위치를 탑재한 인공지능 데이터센터용 씨엑스엘 스위치 트레이를 공동으로 개발할 계획",
-    "published_ago": "1시간 전",
+    "summary": "국내 반도체 기업 파네시아가 미국의 고성능 컴퓨팅 기업 OSS와 협력하여 인공지능 데이터센터용 CXL 솔루션과 스위치 트레이를 공동으로 개발하고 어플라이언스 구축을 추진",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-10T06:49:00+00:00",
     "published_raw": "2026-12-10T06:49:00+00:00"
   },
@@ -57,8 +165,8 @@
     "title": "코윈로보틱스, 반도체 웨이퍼 이송 로봇 사업 본격화…내년 공급 확대",
     "link": "https://www.ddaily.co.kr/page/view/2026121015121002027",
     "short_link": "ddaily.co.kr/page/view/2026121015121002027",
-    "summary": "코윈로보틱스가 반도체 팹 내 물류 자동화를 위한 웨이퍼 이송용 자율이동로봇 사업을 본격화하며 내년 공정용 로봇 공급 확대",
-    "published_ago": "1시간 전",
+    "summary": "코윈로보틱스가 국내 반도체 제조사 협력사 등록 평가를 완료하고 웨이퍼 이송용 자율이동로봇의 내년 공장 공급 확대를 추진",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-10T06:48:00+00:00",
     "published_raw": "2026-12-10T06:48:00+00:00"
   },
@@ -102,8 +210,8 @@
     "title": "에이직랜드, 디노티시아와 218억 규모 AI 반도체 개발 계약",
     "link": "https://zdnet.co.kr/view/?no=20261210145910",
     "short_link": "zdnet.co.kr/view",
-    "summary": "국내 유일 TSMC VCA 협력사인 에이직랜드가 디노티시아와 약 218억원 규모의 인공지능 반도체 개발 계약을 체결하고 고부가가치 프로젝트 중심의 사업을 확대",
-    "published_ago": "1시간 전",
+    "summary": "에이직랜드가 디노티시아와 약 218억원 규모의 인공지능 반도체 개발 계약을 체결하며 고부가가치 프로젝트 중심의 사업을 확대",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-10T06:12:53+00:00",
     "published_raw": "2026-12-10T06:12:53+00:00"
   },
@@ -111,8 +219,8 @@
     "title": "반도체 주문 3배 폭증한 트럼프… \"합성다이아몬드·광패키징으로 AI 칩 난제 푼다\"",
     "link": "https://www.ddaily.co.kr/page/view/2026121014490515597",
     "short_link": "ddaily.co.kr/page/view/2026121014490515597",
-    "summary": "트럼프 최고기술책임자가 반도체 고객사 주문의 급증에 대응해 합성다이아몬드와 광패키징 등 레이저 신공정을 활용한 인공지능 칩 제조 난제 해결 방안을 발표",
-    "published_ago": "2시간 전",
+    "summary": "트럼프 최고기술책임자가 반도체 고객사 주문 급증에 대응해 플라즈마 제너레이터 생산 능력을 늘리고 합성다이아몬드 신공정으로 인공지능 칩의 발열과 병목 난제를 풀겠다고 발표",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-10T05:53:00+00:00",
     "published_raw": "2026-12-10T05:53:00+00:00"
   },
@@ -120,8 +228,8 @@
     "title": "전남광주시, 호남 반도체 용수 시설 국비 70% 이상 확보 기대",
     "link": "https://www.yna.co.kr/view/AKR20261210121200054?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261210121200054",
-    "summary": "전남광주통합 특별시가 삼성전자와 에스케이하이닉스 반도체 산단 공업용수 공급을 위한 하수 재이용시설 구축 사업에서 국비 지원율을 70퍼센트 이상 확보할 것으로 기대",
-    "published_ago": "2시간 전",
+    "summary": "전남광주통합 특별시는 반도체 산단 공업용수 공급을 위한 7200억원 규모의 하수 재이용시설 구축 사업에서 70퍼센트 이상의 국비를 확보할 것으로 기대",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-10T05:28:30+00:00",
     "published_raw": "2026-12-10T05:28:30+00:00"
   },
@@ -129,8 +237,8 @@
     "title": "코윈로보틱스, 반도체 웨이퍼 이송 로봇 사업 본격화",
     "link": "https://www.etnews.com/20261210000355",
     "short_link": "etnews.com/20261210000355",
-    "summary": "코윈로보틱스가 웨이퍼 이송 자율이동로봇과 모바일 매니퓰레이터를 중심으로 반도체 로봇 시장에 진출하여 내년부터 공급을 본격화할 계획",
-    "published_ago": "2시간 전",
+    "summary": "코윈로보틱스가 반도체 웨이퍼 이송용 자율이동로봇과 모바일 매니퓰레이터를 중심으로 반도체 로봇 사업을 본격화할 계획이라고 발표",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-10T05:20:28+00:00",
     "published_raw": "2026-12-10T05:20:28+00:00"
   },
@@ -174,8 +282,8 @@
     "title": "올해 경상흑자 급증, 반도체 기업 '여윳돈'이 키웠다…\"투자·배당까지 시차\"",
     "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026121012512388537",
     "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612101251238853...",
-    "summary": "한국은행은 반도체 기업들이 투자와 배당 시차로 유보금을 쌓으면서 올해 경상수지 흑자 규모가 사상 유례없는 수준으로 확대되었다고 분석",
-    "published_ago": "4시간 전",
+    "summary": "한국은행은 올해 경상흑자 급증의 주요 원인으로 반도체 기업의 대규모 순대출 증가를 지목하며 낮은 배당과 투자 부진 등 구조적 요인을 해소해야 한다고 분석",
+    "published_ago": "21시간 전",
     "published_at": "2026-12-10T03:51:23+00:00",
     "published_raw": "2026-12-10T03:51:23+00:00"
   },
@@ -201,8 +309,8 @@
     "title": "반도체로 번 추정 이익 360조, 두 기업 곳간에 잠겨있다",
     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291374.html",
     "short_link": "hani.co.kr/arti/economy/economy_general/1291374.html",
-    "summary": "한국은행 분석에 따르면 삼성전자와 SK하이닉스 등 두 반도체 기업의 올해 연간 순대출 규모가 삼백육십조원을 넘어 수출 호황의 과실이 기업 곳간에 집중",
-    "published_ago": "4시간 전",
+    "summary": "한국은행은 삼성전자와 에스케이하이닉스 두 반도체 기업의 올해 연간 순대출 규모가 360조원을 웃돌며 막대한 이익이 기업 내부에 유보되어 있다는 분석을 발표",
+    "published_ago": "21시간 전",
     "published_at": "2026-12-10T03:04:00+00:00",
     "published_raw": "2026-12-10T03:04:00+00:00"
   },
@@ -282,8 +390,8 @@
     "title": "백악관·실리콘밸리는 반겼지만…미국인 10명 중 7명 \"젠슨 황 복귀 압박 부적절\"",
     "link": "https://www.ddaily.co.kr/page/view/2026121010012512407",
     "short_link": "ddaily.co.kr/page/view/2026121010012512407",
-    "summary": "미국 성인 대상 여론조사 결과 응답자의 71퍼센트가 트럼프 대통령의 젠슨 황 엔비디아 최고경영자 복귀 독려를 부적절하다고 평가",
-    "published_ago": "6시간 전",
+    "summary": "미국 성인 대상 여론조사 결과 응답자의 71퍼센트가 트럼프 대통령의 젠슨 황 엔비디아 최고경영자 복귀 압박을 부적절하다고 평가",
+    "published_ago": "23시간 전",
     "published_at": "2026-12-10T01:02:00+00:00",
     "published_raw": "2026-12-10T01:02:00+00:00"
   },
