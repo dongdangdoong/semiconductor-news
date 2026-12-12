@@ -1,28 +1,55 @@
 [
   {
-    "title": "일본 홋카이도 스페이스포트의 아시아 상업 우주 시장 개척",
+    "title": "대만은 멀어지고, 중국은 맹추격…삼성 파운드리, ‘2나노’ 가 반등 분수령 [칩칩팹팹]",
+    "link": "https://n.news.naver.com/mnews/article/016/0002736198",
+    "short_link": "n.news.naver.com/mnews/article/016/0002736198",
+    "summary": "삼성전자 파운드리사업부가 TSMC의 독주와 SMIC의 맹추격 속에서 2나노 선단 공정 수율 개선과 테일러 1공장 가동을 통해 내년 실적 반등을 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-12T22:00:15+00:00",
+    "published_raw": "2026-12-12T22:00:15+00:00"
+  },
+  {
+    "title": "김현재 교수팀, 거대 결정립 산화물 개발…“차세대 디스플레이·반도체 적용 기대”",
+    "link": "https://www.etnews.com/20261211000213",
+    "short_link": "etnews.com/20261211000213",
+    "summary": "김현재 연세대 교수 연구팀이 기존 대비 21배 큰 평균 17.9마이크로미터 크기의 거대 결정립 산화물 반도체를 개발해 차세대 디스플레이와 메모리 반도체 적용에 대한 기대",
+    "published_ago": "11시간 전",
+    "published_at": "2026-12-12T12:00:00+00:00",
+    "published_raw": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "title": "미국이 반도체 빗장 걸면 중국에서 웃는 기업이 있다는데[주末머니]",
+    "link": "https://view.asiae.co.kr/article/series/2026121116401624460",
+    "short_link": "view.asiae.co.kr/article/series/2026121116401624460",
+    "summary": "미국의 대중국 반도체 수출 통제가 강화되는 가운데 이미 장비를 확보한 창신메모리와 나우라 등 현지 기업이 수혜를 볼 것으로 전망",
+    "published_ago": "13시간 전",
+    "published_at": "2026-12-12T09:43:00+00:00",
+    "published_raw": "2026-12-12T09:43:00+00:00"
+  },
+  {
+    "title": "일본 홋카이도 스페이스포트, 아시아 상업 우주 경쟁의 새로운 거점으로 부상",
     "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
     "short_link": "digitimes.com/news/a20261209VL234/commercial-launch-manufa...",
-    "summary": "글로벌 우주 경제의 상업화로 위성 제조 투자가 이어지며 동아시아 반도체와 정밀 공학 강국들이 항공우주 분야로 산업 영역을 넓히는 중인 것으로 분석",
-    "published_ago": "1시간 전",
+    "summary": "글로벌 우주 경제의 상업화가 가속화되면서 반도체와 정밀 공학의 강점을 가진 동아시아 국가들이 항공우주 부문으로 산업 영토를 확장하고 있는 추세 분석",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-12T06:20:59+00:00",
     "published_raw": "Sat, 12 Dec 2026 06:20:59 GMT"
   },
   {
-    "title": "삼성·TSMC·테슬라, 텍사스서 반도체 엔지니어 확보 경쟁",
+    "title": "텍사스주의 반도체 엔지니어 확보 경쟁",
     "link": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
     "short_link": "digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla...",
-    "summary": "삼성전자의 2나노 양산과 테슬라 등의 반도체 단지 조성 추진으로 텍사스 내 인력 수요가 급증하는 가운데 주요 기업 간 엔지니어 쟁탈전이 본격화",
-    "published_ago": "1시간 전",
+    "summary": "삼성전자의 2나노 양산 준비와 테슬라 등의 반도체 공장 추진으로 인해 텍사스주 내 전문 엔지니어 확보 경쟁이 가속",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-12T06:19:29+00:00",
     "published_raw": "Sat, 12 Dec 2026 06:19:29 GMT"
   },
   {
-    "title": "마이크론, 업계 최초 차량용 LPDDR6 샘플 출하 및 물리적 AI 추진",
+    "title": "마이크론, 업계 최초 차량용 LPDDR6 메모리 샘플 출하",
     "link": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
     "short_link": "digitimes.com/news/a20261211PD236/micron-automotive-lpddr-...",
-    "summary": "마이크론이 업계 최초로 차량용 규격에 부합하는 LPDDR6 메모리 샘플을 출하하면서 차세대 소프트웨어 중심 차량 개발 가속화와 로봇 등 물리적 인공지능 기반 구축을 본격화",
-    "published_ago": "1시간 전",
+    "summary": "마이크론이 차세대 소프트웨어 중심 차량과 물리적 인공지능 시스템 개발을 가속화하기 위해 업계 최초로 차량용 등급의 LPDDR6 메모리 샘플을 출하함에 따라 관련 시장이 본격화",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-12T06:18:28+00:00",
     "published_raw": "Sat, 12 Dec 2026 06:18:28 GMT"
   },
@@ -30,108 +57,27 @@
     "title": "“최초 국산화 개발 성공 반도체 기술 유출”…대형로펌 前 대표 구속기소",
     "link": "https://www.mk.co.kr/news/business/12232594",
     "short_link": "mk.co.kr/news/business/12232594",
-    "summary": "삼성전자가 최초 국산화한 반도체 무인이송시스템 첨단 기술을 유출한 혐의를 받는 대형로펌 전직 대표변호사가 구속 상태로 재판에 넘겨진 것으로 확인",
-    "published_ago": "4시간 전",
+    "summary": "삼성전자가 최초 국산화한 첨단 반도체 무인이송시스템 기술 유출을 주도한 대형로펌 전직 대표변호사가 구속기소되었다는 사실이 확인",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-12T03:56:00+00:00",
     "published_raw": "2026-12-12T03:56:00+00:00"
   },
   {
-    "title": "낸드처럼 쌓는 D램…삼성·SK 차세대 메모리 기술 경쟁 [반도체레이다]",
-    "link": "https://n.news.naver.com/mnews/hotissue/article/138/0002251877?type=series&cid=2000113",
-    "short_link": "n.news.naver.com/mnews/hotissue/article/138/0002251877",
-    "summary": "삼성전자와 SK하이닉스가 국제전자소자학회에서 16단 적층 D램과 수직 게이트 D램 등 차세대 메모리 연구 성과를 공개할 계획",
-    "published_ago": "7시간 전",
-    "published_at": "2026-12-12T00:00:08+00:00",
-    "published_raw": "2026-12-12T00:00:08+00:00"
+    "title": "‘2018년 반도체 악몽’ 재현되나…AI 메모리 피크아웃 가를 ‘3대 시그널’은 [갭 월드]",
+    "link": "https://n.news.naver.com/mnews/hotissue/article/011/0004692110?type=series&cid=2003276",
+    "short_link": "n.news.naver.com/mnews/hotissue/article/011/0004692110",
+    "summary": "AI 메모리 슈퍼사이클 속에서 GPU 임대료와 메모리 현물 가격 및 AI 인프라 기업들의 자금 조달 여건이 향후 반도체 업황의 향방을 가를 주요 변수로 분석",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-12T01:01:09+00:00",
+    "published_raw": "2026-12-12T01:01:09+00:00"
   },
   {
     "title": "낸드처럼 쌓는 D램…삼성·SK 차세대 메모리 기술 경쟁 [반도체레이다]",
     "link": "https://www.ddaily.co.kr/page/view/2026121118293171169",
     "short_link": "ddaily.co.kr/page/view/2026121118293171169",
-    "summary": "삼성전자와 SK하이닉스가 10나노급 이하 D램의 미세공정 한계를 극복하기 위해 트랜지스터 수직 배치와 메모리 셀 적층 등 차세대 D램 기술 개발에 집중",
-    "published_ago": "8시간 전",
+    "summary": "삼성전자와 SK하이닉스가 12일부터 열리는 국제전자소자학회에서 16단 수직 적층 D램과 4F스퀘어 수직 게이트 D램 등 차세대 메모리 기술 연구 성과를 공개할 계획",
+    "published_ago": "23시간 전",
     "published_at": "2026-12-12T00:00:00+00:00",
     "published_raw": "2026-12-12T00:00:00+00:00"
-  },
-  {
-    "title": "해양산업·AI 융합 선도 'K-해양 AI산업 거버넌스' 14일 출범",
-    "link": "https://www.yna.co.kr/view/AKR20261210090700051?section=industry/technology-science",
-    "short_link": "yna.co.kr/view/AKR20261210090700051",
-    "summary": "부산의 주력 해양산업과 인공지능 융합을 주도할 산학연관 상설 협력체인 K해양 AI 산업 거버넌스 위원회가 오는 14일 출범식을 열고 본격적인 활동에 돌입할 계획",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-11T23:00:07+00:00",
-    "published_raw": "2026-12-11T23:00:07+00:00"
-  },
-  {
-    "title": "배터리 공장 87시간 올스톱…사이버 공격, 반도체 등 향한다면",
-    "link": "https://www.mt.co.kr/industry/2026/12/12/2026121114475742268",
-    "short_link": "mt.co.kr/industry/2026/12/12/2026121114475742268",
-    "summary": "엘지에너지솔루션이 랜섬웨어로 추정되는 사이버 공격을 받아 글로벌 생산시설의 가동을 일제히 중단했다가 순차적으로 재개한 가운데 반도체 등 다른 첨단 산업으로 위협이 확산될 가능성",
-    "published_ago": "8시간 전",
-    "published_at": "2026-12-11T23:00:00+00:00",
-    "published_raw": "2026-12-11T23:00:00+00:00"
-  },
-  {
-    "title": "中 반도체 장비 수리까지 막히나…美 규제에 대만 '반색'",
-    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026121111412955441",
-    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612111141295544...",
-    "summary": "미국의 대중국 반도체 장비 수출과 유지보수 규제 강화로 인해 타이완의 티에스엠씨와 장비 부품 기업들이 최대 수혜를 입을 것으로 예상",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-11T23:00:00+00:00",
-    "published_raw": "2026-12-11T23:00:00+00:00"
-  },
-  {
-    "title": "\"AI 반도체 큰 장 선다\"…삼성·SK, 차세대 메모리 기술 경쟁 한눈에 [미리보는 CES 2027②]",
-    "link": "https://www.newsis.com/view/NISX20261211_0003905974",
-    "short_link": "newsis.com/view/NISX20261211_0003905974",
-    "summary": "삼성전자와 SK하이닉스가 차세대 메모리 기술 경쟁을 펼치며 인공지능 반도체 시장에서의 입지를 강화",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-11T21:32:24+00:00",
-    "published_raw": "2026-12-11T21:32:24+00:00"
-  },
-  {
-    "title": "양자 컴퓨팅 가속화와 적용 분야에 대한 분석",
-    "link": "https://www.digitimes.com/news/a20261208PD215/columns-quantum-computing-data.html",
-    "short_link": "digitimes.com/news/a20261208PD215/columns-quantum-computin...",
-    "summary": "100에서 200개의 논리적 큐비트를 갖춘 일반 내결함성 양자 컴퓨터가 약 2년 내에 양산 단계에 진입할 것으로 전망",
-    "published_ago": "14시간 전",
-    "published_at": "2026-12-11T17:33:00+00:00",
-    "published_raw": "Fri, 11 Dec 2026 17:33:00 GMT"
-  },
-  {
-    "title": "대만 전자·바이오 산업 융합, 의료 공급망 재편 본격화",
-    "link": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html",
-    "short_link": "digitimes.com/news/a20261209PD223/biotech-medical-taiwan-e...",
-    "summary": "대만에서 전자 기업들이 바이오 기업의 제조 공정 개발을 지원하며 정밀 제조와 광학 기술 등을 생명공학 연구개발에 접목해 의료 공급망을 재편하는 방침",
-    "published_ago": "14시간 전",
-    "published_at": "2026-12-11T17:01:00+00:00",
-    "published_raw": "Fri, 11 Dec 2026 17:01:00 GMT"
-  },
-  {
-    "title": "아시아태평양 지역의 GPU 수요 급증과 AI 공급망 규제 리스크",
-    "link": "https://www.digitimes.com/news/a20261211PD208/gpu-supply-chain-demand-taiwan-nvidia.html",
-    "short_link": "digitimes.com/news/a20261211PD208/gpu-supply-chain-demand-...",
-    "summary": "미국의 인공지능 칩 수출 통제 확대와 엄격한 선적 심사로 인해 아시아태평양 지역의 고성능 그래픽처리장치 수요가 급증하는 가운데 주요 공급망에서 선적 지연이 발생할 것으로 예상",
-    "published_ago": "22시간 전",
-    "published_at": "2026-12-11T09:10:47+00:00",
-    "published_raw": "Fri, 11 Dec 2026 09:10:47 GMT"
-  },
-  {
-    "title": "해진공, 해양산업 인공지능 전환 중소기업으로 확대",
-    "link": "https://www.yna.co.kr/view/AKR20261211154200051?section=industry/technology-science",
-    "short_link": "yna.co.kr/view/AKR20261211154200051",
-    "summary": "한국해양진흥공사가 해운 및 항만 분야의 인공지능 전환 성과를 바탕으로 내년부터 지원 대상을 중소기업과 선박 단위까지 확대",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-11T08:35:56+00:00",
-    "published_raw": "2026-12-11T08:35:56+00:00"
-  },
-  {
-    "title": "창요우, 11월 매출 중 반도체 장비 부품 비중 15% 기록",
-    "link": "https://www.digitimes.com/news/a20261211PD227/tsang-yow-equipment-revenue-shipments-demand.html",
-    "short_link": "digitimes.com/news/a20261211PD227/tsang-yow-equipment-reve...",
-    "summary": "창요우는 고마진 전공정 반도체 장비 및 산업용 기계 부품의 강력한 출하와 전장 OEM 시장의 지속적인 수요에 힘입어 11월과 2026년 첫 11개월 동안의 연결 매출이 상승",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-11T08:20:00+00:00",
-    "published_raw": "Fri, 11 Dec 2026 08:20:00 GMT"
   }
 ]
