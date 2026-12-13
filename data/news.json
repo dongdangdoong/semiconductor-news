@@ -1,83 +1,164 @@
 [
   {
-    "title": "대만은 멀어지고, 중국은 맹추격…삼성 파운드리, ‘2나노’ 가 반등 분수령 [칩칩팹팹]",
-    "link": "https://n.news.naver.com/mnews/article/016/0002736198",
-    "short_link": "n.news.naver.com/mnews/article/016/0002736198",
-    "summary": "삼성전자 파운드리사업부가 TSMC의 독주와 SMIC의 맹추격 속에서 2나노 선단 공정 수율 개선과 테일러 1공장 가동을 통해 내년 실적 반등을 추진",
+    "title": "삼성, 리벨리온에 2억달러… 토종 AI칩 키운다",
+    "link": "https://www.dt.co.kr/article/12100397",
+    "short_link": "dt.co.kr/article/12100397",
+    "summary": "삼성전자가 국내 AI 반도체 스타트업 리벨리온에 2억달러 규모의 투자를 추진하며 메모리와 시스템 반도체 생태계 육성에 나설 전망",
+    "published_ago": "28분 전",
+    "published_at": "2026-12-13T09:44:54+00:00",
+    "published_raw": "2026-12-13T09:44:54+00:00"
+  },
+  {
+    "title": "삼성, 하이닉스와 HBM 점유율 격차 1년 만에 ‘한 자릿수’로 추격",
+    "link": "https://www.hani.co.kr/arti/economy/marketing/1291787.html",
+    "short_link": "hani.co.kr/arti/economy/marketing/1291787.html",
+    "summary": "올해 3분기 세계 고대역폭메모리 시장에서 에스케이하이닉스와 삼성전자의 매출액 기준 점유율 격차가 9퍼센트포인트로 좁혀지며 삼성이 맹렬히 추격하고 있는 것으로 분석",
     "published_ago": "1시간 전",
-    "published_at": "2026-12-12T22:00:15+00:00",
-    "published_raw": "2026-12-12T22:00:15+00:00"
+    "published_at": "2026-12-13T08:34:00+00:00",
+    "published_raw": "2026-12-13T08:34:00+00:00"
   },
   {
-    "title": "김현재 교수팀, 거대 결정립 산화물 개발…“차세대 디스플레이·반도체 적용 기대”",
-    "link": "https://www.etnews.com/20261211000213",
-    "short_link": "etnews.com/20261211000213",
-    "summary": "김현재 연세대 교수 연구팀이 기존 대비 21배 큰 평균 17.9마이크로미터 크기의 거대 결정립 산화물 반도체를 개발해 차세대 디스플레이와 메모리 반도체 적용에 대한 기대",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-12T12:00:00+00:00",
-    "published_raw": "2026-12-12T12:00:00+00:00"
+    "title": "두산, 반도체 소재 영토 확장…실트론 이어 이번엔 유리기판",
+    "link": "https://www.mk.co.kr/news/business/12233024",
+    "short_link": "mk.co.kr/news/business/12233024",
+    "summary": "(주)두산은 반도체용 실리콘 웨이퍼에 이어 차세대 유리기판 분야로 사업 영역을 넓히기 위해 관련 기술을 보유한 기업에 소규모 투자를 단행하며 진입 가능성을 검토",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-13T08:24:47+00:00",
+    "published_raw": "2026-12-13T08:24:47+00:00"
   },
   {
-    "title": "미국이 반도체 빗장 걸면 중국에서 웃는 기업이 있다는데[주末머니]",
-    "link": "https://view.asiae.co.kr/article/series/2026121116401624460",
-    "short_link": "view.asiae.co.kr/article/series/2026121116401624460",
-    "summary": "미국의 대중국 반도체 수출 통제가 강화되는 가운데 이미 장비를 확보한 창신메모리와 나우라 등 현지 기업이 수혜를 볼 것으로 전망",
-    "published_ago": "13시간 전",
-    "published_at": "2026-12-12T09:43:00+00:00",
-    "published_raw": "2026-12-12T09:43:00+00:00"
+    "title": "SK하이닉스, GSA어워즈 아태 반도체 기업상",
+    "link": "https://www.mk.co.kr/news/business/12232969",
+    "short_link": "mk.co.kr/news/business/12232969",
+    "summary": "SK하이닉스가 글로벌 반도체 연합체인 GSA가 주관하는 어워즈에서 아시아태평양 지역의 우수 반도체 기업으로 선정되어 글로벌 경쟁력을 공식적으로 확인",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-13T08:04:38+00:00",
+    "published_raw": "2026-12-13T08:04:38+00:00"
   },
   {
-    "title": "일본 홋카이도 스페이스포트, 아시아 상업 우주 경쟁의 새로운 거점으로 부상",
-    "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
-    "short_link": "digitimes.com/news/a20261209VL234/commercial-launch-manufa...",
-    "summary": "글로벌 우주 경제의 상업화가 가속화되면서 반도체와 정밀 공학의 강점을 가진 동아시아 국가들이 항공우주 부문으로 산업 영토를 확장하고 있는 추세 분석",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-12T06:20:59+00:00",
-    "published_raw": "Sat, 12 Dec 2026 06:20:59 GMT"
+    "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피",
+    "link": "https://n.news.naver.com/mnews/article/030/0003496350",
+    "short_link": "n.news.naver.com/mnews/article/030/0003496350",
+    "summary": "브로드컴과 일본 토판의 합작사 AST가 내년 싱가포르에 월 1만5000장 규모의 반도체 유리기판 파일럿 라인을 구축할 예정이어서 삼성전기와의 치열한 경쟁이 예상",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-13T08:01:07+00:00",
+    "published_raw": "2026-12-13T08:01:07+00:00"
   },
   {
-    "title": "텍사스주의 반도체 엔지니어 확보 경쟁",
-    "link": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-    "short_link": "digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla...",
-    "summary": "삼성전자의 2나노 양산 준비와 테슬라 등의 반도체 공장 추진으로 인해 텍사스주 내 전문 엔지니어 확보 경쟁이 가속",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-12T06:19:29+00:00",
-    "published_raw": "Sat, 12 Dec 2026 06:19:29 GMT"
+    "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피",
+    "link": "https://www.etnews.com/20261213000087",
+    "short_link": "etnews.com/20261213000087",
+    "summary": "브로드컴과 일본 토판의 합작사가 싱가포르에 반도체 유리기판 파일럿 라인을 내년 구축할 예정이며 기존 삼성전기와의 치열한 경쟁이 예상",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-13T08:00:00+00:00",
+    "published_raw": "2026-12-13T08:00:00+00:00"
   },
   {
-    "title": "마이크론, 업계 최초 차량용 LPDDR6 메모리 샘플 출하",
-    "link": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
-    "short_link": "digitimes.com/news/a20261211PD236/micron-automotive-lpddr-...",
-    "summary": "마이크론이 차세대 소프트웨어 중심 차량과 물리적 인공지능 시스템 개발을 가속화하기 위해 업계 최초로 차량용 등급의 LPDDR6 메모리 샘플을 출하함에 따라 관련 시장이 본격화",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-12T06:18:28+00:00",
-    "published_raw": "Sat, 12 Dec 2026 06:18:28 GMT"
+    "title": "삼성전자, 국내 AI 팹리스 리벨리온에 3000억 투자 검토",
+    "link": "https://www.mt.co.kr/industry/2026/12/13/2026121316431247652",
+    "short_link": "mt.co.kr/industry/2026/12/13/2026121316431247652",
+    "summary": "삼성전자가 국내 인공지능 반도체 설계 기업 리벨리온에 미국 법인을 통하여 3000억원 규모의 제3자 배정 유상증자 참여를 통한 지분 투자를 검토",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-13T07:58:44+00:00",
+    "published_raw": "2026-12-13T07:58:44+00:00"
   },
   {
-    "title": "“최초 국산화 개발 성공 반도체 기술 유출”…대형로펌 前 대표 구속기소",
-    "link": "https://www.mk.co.kr/news/business/12232594",
-    "short_link": "mk.co.kr/news/business/12232594",
-    "summary": "삼성전자가 최초 국산화한 첨단 반도체 무인이송시스템 기술 유출을 주도한 대형로펌 전직 대표변호사가 구속기소되었다는 사실이 확인",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-12T03:56:00+00:00",
-    "published_raw": "2026-12-12T03:56:00+00:00"
+    "title": "삼성전자, 토종 AI칩 팹리스 리벨리온에 3000억원 지분투자 추진",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01725286645678192&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "삼성전자가 국내 인공지능 반도체 설계 전문기업인 리벨리온을 대상으로 3000억원 규모의 지분 투자를 검토하고 양사 간의 협력 관계를 더욱 강화할 추진",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-13T07:07:59+00:00",
+    "published_raw": "2026-12-13T07:07:59+00:00"
   },
   {
-    "title": "‘2018년 반도체 악몽’ 재현되나…AI 메모리 피크아웃 가를 ‘3대 시그널’은 [갭 월드]",
-    "link": "https://n.news.naver.com/mnews/hotissue/article/011/0004692110?type=series&cid=2003276",
-    "short_link": "n.news.naver.com/mnews/hotissue/article/011/0004692110",
-    "summary": "AI 메모리 슈퍼사이클 속에서 GPU 임대료와 메모리 현물 가격 및 AI 인프라 기업들의 자금 조달 여건이 향후 반도체 업황의 향방을 가를 주요 변수로 분석",
-    "published_ago": "22시간 전",
-    "published_at": "2026-12-12T01:01:09+00:00",
-    "published_raw": "2026-12-12T01:01:09+00:00"
+    "title": "AI 투자 '돈줄' 건재할까…오라클·마이크론 실적 촉각",
+    "link": "https://n.news.naver.com/mnews/article/009/0005777108",
+    "short_link": "n.news.naver.com/mnews/article/009/0005777108",
+    "summary": "인공지능 반도체 투자 자금줄에 대한 의문이 커지는 가운데 오라클과 마이크론의 실적 발표를 앞두고 향후 실적과 투자비 및 이자 부담을 함께 따져보며 주가 향방에 미칠 영향을 주목",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-13T07:04:23+00:00",
+    "published_raw": "2026-12-13T07:04:23+00:00"
   },
   {
-    "title": "낸드처럼 쌓는 D램…삼성·SK 차세대 메모리 기술 경쟁 [반도체레이다]",
-    "link": "https://www.ddaily.co.kr/page/view/2026121118293171169",
-    "short_link": "ddaily.co.kr/page/view/2026121118293171169",
-    "summary": "삼성전자와 SK하이닉스가 12일부터 열리는 국제전자소자학회에서 16단 수직 적층 D램과 4F스퀘어 수직 게이트 D램 등 차세대 메모리 기술 연구 성과를 공개할 계획",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-12T00:00:00+00:00",
-    "published_raw": "2026-12-12T00:00:00+00:00"
+    "title": "하나마이크론, 2.5D 패키징 기술 이달 개발 완료…AI 반도체 생태계 참전",
+    "link": "https://www.etnews.com/20261211000240",
+    "short_link": "etnews.com/20261211000240",
+    "summary": "하나마이크론이 인공지능 반도체용 첨단 패키징 기술 개발을 이달 마무리하고 2028년 상용화를 추진",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-13T07:00:00+00:00",
+    "published_raw": "2026-12-13T07:00:00+00:00"
+  },
+  {
+    "title": "AI발 암호 위협에 보안장비 교체 바람…메모리 새 수요 열린다",
+    "link": "https://www.dt.co.kr/article/12100355",
+    "short_link": "dt.co.kr/article/12100355",
+    "summary": "인공지능과 양자컴퓨터 발전에 따른 새로운 암호체계 도입으로 글로벌 보안 인프라 교체 바람이 불면서 메모리 반도체 시장의 새로운 수요가 확대",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-13T06:42:12+00:00",
+    "published_raw": "2026-12-13T06:42:12+00:00"
+  },
+  {
+    "title": "삼성전자, 리벨리온에 3000억 투자 추진…AI 반도체 동맹 강화",
+    "link": "https://www.dt.co.kr/article/12100349",
+    "short_link": "dt.co.kr/article/12100349",
+    "summary": "삼성전자가 2억달러 규모의 직접 투자를 추진하여 지분 5~6%를 확보하고 파운드리와 메모리 기술 협력을 다지며 AI 반도체 생태계 내 전략적 동맹을 강화",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-13T06:34:12+00:00",
+    "published_raw": "2026-12-13T06:34:12+00:00"
+  },
+  {
+    "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토",
+    "link": "https://www.etnews.com/20261213000096",
+    "short_link": "etnews.com/20261213000096",
+    "summary": "삼성전자가 국내 인공지능 반도체 설계 기업 리벨리온에 삼천억원 규모의 지분 투자를 논의하는 가운데 양사의 협력 관계가 자본 제휴로 확대될 전망",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-13T06:31:24+00:00",
+    "published_raw": "2026-12-13T06:31:24+00:00"
+  },
+  {
+    "title": "Baseball becomes K-drama's latest obsession",
+    "link": "https://n.news.naver.com/mnews/ranking/article/044/0000293370?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/044/0000293370",
+    "summary": "한국 야구위원회가 3년 연속 관중 신기록을 경신하며 젊은 층을 중심으로 인기를 끌자 방송사들이 다양한 야구 소재 신작 드라마를 선보이면서 관련 콘텐츠 제작이 확대",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-13T06:15:09+00:00",
+    "published_raw": "2026-12-13T06:15:09+00:00"
+  },
+  {
+    "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
+    "link": "https://www.yna.co.kr/view/AKR20261213029000054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261213029000054",
+    "summary": "전남광주통합특별시는 호남권 반도체 클러스터와 국가 AI 연산 인프라, 첨단 냉각장비 생산시설을 유기적으로 연계해 AI 산업 핵심 거점으로 도약하겠다는 구상을 발표",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-13T03:51:24+00:00",
+    "published_raw": "2026-12-13T03:51:24+00:00"
+  },
+  {
+    "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
+    "link": "https://www.yna.co.kr/view/AKR20261213029000054?section=industry/technology-science",
+    "short_link": "yna.co.kr/view/AKR20261213029000054",
+    "summary": "전남광주는 호남권 반도체 클러스터와 국가 AI 연산 인프라 및 냉각장비 생산시설을 연계해 AI 산업 거점으로 도약할 계획",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-13T03:51:24+00:00",
+    "published_raw": "2026-12-13T03:51:24+00:00"
+  },
+  {
+    "title": "SK하이닉스, 2년 연속 GSA 우수 아태 반도체 기업상 수상",
+    "link": "https://www.mt.co.kr/industry/2026/12/13/2026121310500613033",
+    "short_link": "mt.co.kr/industry/2026/12/13/2026121310500613033",
+    "summary": "에스케이하이닉스가 미국 산타클라라에서 열린 지에스에이 어워즈 이천이십육에서 제품 경쟁력과 시장 성과를 인정받아 이년 연속 우수 아시아 태평양 반도체 기업상을 수상했다고 발표",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-13T02:08:18+00:00",
+    "published_raw": "2026-12-13T02:08:18+00:00"
+  },
+  {
+    "title": "SK하이닉스, 글로벌 메모리 기술력 입증…GSA 아시아 태평양 부문 2년 연속 수상",
+    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026121310374385194",
+    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612131037438519...",
+    "summary": "에스케하이닉스가 지에스에이 어워즈에서 우수 아시아 태평양 반도체 기업상을 수상하며 글로벌 메모리 기술력과 인공지능 시장에서의 경쟁력을 인정받았음이 확인",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-13T01:37:44+00:00",
+    "published_raw": "2026-12-13T01:37:44+00:00"
   }
 ]
