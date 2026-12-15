@@ -1,362 +1,461 @@
 [
   {
-    "title": "‘변신의 대가’ 후지필름도… IT 소부장, 반도체 사업 속속 진출",
-    "link": "https://www.dt.co.kr/article/12100603",
-    "short_link": "dt.co.kr/article/12100603",
-    "summary": "인공지능 열풍과 주력 사업 성장 둔화로 대만과 일본 및 한국의 IT 소부장 기업들이 기존 제조 기술을 활용해 첨단 패키징과 유리기판 등 반도체 관련 사업으로 영역을 확장하는 진입",
+    "title": "서울중앙지법 \"유진테크, 해리어-M 파트북 원본 제출하라\"",
+    "link": "https://zdnet.co.kr/view/?no=20261215182020",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "서울중앙지방법원이 유진테크에 반도체 공정 원자층증착 장비 해리어-M의 파트북 국문 원본 제출을 요청하면서 일본 코쿠사이와의 특허침해소송 비교 심리가 본격화",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-15T09:24:27+00:00",
+    "published_raw": "2026-12-15T09:24:27+00:00"
+  },
+  {
+    "title": "\"AI 시대 메모리, 시스템 잠재력 실현이 새 가치\"",
+    "link": "https://www.dt.co.kr/article/12100811",
+    "short_link": "dt.co.kr/article/12100811",
+    "summary": "SK하이닉스 손윤익 부사장이 IEDM 2026 기조연설에서 AI 시대에는 데이터를 빠르고 효율적으로 공급해 시스템의 잠재력을 실현하는 것이 새로운 가치가 된다고 강조",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-15T09:19:01+00:00",
+    "published_raw": "2026-12-15T09:19:01+00:00"
+  },
+  {
+    "title": "공정위, '청주-제주 좌석 유지의무' 어긴 진에어에 107억 이행강제금",
+    "link": "https://www.mt.co.kr/industry/2026/12/15/2026121516552759291",
+    "short_link": "mt.co.kr/industry/2026/12/15/2026121516552759291",
+    "summary": "공정거래위원회가 대한항공과 아시아나항공 기업결합 승인 조건인 청주-제주 노선 좌석 공급 유지 의무를 위반한 진에어에 약 107억원의 이행강제금을 부과한 사실을 확인",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-15T09:06:02+00:00",
+    "published_raw": "2026-12-15T09:06:02+00:00"
+  },
+  {
+    "title": "리벨리온, “같은 예산으로 GPU보다 3배 처리…공공 AI 인프라 국산 NPU로”",
+    "link": "https://www.mk.co.kr/news/business/12234952",
+    "short_link": "mk.co.kr/news/business/12234952",
+    "summary": "리벨리온이 첫 공공부문 콘퍼런스에서 같은 예산으로 그래픽처리장치 대비 삼 배 더 많은 인공지능 응답을 처리하는 국산 신경망처리장치 도입의 필요성을 강조",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-15T08:51:07+00:00",
+    "published_raw": "2026-12-15T08:51:07+00:00"
+  },
+  {
+    "title": "호남 반도체 국가산단 438만평으로 확대… 예타 면제도 추진",
+    "link": "https://www.dt.co.kr/article/12100790",
+    "short_link": "dt.co.kr/article/12100790",
+    "summary": "정부가 기업들의 투자 일정에 맞춰 호남권 반도체 국가산업단지 규모를 당초 계획보다 75퍼센트 늘린 438만평으로 확대하고 예비타당성조사 면제를 추진",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:44:53+00:00",
+    "published_raw": "2026-12-15T08:44:53+00:00"
+  },
+  {
+    "title": "늘어난 호남 반도체 산단 188만평…전남광주시 \"환영\"(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261215132551054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215132551054",
+    "summary": "국무회의 의결로 호남권 반도체 첨단 국가산업단지 조성 면적이 기존보다 188만평 늘어난 438만평으로 확정되면서 생산시설과 정주 기능을 아우르는 복합 산업 거점으로 확장될 전망",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:41:55+00:00",
+    "published_raw": "2026-12-15T08:41:55+00:00"
+  },
+  {
+    "title": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
+    "link": "https://www.yna.co.kr/view/AKR20261215171700003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215171700003",
+    "summary": "SK하이닉스는 인공지능 시대의 메모리 반도체 경쟁이 용량과 가격 중심에서 탈피해 고객별 맞춤형 제품 공급 중심으로 재편될 것이라고 전망",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:40:13+00:00",
+    "published_raw": "2026-12-15T08:40:13+00:00"
+  },
+  {
+    "title": "리벨리온 \"기존 GPU 인프라에 NPU 접목…공공 AX 비용 부담 낮출 것\"",
+    "link": "https://n.news.naver.com/mnews/article/138/0002252224",
+    "short_link": "n.news.naver.com/mnews/article/138/0002252224",
+    "summary": "리벨리온이 기존 그래픽처리장치 인프라와 국산 신경망처리장치를 병행하는 하이브리드 전략을 통해 공공부문의 인공지능 전환 시장 공략을 본격화",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:37:07+00:00",
+    "published_raw": "2026-12-15T08:37:07+00:00"
+  },
+  {
+    "title": "리벨리온 \"기존 GPU 인프라에 NPU 접목…공공 AX 비용 부담 낮출 것\"",
+    "link": "https://www.ddaily.co.kr/page/view/2026121517242896799",
+    "short_link": "ddaily.co.kr/page/view/2026121517242896799",
+    "summary": "리벨리온은 기존 그래픽처리장치 인프라에 국산 신경망처리장치를 접목하는 하이브리드 전략을 통해 공공부문의 인공지능 전환 시장 공략을 본격화",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:36:00+00:00",
+    "published_raw": "2026-12-15T08:36:00+00:00"
+  },
+  {
+    "title": "평면에서 수직으로 … 삼성 '3D D램' 기술 공개",
+    "link": "https://www.mk.co.kr/news/business/12234871",
+    "short_link": "mk.co.kr/news/business/12234871",
+    "summary": "삼성전자가 국제전자소자학회에서 평면 미세화의 한계를 극복하기 위해 메모리 셀을 수직으로 쌓아 올리는 차세대 3D D램 설계 전략인 VS-DRAM 구현 기술을 발표",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:30:20+00:00",
+    "published_raw": "2026-12-15T08:30:20+00:00"
+  },
+  {
+    "title": "LG이노텍, 韓·베트남에 3조 투자… \"반도체 기판 강화\"",
+    "link": "https://www.dt.co.kr/article/12100784",
+    "short_link": "dt.co.kr/article/12100784",
+    "summary": "LG이노텍이 AI 수요 대응과 반도체 기판 사업 경쟁력 강화를 위해 한국과 베트남 생산 공장 구축 및 설비 확충에 총 3조원의 대규모 투자를 추진",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:25:07+00:00",
+    "published_raw": "2026-12-15T08:25:07+00:00"
+  },
+  {
+    "title": "LG이노텍, 반도체 기판 사업에 3조 투자…\"핵심사업으로 육성\"(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261215164151003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215164151003",
+    "summary": "LG이노텍이 반도체 기판 사업을 핵심 사업으로 육성하기 위해 국내와 베트남에 총 3조원 규모의 대규모 투자를 단행하며 고수익 고부가 제품 중심의 포트폴리오 고도화를 본격화",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:23:41+00:00",
+    "published_raw": "2026-12-15T08:23:41+00:00"
+  },
+  {
+    "title": "엔비디아, 아마존에 AI 칩 1년 외상 줬다",
+    "link": "https://n.news.naver.com/mnews/article/023/0004015523",
+    "short_link": "n.news.naver.com/mnews/article/023/0004015523",
+    "summary": "엔비디아가 아마존과 메타 등 빅테크 고객사들의 자체 인공지능 칩 개발 견제와 투자의 지속을 유도하기 위해 수백억 달러 규모의 칩 구매 대금 지급 기한을 연장하며 지원",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:18:12+00:00",
+    "published_raw": "2026-12-15T08:18:12+00:00"
+  },
+  {
+    "title": "LG이노텍, 반도체 기판에 3조 투자…AI 고점론 \"수요 급증\"",
+    "link": "https://www.mt.co.kr/industry/2026/12/15/2026121516394917525",
+    "short_link": "mt.co.kr/industry/2026/12/15/2026121516394917525",
+    "summary": "엘지이노텍이 인공지능 산업발 수요 폭증에 대응하고 첨단 반도체 기판 시장 공략을 가속화하기 위해 국내외 생산시설 구축과 설비 고도화에 총 3조 원을 투자가 결정됨에 따른 투자",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T08:15:22+00:00",
+    "published_raw": "2026-12-15T08:15:22+00:00"
+  },
+  {
+    "title": "\"올 세계 반도체 장비 매출 244조원\"…역대 최대치 경신",
+    "link": "https://zdnet.co.kr/view/?no=20261215163052",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "올해 전 세계 반도체 장비 매출이 인공지능 연산 수요 증가와 첨단 메모리 설비 투자에 힘입어 전년 대비 35.1% 늘어난 244조원에 달하며 역대 최대치를 기록할 전망",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T07:59:10+00:00",
+    "published_raw": "2026-12-15T07:59:10+00:00"
+  },
+  {
+    "title": "튜링 드라이브, 일본 공급망 활용해 미국 시장 진입 추진",
+    "link": "https://www.digitimes.com/news/a20261215PD221/automakers-software-autonomous-driving-taiwan.html",
+    "short_link": "digitimes.com/news/a20261215PD221/automakers-software-auto...",
+    "summary": "자율주행 소프트웨어 기업 튜링 드라이브가 연구개발 능력이 부족한 중소 완성차 업체와 상용 특수 목적 차량을 공략하기 위해 일본의 기업 공급망을 활용하여 미국 시장에 진출할 계획",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-15T07:45:00+00:00",
+    "published_raw": "Tue, 15 Dec 2026 07:45:00 GMT"
+  },
+  {
+    "title": "용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
+    "link": "https://www.yna.co.kr/view/AKR20261215156300061?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215156300061",
+    "summary": "경기도 용인시 처인구 원삼면 SK하이닉스 반도체 클러스터 건설 현장에서 공사용 가설 선로 이상으로 정전이 발생해 승강기에 갇힌 근로자 8명이 무사히 구조된 것으로 확인",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-15T07:39:01+00:00",
+    "published_raw": "2026-12-15T07:39:01+00:00"
+  },
+  {
+    "title": "마테크, 키사이트의 200Gbps 플랫폼으로 실리콘 포토닉스 테스트 확대",
+    "link": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
+    "short_link": "digitimes.com/news/a20261215PD202/silicon-photonics-testin...",
+    "summary": "마테크가 키사이트와 협력하여 200Gbps를 지원하는 실리콘 포토닉스 광 송수신기 테스트 시스템을 구축하며 분석 역량을 강화",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-15T07:30:00+00:00",
+    "published_raw": "Tue, 15 Dec 2026 07:30:00 GMT"
+  },
+  {
+    "title": "삼성전자와 SK하이닉스, IEDM 2026에서 차세대 D램 설계 공개 경쟁",
+    "link": "https://www.digitimes.com/news/a20261215VL219/dram-samsung-sk-hynix-capacitor-design.html",
+    "short_link": "digitimes.com/news/a20261215VL219/dram-samsung-sk-hynix-ca...",
+    "summary": "인공지능 메모리 수요 증가로 인하여 기존 한계를 극복하기 위한 고집적 D램 기술 개발이 가속",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-15T07:27:38+00:00",
+    "published_raw": "Tue, 15 Dec 2026 07:27:38 GMT"
+  },
+  {
+    "title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case",
+    "link": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
+    "short_link": "digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-s...",
+    "summary": "미디어텍이 구글의 텐서 프로세싱 유닛 v9 양산을 대비하여 TSMC와 인텔의 하이브리드 첨단 패키징 도입을 검토",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-15T07:20:00+00:00",
+    "published_raw": "Tue, 15 Dec 2026 07:20:00 GMT"
+  },
+  {
+    "title": "SK하이닉스 \"메모리가 곧 AI 성능\"…'맞춤형 AI 메모리' 전략 공개",
+    "link": "https://www.asiae.co.kr/article/enterprise-CEO/2026121516094205306",
+    "short_link": "asiae.co.kr/article/enterprise-CEO/2026121516094205306",
+    "summary": "에스케이하이닉스가 국제전자소자학회에서 웨이퍼 본딩과 설계 기술 공동 최적화를 결합한 통합 인공지능 메모리 플랫폼 구축 전략을 발표",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-15T07:09:42+00:00",
+    "published_raw": "2026-12-15T07:09:42+00:00"
+  },
+  {
+    "title": "'호남권 반도체 국가산단 조성안' 국무회의 의결...산단부지 188만평 늘어",
+    "link": "https://zdnet.co.kr/view/?no=20261215160109",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "국토교통부가 국무회의에서 의결된 호남권 반도체 첨단 국가산업단지 조성안을 통해 산단 부지를 기존보다 188만평 늘어난 총 438만평 규모로 본격적인 추진",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-15T07:01:09+00:00",
+    "published_raw": "2026-12-15T07:01:09+00:00"
+  },
+  {
+    "title": "SK하이닉스, 'IEDM 2026'서 AI 메모리 논문 12편 발표… 웨이퍼 본딩·DTCO 혁신 공개",
+    "link": "https://www.ddaily.co.kr/page/view/2026121514140811803",
+    "short_link": "ddaily.co.kr/page/view/2026121514140811803",
+    "summary": "SK하이닉스가 세계 최고 권위의 반도체 소자 학회에서 웨이퍼 본딩과 설계 최적화를 통한 AI 메모리 혁신 기술 논문 열두 편을 발표",
     "published_ago": "7시간 전",
-    "published_at": "2026-12-14T10:10:18+00:00",
-    "published_raw": "2026-12-14T10:10:18+00:00"
+    "published_at": "2026-12-15T06:52:00+00:00",
+    "published_raw": "2026-12-15T06:52:00+00:00"
   },
   {
-    "title": "키움증권, 1Q27 낸드·2Q27 범용 D램 가격 하락 전망",
-    "link": "https://www.digitimes.com/news/a20261214VL220/dram-2027-nand-nand-flash-demand.html",
-    "short_link": "digitimes.com/news/a20261214VL220/dram-2027-nand-nand-flas...",
-    "summary": "키움증권은 PC와 스마트폰 수요 약화로 인하여 2027년 1분기 낸드플래시와 2분기 범용 D램 가격이 예상보다 일찍 하락 국면에 진입할 것이라는 전망",
+    "title": "‘2D 초고속 비휘발성 메모리’ 기술로 제재 돌파 중국 메모리 스타트업 창잉 울트라 메모리 [고든 정의 TECH+]",
+    "link": "https://n.news.naver.com/mnews/hotissue/article/081/0003709061?type=series&cid=1057683",
+    "short_link": "n.news.naver.com/mnews/hotissue/article/081/0003709061",
+    "summary": "중국 푸단 대학 연구팀이 설립한 메모리 스타트업 창잉 울트라 메모리가 2D 반도체 기반의 초고속 플래시 메모리 상용화를 추진",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-15T06:27:11+00:00",
+    "published_raw": "2026-12-15T06:27:11+00:00"
+  },
+  {
+    "title": "늘어난 호남 반도체 산단 188만평 용도는…팹 추가 조성 주목",
+    "link": "https://www.yna.co.kr/view/AKR20261215132500054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215132500054",
+    "summary": "국무회의 의결로 438만평 규모로 확대된 호남권 반도체 첨단 국가산업단지에 생산시설 외에 소부장 및 정주 기능을 갖춘 복합 산업 거점이 추가로 조성될 전망",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-15T06:23:40+00:00",
+    "published_raw": "2026-12-15T06:23:40+00:00"
+  },
+  {
+    "title": "박성현 리벨리온 \"한국을 'NPU의 고향'으로...대형 상용화 한 발짝 남아\"",
+    "link": "https://zdnet.co.kr/view/?no=20261215151251",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "국내 AI 반도체 기업 리벨리온이 공공부문 인공지능 전환 시장의 포문을 연 가운데 박성현 대표가 국산 NPU의 대규모 상용화가 임박했다며 한국을 NPU의 고향으로 만들겠다고 강조",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-15T06:22:19+00:00",
+    "published_raw": "2026-12-15T06:22:19+00:00"
+  },
+  {
+    "title": "“대규모 상용화까지 한 발짝”…리벨리온, 韓 NPU 세계 강국 도전",
+    "link": "https://www.mk.co.kr/news/it/12234631",
+    "short_link": "mk.co.kr/news/it/12234631",
+    "summary": "박성현 리벨리온 대표가 공공부문 AI 전환 콘퍼런스에서 5년에서 10년 뒤 한국을 NPU 본고장으로 만들겠다는 포부를 밝히며 대규모 상용화를 위한 원팀 코리아 협력과 지원을 강조",
     "published_ago": "8시간 전",
-    "published_at": "2026-12-14T09:26:41+00:00",
-    "published_raw": "Mon, 14 Dec 2026 09:26:41 GMT"
+    "published_at": "2026-12-15T05:44:54+00:00",
+    "published_raw": "2026-12-15T05:44:54+00:00"
   },
   {
-    "title": "삼성전자, 리벨리온 투자 검토에 차세대 'R200' 칩 파운드리 향방 주목",
-    "link": "https://zdnet.co.kr/view/?no=20261214162400",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "삼성전자가 인공지능 반도체 팹리스 리벨리온에 대한 지분 투자를 검토하며 차세대 R200 칩의 파운드리 위탁 생산 향방에 이목이 집중",
+    "title": "메모리 품귀에 '재생 D램' 스마트폰 급증…내년 5천만대 전망",
+    "link": "https://www.yna.co.kr/view/AKR20261215116000017?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215116000017",
+    "summary": "AI와 서버용 메모리 수요 급증으로 모바일용 공급이 부족해지면서 중고 부품에서 추출한 재생 메모리를 탑재한 스마트폰 출하량이 내년 5천만대 이상으로 증가할 전망",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-15T05:22:16+00:00",
+    "published_raw": "2026-12-15T05:22:16+00:00"
+  },
+  {
+    "title": "호남권 반도체 국가산단 438만평 규모로 조성…예타 면제 추진",
+    "link": "https://www.yna.co.kr/view/AKR20261215102800003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215102800003",
+    "summary": "정부가 호남권 반도체 첨단 국가산업단지를 당초 계획보다 188만평 늘어난 438만평 규모로 조성하고 예비타당성조사 면제를 추진하기로 확대",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-15T05:03:21+00:00",
+    "published_raw": "2026-12-15T05:03:21+00:00"
+  },
+  {
+    "title": "광주 반도체클러스터 250만평 → 438만평으로…1.7배 더 커졌다",
+    "link": "https://www.mk.co.kr/news/economy/12234570",
+    "short_link": "mk.co.kr/news/economy/12234570",
+    "summary": "정부가 광주 군공항 일대에 조성하는 호남권 반도체 첨단 국가산업단지 규모를 당초 계획했던 250만평에서 438만평으로 75퍼센트 늘리기로 발표",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-15T04:50:09+00:00",
+    "published_raw": "2026-12-15T04:50:09+00:00"
+  },
+  {
+    "title": "삼성전자, 차세대 HBM4E 양산 시점 2027년 3월로 앞당겨",
+    "link": "https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html",
+    "short_link": "digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-product...",
+    "summary": "삼성전자가 차세대 고대역폭 메모리인 HBM4E의 양산 시점을 당초 일정보다 약 3개월 앞당긴 2027년 3월로 조정하여 본격화",
     "published_ago": "9시간 전",
-    "published_at": "2026-12-14T08:52:12+00:00",
-    "published_raw": "2026-12-14T08:52:12+00:00"
+    "published_at": "2026-12-15T04:14:25+00:00",
+    "published_raw": "Tue, 15 Dec 2026 04:14:25 GMT"
   },
   {
-    "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
-    "link": "https://zdnet.co.kr/view/?no=20261214174542",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "한국수출입은행이 온디바이스 AI 반도체 팹리스 기업인 딥엑스에 200억원을 직접 투자하여 차세대 제품 개발과 글로벌 시장 진출을 뒷받침할 계획",
+    "title": "2026년 모바일 SoC 출하량 20% 감소 전망",
+    "link": "https://www.digitimes.com/news/a20261215PD213/shipments-soc-sales-flagship-2026.html",
+    "short_link": "digitimes.com/news/a20261215PD213/shipments-soc-sales-flag...",
+    "summary": "카운터포인트리서치는 메모리 가격 상승과 평균 판매가격 인상 부담으로 인해 2026년 전 세계 모바일 시스템온칩 출하량이 전년 대비 20퍼센트 감소할 것이라고 전망",
     "published_ago": "9시간 전",
-    "published_at": "2026-12-14T08:51:45+00:00",
-    "published_raw": "2026-12-14T08:51:45+00:00"
+    "published_at": "2026-12-15T03:58:26+00:00",
+    "published_raw": "Tue, 15 Dec 2026 03:58:26 GMT"
   },
   {
-    "title": "인텔, 2027년 위험 생산 앞두고 14A 공정 수율 향상 발표",
-    "link": "https://www.digitimes.com/news/a20261214PD236/intel-production-2027-capacity-manufacturing.html",
-    "short_link": "digitimes.com/news/a20261214PD236/intel-production-2027-ca...",
-    "summary": "인텔이 2027년 위험 생산을 앞두고 14A 반도체 제조 공정의 결함 밀도 감소를 기록하며 고객사들과 역량 평가를 진행 중이라고 발표",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-14T08:43:53+00:00",
-    "published_raw": "Mon, 14 Dec 2026 08:43:53 GMT"
-  },
-  {
-    "title": "LS, 방산용 희토류 금속 내달 본격 양산",
-    "link": "https://www.mk.co.kr/news/business/12233854",
-    "short_link": "mk.co.kr/news/business/12233854",
-    "summary": "LS에코에너지가 베트남 법인에서 사마륨 금속 생산시설을 준공하고 방산용 희토류 금속 양산에 착수하면서 대체 수요 선점에 나설 본격화",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-14T08:27:46+00:00",
-    "published_raw": "2026-12-14T08:27:46+00:00"
-  },
-  {
-    "title": "'차량용 D램' 갑자기 치고나간 美마이크론",
-    "link": "https://www.mk.co.kr/news/business/12233853",
-    "short_link": "mk.co.kr/news/business/12233853",
-    "summary": "마이크론이 차세대 저전력 D램인 LPDDR6의 차량용 샘플을 업계 최초로 출하하며 스마트폰 시장을 건너뛰고 자율주행차와 휴머노이드용 반도체 시장 진입을 본격화",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-14T08:27:45+00:00",
-    "published_raw": "2026-12-14T08:27:45+00:00"
-  },
-  {
-    "title": "모리스 창 TSMC 창업자, AI 칩 성장에 따른 대만 전력 부족 우려 제기",
-    "link": "https://www.digitimes.com/news/a20261214PD233/tsmc-morris-chang-taiwan-growth-expansion.html",
-    "short_link": "digitimes.com/news/a20261214PD233/tsmc-morris-chang-taiwan...",
-    "summary": "TSMC 창업자 모리스 창이 인공지능 반도체 성장에 따른 급격한 전력 수요를 대만의 전력망 확장이 따라가지 못해 구조적 한계와 차질이 발생할 가능성",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-14T08:20:00+00:00",
-    "published_raw": "Mon, 14 Dec 2026 08:20:00 GMT"
-  },
-  {
-    "title": "전남광주시, 반도체 정주 여건 신속 행정협의체 가동",
-    "link": "https://www.yna.co.kr/view/AKR20261214152800054?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261214152800054",
-    "summary": "전남광주통합특별시는 호남 반도체 산업단지의 정주 여건을 신속하게 조성하기 위해 관계 기관들이 참여하는 행정협의체 회의를 개최하고 인허가 쟁점 사전 조정과 제도 개선을 추진",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-14T08:15:16+00:00",
-    "published_raw": "2026-12-14T08:15:16+00:00"
-  },
-  {
-    "title": "삼성전자, 3분기 SK하이닉스와 HBM 점유율 격차 9%포인트로 좁혀",
-    "link": "https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html",
-    "short_link": "digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm...",
-    "summary": "삼성전자가 2026년 3분기 글로벌 고대역폭 메모리 시장에서 HBM4 판매를 확대하며 SK하이닉스와의 점유율 격차를 9포인트로 좁힌 것으로 확인",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-14T08:07:26+00:00",
-    "published_raw": "Mon, 14 Dec 2026 08:07:26 GMT"
-  },
-  {
-    "title": "리얼텍과 웰트렌드, PC 경기 침체 속에서도 방어력 유지",
-    "link": "https://www.digitimes.com/news/a20261214PD219/pc-revenue-realtek-weltrend-cpu.html",
-    "short_link": "digitimes.com/news/a20261214PD219/pc-revenue-realtek-weltr...",
-    "summary": "메모리와 CPU 가격 상승으로 PC 수요가 위축된 가운데 네트워킹과 인공지능 서버 냉각 사업을 영위하는 기업들이 상대적으로 견조한 실적을 기록하면서 시장의 주목",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-14T07:58:00+00:00",
-    "published_raw": "Mon, 14 Dec 2026 07:58:00 GMT"
-  },
-  {
-    "title": "삼성전자, 반도체 부문 스마트 글래스 반입 한시적 금지",
-    "link": "https://www.digitimes.com/news/a20261214PD232/samsung-smart-glasses-cybersecurity-security-policy.html",
-    "short_link": "digitimes.com/news/a20261214PD232/samsung-smart-glasses-cy...",
-    "summary": "삼성전자가 보안 유지를 위해 DX 부문에서는 특정 조건 하에 허용하면서도 핵심 기밀을 다루는 DS 부문에서는 스마트 글래스 반입을 한시적으로 금지하는 방침",
-    "published_ago": "9시간 전",
-    "published_at": "2026-12-14T07:55:00+00:00",
-    "published_raw": "Mon, 14 Dec 2026 07:55:00 GMT"
-  },
-  {
-    "title": "'방산의 두뇌' 국산화 날개…국방반도체법 시행에, K방산 AI 생태계 확장 추진",
-    "link": "https://www.newsis.com/view/NISX20261214_0003908248",
-    "short_link": "newsis.com/view/NISX20261214_0003908248",
-    "summary": "방산의 두뇌 역할을 하는 국방반도체의 국산화를 목표로 관련 법이 시행되면서 K방산의 인공지능 생태계가 본격적으로 추진",
+    "title": "브로드컴과 일본 토판, 2027년 싱가포르에 반도체 유리 기판 파일럿 라인 구축 계획",
+    "link": "https://www.digitimes.com/news/a20261215PD217/broadcom-glass-substrate-toppan-2027-ast.html",
+    "short_link": "digitimes.com/news/a20261215PD217/broadcom-glass-substrate...",
+    "summary": "브로드컴과 토판이 AI 칩 수요 증가에 대응하기 위해 2027년 싱가포르에 반도체 유리 기판 파일럿 생산 라인을 구축할 계획",
     "published_ago": "10시간 전",
-    "published_at": "2026-12-14T07:53:46+00:00",
-    "published_raw": "2026-12-14T07:53:46+00:00"
+    "published_at": "2026-12-15T03:23:36+00:00",
+    "published_raw": "Tue, 15 Dec 2026 03:23:36 GMT"
   },
   {
-    "title": "Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips",
-    "link": "https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html",
-    "short_link": "digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-b...",
-    "summary": "전직 오픈에이아이 연구원의 보고서에 따르면 텐센트와 알리바바의 최신 인공지능 모델이 미국의 수출 통제를 받는 엔비디아의 블랙웰 그래픽 처리 장치 기반에서 개발된 것으로 확인",
+    "title": "구글, 제미나이 수요 대응 위해 오라클 GPU 클러스터 임대",
+    "link": "https://www.digitimes.com/news/a20261215VL206/google-oracle-demand-gpu-gemini.html",
+    "short_link": "digitimes.com/news/a20261215VL206/google-oracle-demand-gpu...",
+    "summary": "구글은 제미나이 모델에 대한 급증하는 수요를 충족시키기 위해 자체 인프라를 확장하는 동시에 오라클 클라우드의 그래픽처리장치 클러스터를 임대할 계획",
     "published_ago": "10시간 전",
-    "published_at": "2026-12-14T07:50:13+00:00",
-    "published_raw": "Mon, 14 Dec 2026 07:50:13 GMT"
+    "published_at": "2026-12-15T03:15:00+00:00",
+    "published_raw": "Tue, 15 Dec 2026 03:15:00 GMT"
   },
   {
-    "title": "중국 HBM3E 부족으로 2027년 AI 가속기 LPDDR5 전환 가속",
-    "link": "https://www.digitimes.com/news/a20261214VL212/hbm3e-hbm-lpddr5-cxmt-2027.html",
-    "short_link": "digitimes.com/news/a20261214VL212/hbm3e-hbm-lpddr5-cxmt-20...",
-    "summary": "모건스탠리 분석에 따르면 중국산 HBM3E 공급 부족 현상으로 인하여 2027년까지 국내 GPU 출하량의 절반가량이 LPDDR5 기반 설계로 전환",
+    "title": "SK하이닉스, 일본에 첫 반도체 패키징 공장 건립 검토",
+    "link": "https://www.digitimes.com/news/a20261215VL204/sk-hynix-plant-packaging-investment-manufacturing.html",
+    "short_link": "digitimes.com/news/a20261215VL204/sk-hynix-plant-packaging...",
+    "summary": "SK하이닉스는 인공지능 메모리 수요 증가에 대응하기 위해 일본 미야기현에 첫 번째 반도체 패키징 및 테스트 공장 건립을 검토",
     "published_ago": "10시간 전",
-    "published_at": "2026-12-14T07:40:20+00:00",
-    "published_raw": "Mon, 14 Dec 2026 07:40:20 GMT"
+    "published_at": "2026-12-15T02:43:02+00:00",
+    "published_raw": "Tue, 15 Dec 2026 02:43:02 GMT"
   },
   {
-    "title": "\"호남 반도체 성공 관건은 인재 양성·산업생태계 구축\"",
-    "link": "https://www.yna.co.kr/view/AKR20261214137000054?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261214137000054",
-    "summary": "전남광주시의회 정책토론회에서 호남권 반도체 클러스터의 성공을 위해 2030년까지 전문 인재 2만5천명을 양성하고 종합적인 발전 전략을 추진",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-14T07:17:49+00:00",
-    "published_raw": "2026-12-14T07:17:49+00:00"
-  },
-  {
-    "title": "대만과 한국 스타트업 협력으로 AI 공급망 확장",
-    "link": "https://www.digitimes.com/news/a20261214PD230/taiwan-startup-smart-manufacturing-supply-chain-market.html",
-    "short_link": "digitimes.com/news/a20261214PD230/taiwan-startup-smart-man...",
-    "summary": "대만과 한국이 반도체와 하드웨어를 넘어 컴퓨팅 자원 관리와 기업용 애플리케이션 등 인공지능 산업 전반으로 협력을 확대",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-14T07:06:27+00:00",
-    "published_raw": "Mon, 14 Dec 2026 07:06:27 GMT"
-  },
-  {
-    "title": "삼성전자, V8·V9 낸드 성능 강화…'고속' 제품 만든다",
-    "link": "https://zdnet.co.kr/view/?no=20261214135631",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "삼성전자가 차세대 낸드 투자 지연과 대외적 불확실성에 대응하기 위해 8세대 및 9세대 낸드의 데이터 처리속도를 높인 고속 제품을 개발",
+    "title": "695조 '반도체' 매출 절반 휩쓴 '메모리'..삼전닉스 존재감 더 커졌다",
+    "link": "https://www.mt.co.kr/industry/2026/12/15/2026121510424991494",
+    "short_link": "mt.co.kr/industry/2026/12/15/2026121510424991494",
+    "summary": "메모리 반도체 수요 확대에 힘입어 올해 3분기 전 세계 반도체 매출이 695조원을 돌파한 가운데 메모리가 절반 이상을 차지하면서 삼성전자와 SK하이닉스의 존재감이 커질 것으로 전망",
     "published_ago": "11시간 전",
-    "published_at": "2026-12-14T06:43:39+00:00",
-    "published_raw": "2026-12-14T06:43:39+00:00"
+    "published_at": "2026-12-15T02:40:00+00:00",
+    "published_raw": "2026-12-15T02:40:00+00:00"
   },
   {
-    "title": "“中 희토류 무기화 맞선다”… LS, 방산용 특수자석 양산 시동",
-    "link": "https://www.mk.co.kr/news/business/12233620",
-    "short_link": "mk.co.kr/news/business/12233620",
-    "summary": "LS에코에너지가 중국의 희토류 수출 통제에 대응하여 내년 1월 베트남 호찌민 생산법인에서 방산용 사마륨 금속 양산을 본격화하며 대체 공급망을 확보",
+    "title": "화웨이 에릭 쉬, 중국 반도체 제조 한계 극복 위한 디자인 역량 집중 강조",
+    "link": "https://www.digitimes.com/news/a20261215VL202/huawei-design-chairman-ascend-materials.html",
+    "short_link": "digitimes.com/news/a20261215VL202/huawei-design-chairman-a...",
+    "summary": "화웨이의 에릭 쉬 순환회장이 중국의 반도체 제조 기술이 글로벌 선두와 상당한 격차를 보일 것으로 진단하며 설계 역량을 통한 돌파구 마련을 강조",
     "published_ago": "11시간 전",
-    "published_at": "2026-12-14T05:58:11+00:00",
-    "published_raw": "2026-12-14T05:58:11+00:00"
+    "published_at": "2026-12-15T02:30:00+00:00",
+    "published_raw": "Tue, 15 Dec 2026 02:30:00 GMT"
   },
   {
-    "title": "태광그룹, 계열사 경영진 대상 공정거래 교육…준법경영 강화",
-    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026121414472360998",
-    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612141447236099...",
-    "summary": "태광그룹이 주요 계열사 대표와 임직원 80여명을 대상으로 공정거래 자율준수 프로그램 교육을 진행하며 준법경영 체계를 점검하고 실효성을 높여 나갈 계획",
+    "title": "Samsung Foundry's No. 2 lead shrinks to 0.3pp in 3Q26, SMIC closes in",
+    "link": "https://www.digitimes.com/news/a20261215VL201/samsung-smic-samsung-foundry-revenue-2nm.html",
+    "short_link": "digitimes.com/news/a20261215VL201/samsung-smic-samsung-fou...",
+    "summary": "트렌드포스에 따르면 2026년 3분기 삼성전자의 파운드리 매출은 전분기 대비 5.2% 증가했으나 점유율은 5.4%로 하락하며 중국 SMIC와의 격차가 0.3%포인트로 축소",
+    "published_ago": "11시간 전",
+    "published_at": "2026-12-15T02:04:16+00:00",
+    "published_raw": "Tue, 15 Dec 2026 02:04:16 GMT"
+  },
+  {
+    "title": "한국-네덜란드 경제안보대화 개최…\"반도체공급망 협력 심화\"",
+    "link": "https://www.yna.co.kr/view/AKR20261215080400504?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215080400504",
+    "summary": "외교부는 네덜란드 헤이그에서 제3차 경제안보대화를 개최하여 반도체 등 첨단산업 분야에서 양국 간의 호혜적 협력을 지속하기로 협력",
+    "published_ago": "11시간 전",
+    "published_at": "2026-12-15T01:58:40+00:00",
+    "published_raw": "2026-12-15T01:58:40+00:00"
+  },
+  {
+    "title": "오라클 인공지능 설비투자, 베라 루빈 양산 앞두고 하반기 둔화",
+    "link": "https://www.digitimes.com/news/a20261215VL200/oracle-rubin-capex-capacity-2027.html",
+    "short_link": "digitimes.com/news/a20261215VL200/oracle-rubin-capex-capac...",
+    "summary": "오라클의 회계연도 2027년 상반기 자본 지출이 사상 최대치를 기록한 이후 엔비디아의 베라 루빈 역량 공급을 앞두고 하반기에는 급격히 둔화될 전망",
+    "published_ago": "11시간 전",
+    "published_at": "2026-12-15T01:46:35+00:00",
+    "published_raw": "Tue, 15 Dec 2026 01:46:35 GMT"
+  },
+  {
+    "title": "케너론 NPU, 차세대 산업혁명 인공지능 도입 가속",
+    "link": "https://www.digitimes.com/news/a20261214PD241/kneron-adoption-data-ceo-development.html",
+    "short_link": "digitimes.com/news/a20261214PD241/kneron-adoption-data-ceo...",
+    "summary": "글로벌 인공지능 산업이 대규모 데이터센터를 넘어 엣지 컴퓨팅과 실생활 응용 분야로 확장되는 새로운 기술적 전환기를 맞이하고 있음이 확인",
     "published_ago": "12시간 전",
-    "published_at": "2026-12-14T05:47:24+00:00",
-    "published_raw": "2026-12-14T05:47:24+00:00"
+    "published_at": "2026-12-15T01:25:50+00:00",
+    "published_raw": "Tue, 15 Dec 2026 01:25:50 GMT"
   },
   {
-    "title": "삼성 '수직 적층' vs SK '무(無)커패시터'…IEDM 2026서 미래 D램 표준 진검승부",
-    "link": "https://www.etnews.com/20261214000360",
-    "short_link": "etnews.com/20261214000360",
-    "summary": "삼성전자와 SK하이닉스가 IEDM 2026에서 각각 16층 수직 적층 3D D램과 무커패시터 4F2 D램 등 차세대 기술을 공개하며 주도권 확보",
+    "title": "YMTC홀딩스 이사회 개편 단행, 사이먼 양 사내이사 퇴임",
+    "link": "https://www.digitimes.com/news/a20261214PD240/ymtc-chairman-ceo-business-xmc.html",
+    "short_link": "digitimes.com/news/a20261214PD240/ymtc-chairman-ceo-busine...",
+    "summary": "중국 반도체 기업 와이엠티씨홀딩스가 최근 이사회 개편을 단행하고 사이먼 양 이사가 퇴임하는 등의 경영진 변경 절차를 완료한 사실을 발표",
     "published_ago": "12시간 전",
-    "published_at": "2026-12-14T05:46:29+00:00",
-    "published_raw": "2026-12-14T05:46:29+00:00"
+    "published_at": "2026-12-15T01:09:48+00:00",
+    "published_raw": "Tue, 15 Dec 2026 01:09:48 GMT"
   },
   {
-    "title": "대만 LCD 생산 능력 축소가 자극하는 OLED 전환",
-    "link": "https://www.digitimes.com/news/a20261214PD216/demand-display-capacity-lcd-taiwan.html",
-    "short_link": "digitimes.com/news/a20261214PD216/demand-display-capacity-...",
-    "summary": "디스플레이 산업의 수요 양극화와 중국의 확장에 대응해 대만 패널 업들의 가동률 조정이 가속화되면서 IT용 유기발광다이오드 시장으로의 전환이 본격화",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-14T05:40:00+00:00",
-    "published_raw": "Mon, 14 Dec 2026 05:40:00 GMT"
+    "title": "닛케이 \"SK하이닉스, 日에 반도체 공장 신설 검토\"...SK \"확정된 바 없다\"",
+    "link": "https://zdnet.co.kr/view/?no=20261215090118",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "SK하이닉스가 인공지능 반도체 수요 급증에 대응해 일본 미야기현에 최대 수천억 엔 규모의 후공정 공장 신설을 검토",
+    "published_ago": "13시간 전",
+    "published_at": "2026-12-15T00:08:34+00:00",
+    "published_raw": "2026-12-15T00:08:34+00:00"
   },
   {
-    "title": "대만, TSMC 등 참여하는 배출권거래제 시범 플랫폼 출범",
-    "link": "https://www.digitimes.com/news/a20261214PD207/taiwan-umc-tsmc-ase-2027.html",
-    "short_link": "digitimes.com/news/a20261214PD207/taiwan-umc-tsmc-ase-2027...",
-    "summary": "대만이 TSMC 등 주요 반도체 기업들이 참여하는 가운데 산업계 탄소 배출 감축을 위한 배출권거래제 시범 플랫폼을 공식적으로 발표",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-14T05:32:32+00:00",
-    "published_raw": "Mon, 14 Dec 2026 05:32:32 GMT"
-  },
-  {
-    "title": "제휴API로 KTX 예매 ‘1초’ 완료…모두의AI 고도화 과제는",
-    "link": "https://www.ddaily.co.kr/page/view/2026121414215386993",
-    "short_link": "ddaily.co.kr/page/view/2026121414215386993",
-    "summary": "과학기술정보통신부 주관으로 출시된 모두의에이아이 행사를 통해 카카오와 SK텔레콤 및 KT 등이 제휴 에이전트 서비스를 선보이며 고도화와 함께 서비스 연내 출시를 계획",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-14T05:26:00+00:00",
-    "published_raw": "2026-12-14T05:26:00+00:00"
-  },
-  {
-    "title": "삼성디스플레이, 중국 패널 제조사 제기 미국 OLED 특허 항소심 승소",
-    "link": "https://www.digitimes.com/news/a20261214PD227/sdc-patent-panel-tcl-technology.html",
-    "short_link": "digitimes.com/news/a20261214PD227/sdc-patent-panel-tcl-tec...",
-    "summary": "삼성디스플레이가 중국 패널 제조사들이 제기한 미국 OLED 특허 무효 소송 항소심에서 승리하며 핵심 기술 보호를 확보",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-14T05:04:32+00:00",
-    "published_raw": "Mon, 14 Dec 2026 05:04:32 GMT"
-  },
-  {
-    "title": "수은, 피지컬 AI 반도체 기업 '딥엑스'에 200억원 직접투자",
-    "link": "https://www.yna.co.kr/view/AKR20261214097800002?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261214097800002",
-    "summary": "한국수출입은행은 온디바이스 인공지능 반도체 전문기업인 딥엑스에 200억원을 직접 투입하여 차세대 제품 개발과 수출 확대를 지원할 계획",
-    "published_ago": "12시간 전",
-    "published_at": "2026-12-14T04:58:58+00:00",
-    "published_raw": "2026-12-14T04:58:58+00:00"
-  },
-  {
-    "title": "대만 AIDC 첨단 제트기 프로그램 후속 사업 전환",
-    "link": "https://www.digitimes.com/news/a20261214PD218/aidc-business-aircraft-chairman-military.html",
-    "short_link": "digitimes.com/news/a20261214PD218/aidc-business-aircraft-c...",
-    "summary": "대만 에이아이디씨는 9일 투자자 설명회를 통해 2026년 9월 훈련기 프로그램 종료 이후 군용기 사업 공백을 메우기 위해 유지보수와 정비 등 군수 지원 사업으로의 전환을 본격화",
+    "title": "중국 AI 반도체 스타트업, 향후 5년간 생존 시험대에 직면",
+    "link": "https://www.digitimes.com/news/a20261214VL221/ai-chip-smic-manufacturing-design-president.html",
+    "short_link": "digitimes.com/news/a20261214VL221/ai-chip-smic-manufacturi...",
+    "summary": "중국 SMIC 공동 창업자가 향후 5년 동안 다수의 중국 AI 반도체 스타트업이 생존하기 어려울 것이라고 경고하며 통합적 접근을 촉구한 가운데 상장사들은 상반기 매출이 크게 증가",
     "published_ago": "14시간 전",
-    "published_at": "2026-12-14T03:06:02+00:00",
-    "published_raw": "Mon, 14 Dec 2026 03:06:02 GMT"
+    "published_at": "2026-12-14T23:37:05+00:00",
+    "published_raw": "Mon, 14 Dec 2026 23:37:05 GMT"
   },
   {
-    "title": "가온칩스, 퓨리오사AI 차세대 반도체 개발 프로젝트 참여",
-    "link": "https://www.etnews.com/20261214000226",
-    "short_link": "etnews.com/20261214000226",
-    "summary": "가온칩스가 296억원 규모의 퓨리오사AI 차세대 데이터센터용 AI 반도체 설계 및 통합 지원 프로젝트에 참여하여 양사 간의 협력 체계를 긴밀히 강화",
-    "published_ago": "15시간 전",
-    "published_at": "2026-12-14T02:52:03+00:00",
-    "published_raw": "2026-12-14T02:52:03+00:00"
+    "title": "SK하이닉스, AI 메모리 비용 절감 위한 SSD 테스트 진행",
+    "link": "https://www.digitimes.com/news/a20261214VL222/sk-hynix-ssd-dram-testing-capacity.html",
+    "short_link": "digitimes.com/news/a20261214VL222/sk-hynix-ssd-dram-testin...",
+    "summary": "SK하이닉스는 클라우드 운영자의 인공지능 작업 처리 과정에서 비싼 디램 의존도를 낮추고 용량을 확장하기 위해 솔리드스테이트드라이브를 활용하는 메모리 시스템을 테스트하는 중임이 확인",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-14T22:48:01+00:00",
+    "published_raw": "Mon, 14 Dec 2026 22:48:01 GMT"
   },
   {
-    "title": "삼성 반도체, 스마트글래스 반입 제한 강화…“보안장치 마련 후 허용”",
-    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026121411085690352",
-    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612141108569035...",
-    "summary": "삼성전자 반도체 부문이 인공지능 웨어러블 기기를 통한 기술 유출을 막기 위해 별도의 보안장치가 마련될 때까지 모든 스마트글래스의 사업장 내 반입 제한을 강화",
-    "published_ago": "15시간 전",
-    "published_at": "2026-12-14T02:08:56+00:00",
-    "published_raw": "2026-12-14T02:08:56+00:00"
+    "title": "Blackwell in China, part 3: 126,000 GPUs, even Huawei is wired for Nvidia",
+    "link": "https://www.digitimes.com/news/a20261214VL210/nvidia-blackwell-huawei-alibaba-hardware.html",
+    "short_link": "digitimes.com/news/a20261214VL210/nvidia-blackwell-huawei-...",
+    "summary": "체크포인트 포렌식스 보고서에 따르면 중국 내에서 엔비디아의 수출 통제 블랙웰 GPU를 비롯한 12만 6000개의 하드웨어가 사용되고 있는 것으로 확인",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-14T22:46:25+00:00",
+    "published_raw": "Mon, 14 Dec 2026 22:46:25 GMT"
   },
   {
-    "title": "삼성전자 HBM 점유율 35%…SK하이닉스와 격차 9%P",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBINE1rYjJFWGJEbTFLNlJpZTNTemF3cU9KSEs4bEhnYUxBeDgwa2llbExtUXFyQmhmVVU4R1gzRlBZaGVCQzlKYXRLWVdhZmUydGfSAVNBVV95cUxNNmEtREpIb09DS083bkdZRi1ObXlXWUJnNEtvRExMTm9aV1N0R1Bfd2xWaHpsNVgyM3c0QV9oMWJKTmUxT25UT3Rab2Nsc0FXc2dVOA?oc=5&hl=ko&gl=KR&ceid=KR:ko",
-    "short_link": "news.google.com/rss/articles/CBMiUkFVX3lxTFBINE1rYjJFWGJEb...",
-    "summary": "삼성전자가 맹추격을 통해 에이치비엠 시장 점유율을 삼십오 퍼센트까지 끌어올리며 에스케이하이닉스와의 격차를 좁힌 것으로 분석",
+    "title": "미국 대중국 반도체 규제와 SMIC 생산능력 한계가 중국 칩 산업 재편 가속",
+    "link": "https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html",
+    "short_link": "digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-sm...",
+    "summary": "미국의 인공지능 칩 수출 통제와 TSMC 위탁생산 제약, 에이치비엠 접근 제한이 겹치면서 중국 반도체 산업이 연구개발과 제조 및 투자 우선순위를 전면적으로 재조정하는 가속",
+    "published_ago": "14시간 전",
+    "published_at": "2026-12-14T22:45:14+00:00",
+    "published_raw": "Mon, 14 Dec 2026 22:45:14 GMT"
+  },
+  {
+    "title": "테라다이네, 모바일 칩 테스트 소켓 교체 자동화 로봇 시스템 도입",
+    "link": "https://www.digitimes.com/news/a20261214VL213/teradyne-testing-mobile-qualcomm-mediatek.html",
+    "short_link": "digitimes.com/news/a20261214VL213/teradyne-testing-mobile-...",
+    "summary": "테라다이네가 퀄컴과 미디어텍 등의 모바일 프로세서 시스템 레벨 테스트 과정에서 소켓 교체와 슬롯 격리를 자동으로 처리하는 로봇 시스템을 활용하는 방침",
     "published_ago": "16시간 전",
-    "published_at": "2026-12-14T01:35:37+00:00",
-    "published_raw": "Mon, 14 Dec 2026 01:35:37 GMT"
+    "published_at": "2026-12-14T21:41:00+00:00",
+    "published_raw": "Mon, 14 Dec 2026 21:41:00 GMT"
   },
   {
-    "title": "LIG D&A, 방위사업청과 TMMR 후속양산 계약 체결",
-    "link": "https://www.mt.co.kr/industry/2026/12/14/2026121409314236451",
-    "short_link": "mt.co.kr/industry/2026/12/14/2026121409314236451",
-    "summary": "엘아이지디펜스앤에어로스페이스는 방위사업청과 약 2524억원 규모의 차세대 군용 무전기 후속 양산 계약을 체결하고 2028년까지 공급을 추진",
+    "title": "\"반도체 비중 큰 대만이 한국보다 수요확대 초기반응 커\"",
+    "link": "https://www.yna.co.kr/view/AKR20261214169000003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261214169000003",
+    "summary": "한국에 비해 경제 내 반도체 의존도와 고용 비중이 높은 대만이 글로벌 반도체 수요가 확대될 때 한국보다 더 빠르게 반응하는 것으로 나타났다 분석",
     "published_ago": "16시간 전",
-    "published_at": "2026-12-14T00:53:50+00:00",
-    "published_raw": "2026-12-14T00:53:50+00:00"
+    "published_at": "2026-12-14T21:07:00+00:00",
+    "published_raw": "2026-12-14T21:07:00+00:00"
   },
   {
-    "title": "삼성전자 DS부문, 사내 스마트글래스 반입 제한 강화… MDM 탑재 자사 제품만 조건부 허용",
-    "link": "https://www.ddaily.co.kr/page/view/2026121409470033795",
-    "short_link": "ddaily.co.kr/page/view/2026121409470033795",
-    "summary": "삼성전자 반도체 사업을 담당하는 DS부문이 국가핵심기술 보호를 위해 사내보안프로그램이 설치된 자사 제품에 한해서만 조건부로 허용하는 등 스마트글래스 반입 제한을 강화",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-14T00:47:00+00:00",
-    "published_raw": "2026-12-14T00:47:00+00:00"
+    "title": "삼전하닉에 밀린 만년 3등의 반전…‘세계최초’ 들고나온 마이크론",
+    "link": "https://www.mk.co.kr/news/business/12234175",
+    "short_link": "mk.co.kr/news/business/12234175",
+    "summary": "마이크론이 스마트폰 제품군을 건너뛰고 1감마 D램 공정으로 제조한 차세대 저전력 LPDDR6 차량용 샘플을 업계 최초로 출하하며 시장 선점에 나설 전망",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-14T20:57:39+00:00",
+    "published_raw": "2026-12-14T20:57:39+00:00"
   },
   {
-    "title": "가온칩스, 퓨리오사AI 3세대 AI 반도체 개발 참여…296억원 규모",
-    "link": "https://www.ddaily.co.kr/page/view/2026121409424167173",
-    "short_link": "ddaily.co.kr/page/view/2026121409424167173",
-    "summary": "가온칩스가 퓨리오사AI의 296억원 규모 3세대 데이터센터용 AI 가속기 개발 프로젝트에 참여해 설계와 통합 지원을 수행할 계획",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-14T00:43:00+00:00",
-    "published_raw": "2026-12-14T00:43:00+00:00"
-  },
-  {
-    "title": "LIG D&A, 2524억원 규모 차세대 군용 무전기 양산 계약",
-    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026121409383127835",
-    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612140938312783...",
-    "summary": "엘아이지디앤에이가 방위사업청과 2524억원 규모의 차세대 군용 무전기 후속 양산 계약을 체결하고 2028년까지 전방 소대장용 휴대형 무전기 등을 공급할 계획",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-14T00:38:31+00:00",
-    "published_raw": "2026-12-14T00:38:31+00:00"
-  },
-  {
-    "title": "삼성전자 반도체 부문, 스마트안경 반입 한시적 제한…보안 강화",
-    "link": "https://www.yna.co.kr/view/AKR20261214034500003?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261214034500003",
-    "summary": "삼성전자 반도체 사업 담당 DS 부문이 국가핵심기술 보호를 위해 별도 기준이 마련될 때까지 모든 스마트글래스의 사내 반입을 한시적으로 제한하고 보안을 강화",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-14T00:29:57+00:00",
-    "published_raw": "2026-12-14T00:29:57+00:00"
-  },
-  {
-    "title": "정부, 반도체클러스터 지정계획 공고…이달 17일 설명회",
-    "link": "https://www.yna.co.kr/view/AKR20261213015600003?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261213015600003",
-    "summary": "산업통상부가 반도체특별법에 따른 반도체클러스터 지정계획을 공고하고 이달 17일 관련 설명회를 개최하여 국내외 기업의 투자와 혁신생태계 활성화를 본격화",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-14T00:00:02+00:00",
-    "published_raw": "2026-12-14T00:00:02+00:00"
-  },
-  {
-    "title": "산업부, '반도체 클러스터' 지정계획 공고 개시",
-    "link": "https://zdnet.co.kr/view/?no=20261213103226",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "산업통상부가 국내 반도체 생태계 조성을 위한 반도체 클러스터 지정계획 공고를 개시하고 관련 기관의 신청 접수를 본격화",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-14T00:00:02+00:00",
-    "published_raw": "2026-12-14T00:00:02+00:00"
-  },
-  {
-    "title": "스마트폰서 돌리는 AI칩, 비메모리 반격 열쇠",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=01134886645678520&mediaCodeNo=257",
-    "short_link": "edaily.co.kr/News/Read",
-    "summary": "카이스트 연구센터가 개발한 저전력 AI칩 SMoLPU가 온디바이스 AI 시장에서 메모리 반도체 중심의 한국 산업 구조를 바꿀 비메모리 반격의 열쇠로 주목",
+    "title": "테라다인, 반도체 후공정 및 OSAT 공장용 자율이동로봇 활용",
+    "link": "https://www.digitimes.com/news/a20261214VL211/teradyne-mobile-robot-fab-manufacturing.html",
+    "short_link": "digitimes.com/news/a20261214VL211/teradyne-mobile-robot-fa...",
+    "summary": "테라다인은 반도체 후공정 및 OSAT 공장에서 작업자가 수작업으로 반도체 칩 트레이 카트를 이동시키던 작업을 대체하기 위해 자율이동로봇을 활용할 계획",
     "published_ago": "21시간 전",
-    "published_at": "2026-12-13T20:00:07+00:00",
-    "published_raw": "2026-12-13T20:00:07+00:00"
-  },
-  {
-    "title": "\"제조강국 韓, 온디바이스 AI칩 기회…완제품 기업 반도체 기획력 키워야\"",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=01141446645678520&mediaCodeNo=257",
-    "short_link": "edaily.co.kr/News/Read",
-    "summary": "제조업 강점을 지닌 한국이 온디바이스 AI 칩 시장에서 경쟁력을 확보하기 위해 완제품 기업들의 반도체 기획력을 적극적으로 키워야 한다는 전문가의 분석",
-    "published_ago": "21시간 전",
-    "published_at": "2026-12-13T20:00:07+00:00",
-    "published_raw": "2026-12-13T20:00:07+00:00"
-  },
-  {
-    "title": "GPU에 ASIC까지 가세…반도체 핵심 기판 공급난 2028년까지 간다",
-    "link": "https://www.mt.co.kr/industry/2026/12/14/2026121316252368347",
-    "short_link": "mt.co.kr/industry/2026/12/14/2026121316252368347",
-    "summary": "인공지능 반도체용 GPU와 주문형 반도체 수요가 동시에 급증하면서 핵심 기판인 플립칩 볼그리드어레이의 공급 부족 현상이 2028년 이후까지 지속될 전망",
-    "published_ago": "22시간 전",
-    "published_at": "2026-12-13T19:00:00+00:00",
-    "published_raw": "2026-12-13T19:00:00+00:00"
+    "published_at": "2026-12-14T16:40:00+00:00",
+    "published_raw": "Mon, 14 Dec 2026 16:40:00 GMT"
   }
 ]
