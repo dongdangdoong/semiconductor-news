@@ -1,5 +1,14 @@
 [
   {
+    "title": "“반도체 비중 큰 대만, 한국보다 수요확대 초기반응 커”",
+    "link": "https://www.dt.co.kr/article/12100831",
+    "short_link": "dt.co.kr/article/12100831",
+    "summary": "글로벌 반도체 수요가 확대될 때 고용과 국내총생산에서 반도체 비중이 높은 대만이 한국보다 더 빠르게 초기 반응을 보이는 것으로 나타났다 분석",
+    "published_ago": "20시간 전",
+    "published_at": "2026-12-15T10:28:27+00:00",
+    "published_raw": "2026-12-15T10:28:27+00:00"
+  },
+  {
     "title": "서울중앙지법 \"유진테크, 해리어-M 파트북 원본 제출하라\"",
     "link": "https://zdnet.co.kr/view/?no=20261215182020",
     "short_link": "zdnet.co.kr/view",
@@ -30,8 +39,8 @@
     "title": "리벨리온, “같은 예산으로 GPU보다 3배 처리…공공 AI 인프라 국산 NPU로”",
     "link": "https://www.mk.co.kr/news/business/12234952",
     "short_link": "mk.co.kr/news/business/12234952",
-    "summary": "리벨리온이 첫 공공부문 콘퍼런스에서 같은 예산으로 그래픽처리장치 대비 삼 배 더 많은 인공지능 응답을 처리하는 국산 신경망처리장치 도입의 필요성을 강조",
-    "published_ago": "4시간 전",
+    "summary": "리벨리온이 공공부문 콘퍼런스를 개최하고 그래픽처리장치 대비 뛰어난 비용 효율과 공급 안정성을 바탕으로 공공 AI 인프라에 국산 신경망처리장치 도입을 확대할 계획",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-15T08:51:07+00:00",
     "published_raw": "2026-12-15T08:51:07+00:00"
   },
@@ -43,6 +52,15 @@
     "published_ago": "5시간 전",
     "published_at": "2026-12-15T08:44:53+00:00",
     "published_raw": "2026-12-15T08:44:53+00:00"
+  },
+  {
+    "title": "호남 반도체 산업단지 … 규모 1.7배 더 넓힌다",
+    "link": "https://www.mk.co.kr/news/business/12234926",
+    "short_link": "mk.co.kr/news/business/12234926",
+    "summary": "정부가 광주 군공항 일대에 추진하는 호남권 반도체 국가산업단지의 전체 규모를 당초 계획 대비 75% 확대하여 438만 평으로 조성하기로 발표",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-15T08:43:48+00:00",
+    "published_raw": "2026-12-15T08:43:48+00:00"
   },
   {
     "title": "늘어난 호남 반도체 산단 188만평…전남광주시 \"환영\"(종합)",
@@ -57,8 +75,8 @@
     "title": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
     "link": "https://www.yna.co.kr/view/AKR20261215171700003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261215171700003",
-    "summary": "SK하이닉스는 인공지능 시대의 메모리 반도체 경쟁이 용량과 가격 중심에서 탈피해 고객별 맞춤형 제품 공급 중심으로 재편될 것이라고 전망",
-    "published_ago": "5시간 전",
+    "summary": "SK하이닉스가 인공지능 시대의 메모리 반도체 시장 경쟁 구도가 용량과 가격 중심에서 고객 맞춤형 제품 공급 능력 중심으로 재편될 것이라고 전망",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-15T08:40:13+00:00",
     "published_raw": "2026-12-15T08:40:13+00:00"
   },
@@ -81,13 +99,31 @@
     "published_raw": "2026-12-15T08:36:00+00:00"
   },
   {
+    "title": "LG이노텍, 반도체기판에 3조 투자…FC-BGA는 2.3조",
+    "link": "https://zdnet.co.kr/view/?no=20261215172527",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "LG이노텍이 2030년까지 반도체 기판 사업에 총 3조 원을 투자해 플립칩 볼그리드어레이 부문에 2조 3000억 원을 투입하며 서버용 고성능 시장 진입을 본격화",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-15T08:34:25+00:00",
+    "published_raw": "2026-12-15T08:34:25+00:00"
+  },
+  {
     "title": "평면에서 수직으로 … 삼성 '3D D램' 기술 공개",
     "link": "https://www.mk.co.kr/news/business/12234871",
     "short_link": "mk.co.kr/news/business/12234871",
-    "summary": "삼성전자가 국제전자소자학회에서 평면 미세화의 한계를 극복하기 위해 메모리 셀을 수직으로 쌓아 올리는 차세대 3D D램 설계 전략인 VS-DRAM 구현 기술을 발표",
-    "published_ago": "5시간 전",
+    "summary": "삼성전자가 국제전자소자학회에서 수평 미세화 한계를 극복하기 위해 메모리 셀을 수직으로 쌓아 올리는 3D D램 설계 전략을 발표하며 차세대 메모리 시장의 주도권 확보",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-15T08:30:20+00:00",
     "published_raw": "2026-12-15T08:30:20+00:00"
+  },
+  {
+    "title": "韓 반도체기업 첫 日공장 세우나 … \"하이닉스, 미야기에 후공정 팹\"",
+    "link": "https://www.mk.co.kr/news/business/12234868",
+    "short_link": "mk.co.kr/news/business/12234868",
+    "summary": "SK하이닉스는 인공지능 반도체 수요 증가에 대응하기 위해 일본 미야기현에 조립과 검사를 담당하는 후공정 팹을 설립하는 방안을 검토",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-15T08:30:18+00:00",
+    "published_raw": "2026-12-15T08:30:18+00:00"
   },
   {
     "title": "LG이노텍, 韓·베트남에 3조 투자… \"반도체 기판 강화\"",
@@ -102,8 +138,8 @@
     "title": "LG이노텍, 반도체 기판 사업에 3조 투자…\"핵심사업으로 육성\"(종합)",
     "link": "https://www.yna.co.kr/view/AKR20261215164151003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261215164151003",
-    "summary": "LG이노텍이 반도체 기판 사업을 핵심 사업으로 육성하기 위해 국내와 베트남에 총 3조원 규모의 대규모 투자를 단행하며 고수익 고부가 제품 중심의 포트폴리오 고도화를 본격화",
-    "published_ago": "5시간 전",
+    "summary": "LG이노텍이 반도체 기판 사업을 핵심 사업으로 육성하기 위해 국내와 베트남에 3조원 규모의 대규모 투자를 단행하며 고수익 제품 중심으로 포트폴리오 고도화를 추진",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-15T08:23:41+00:00",
     "published_raw": "2026-12-15T08:23:41+00:00"
   },
@@ -117,6 +153,15 @@
     "published_raw": "2026-12-15T08:18:12+00:00"
   },
   {
+    "title": "LG이노텍, 반도체 기판에 3조원 설비 투자…“AI 하이엔드 시장 공략”",
+    "link": "https://www.etnews.com/20261215000414",
+    "short_link": "etnews.com/20261215000414",
+    "summary": "LG이노텍이 인공지능 시대에 급증하는 고성능 반도체 기판 수요에 대응하기 위해 신공장 구축과 기존 설비 고도화에 총 3조원의 대규모 투자를 추진",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-15T08:16:26+00:00",
+    "published_raw": "2026-12-15T08:16:26+00:00"
+  },
+  {
     "title": "LG이노텍, 반도체 기판에 3조 투자…AI 고점론 \"수요 급증\"",
     "link": "https://www.mt.co.kr/industry/2026/12/15/2026121516394917525",
     "short_link": "mt.co.kr/industry/2026/12/15/2026121516394917525",
@@ -126,11 +171,20 @@
     "published_raw": "2026-12-15T08:15:22+00:00"
   },
   {
+    "title": "LG이노텍, 반도체 기판 사업 경쟁력 강화에 3조원 투자",
+    "link": "https://www.yna.co.kr/view/AKR20261215164100003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261215164100003",
+    "summary": "엘지이노텍이 반도체 기판 사업 경쟁력 강화를 목표로 이십구년까지 국내외 신공장 구축 및 설비 고도화에 총 삼조 원 규모의 투자를 추진",
+    "published_ago": "22시간 전",
+    "published_at": "2026-12-15T08:09:46+00:00",
+    "published_raw": "2026-12-15T08:09:46+00:00"
+  },
+  {
     "title": "\"올 세계 반도체 장비 매출 244조원\"…역대 최대치 경신",
     "link": "https://zdnet.co.kr/view/?no=20261215163052",
     "short_link": "zdnet.co.kr/view",
-    "summary": "올해 전 세계 반도체 장비 매출이 인공지능 연산 수요 증가와 첨단 메모리 설비 투자에 힘입어 전년 대비 35.1% 늘어난 244조원에 달하며 역대 최대치를 기록할 전망",
-    "published_ago": "5시간 전",
+    "summary": "올해 전 세계 반도체 장비 매출이 1820억달러를 기록해 역대 최대치를 경신할 것으로 예상",
+    "published_ago": "23시간 전",
     "published_at": "2026-12-15T07:59:10+00:00",
     "published_raw": "2026-12-15T07:59:10+00:00"
   },
@@ -147,8 +201,8 @@
     "title": "용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
     "link": "https://www.yna.co.kr/view/AKR20261215156300061?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261215156300061",
-    "summary": "경기도 용인시 처인구 원삼면 SK하이닉스 반도체 클러스터 건설 현장에서 공사용 가설 선로 이상으로 정전이 발생해 승강기에 갇힌 근로자 8명이 무사히 구조된 것으로 확인",
-    "published_ago": "6시간 전",
+    "summary": "용인 SK하이닉스 반도체클러스터 공사 현장에서 가설 선로 이상으로 정전이 발생해 승강기에 갇힌 근로자 8명이 안전하게 구조된 것으로 확인",
+    "published_ago": "23시간 전",
     "published_at": "2026-12-15T07:39:01+00:00",
     "published_raw": "2026-12-15T07:39:01+00:00"
   },
