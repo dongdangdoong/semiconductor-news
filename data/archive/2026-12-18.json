@@ -1,10 +1,37 @@
 [
   {
-    "title": "미국 상무부, 후면 전력 반도체 설계 소프트웨어에 대한 신규 수출 통제 규칙 발표",
+    "title": "두산, 반도체 유리 기판 시장 진입 위한 소규모 투자 검토",
+    "link": "https://www.digitimes.com/news/a20261216VL223/doosan-investment-glass-substrate-sk-siltron-production.html",
+    "short_link": "digitimes.com/news/a20261216VL223/doosan-investment-glass-...",
+    "summary": "두산이 실리콘 웨이퍼 제조업체 인수 준비와 함께 반도체 유리 기판 시장 진입을 타진하기 위해 정밀 유리 가공 기업에 대한 소규모 투자를 검토",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-17T17:20:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 17:20:00 GMT"
+  },
+  {
+    "title": "삼성전자, 2030년 DDR6 출시 전망 속 서버용 LPDDR 채택 확대",
+    "link": "https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html",
+    "short_link": "digitimes.com/news/a20261217PD220/samsung-2030-demand-band...",
+    "summary": "AI 서버의 고대역폭과 전력 효율성 수요로 모바일용을 넘어선 LPDDR 메모리의 채택이 가속화되는 가운데 삼성전자가 2030년 DDR6의 본격적인 출시를 전망",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-17T17:19:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 17:19:00 GMT"
+  },
+  {
+    "title": "미 의회 중국위원회, 대만 반도체·AI 서버 중심 방위 협력 강화 촉구",
+    "link": "https://www.digitimes.com/news/a20261217VL224/taiwan-chips-supplier-semiconductors-military.html",
+    "short_link": "digitimes.com/news/a20261217VL224/taiwan-chips-supplier-se...",
+    "summary": "미국 하원 중국 특별위원회가 대만을 미국 경제가 의존하는 핵심 기술 공급처로 규정하고 반도체와 인공지능 서버를 중심으로 대만과의 긴밀한 방위 협력 강화를 요구하고 발표",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-17T16:45:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 16:45:00 GMT"
+  },
+  {
+    "title": "미국 상무부, 백사이드 파워 반도체 설계 소프트웨어 수출 통제 신규 규칙 발표",
     "link": "https://www.digitimes.com/news/a20261217VL215/tsmc-software-design-chips-taiwan.html",
     "short_link": "digitimes.com/news/a20261217VL215/tsmc-software-design-chi...",
-    "summary": "미국 상무부 산업안보국이 극저온 작동 반도체 설계에 사용되는 특수 소프트웨어에 대해 더욱 엄격한 수출 통제 조치를 담은 임시 최종 규칙을 발표",
-    "published_ago": "58분 전",
+    "summary": "미국 상무부 산업안보국이 극저온 작동 반도체 설계를 위한 특화 소프트웨어 수출에 엄격한 통제를 부과하는 임시 최종 규칙을 발표",
+    "published_ago": "4시간 전",
     "published_at": "2026-12-17T16:18:00+00:00",
     "published_raw": "Thu, 17 Dec 2026 16:18:00 GMT"
   },
@@ -12,8 +39,8 @@
     "title": "삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다",
     "link": "https://n.news.naver.com/mnews/article/023/0004016094",
     "short_link": "n.news.naver.com/mnews/article/023/0004016094",
-    "summary": "삼성전자와 대만 TSMC가 미국 내 첨단 반도체 파운드리 공장에 대한 대규모 투자 계획을 잇따라 발표하면서 미국 중심의 글로벌 공급망 재편이 본격화되는 양상을 보이고 있다 본격화",
-    "published_ago": "1시간 전",
+    "summary": "삼성전자와 TSMC가 미국 내 첨단 반도체 공장 투자를 확대하면서 미국이 인공지능 칩 설계에 이어 생산 기지까지 자국 내로 유도하는 공급망 재편이 본격화",
+    "published_ago": "5시간 전",
     "published_at": "2026-12-17T15:42:18+00:00",
     "published_raw": "2026-12-17T15:42:18+00:00"
   }
