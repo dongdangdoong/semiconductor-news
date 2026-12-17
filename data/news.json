@@ -1,10 +1,55 @@
 [
   {
+    "title": "미국 상무부, 후면 전력 반도체 설계 소프트웨어에 대한 신규 수출 통제 규칙 발표",
+    "link": "https://www.digitimes.com/news/a20261217VL215/tsmc-software-design-chips-taiwan.html",
+    "short_link": "digitimes.com/news/a20261217VL215/tsmc-software-design-chi...",
+    "summary": "미국 상무부 산업안보국이 극저온 작동 반도체 설계에 사용되는 특수 소프트웨어에 대해 더욱 엄격한 수출 통제 조치를 담은 임시 최종 규칙을 발표",
+    "published_ago": "58분 전",
+    "published_at": "2026-12-17T16:18:00+00:00",
+    "published_raw": "Thu, 17 Dec 2026 16:18:00 GMT"
+  },
+  {
+    "title": "삼성·TSMC 투자 업은 美, AI 칩 설계 이어 생산까지 움켜쥔다",
+    "link": "https://n.news.naver.com/mnews/article/023/0004016094",
+    "short_link": "n.news.naver.com/mnews/article/023/0004016094",
+    "summary": "삼성전자와 대만 TSMC가 미국 내 첨단 반도체 파운드리 공장에 대한 대규모 투자 계획을 잇따라 발표하면서 미국 중심의 글로벌 공급망 재편이 본격화되는 양상을 보이고 있다 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-17T15:42:18+00:00",
+    "published_raw": "2026-12-17T15:42:18+00:00"
+  },
+  {
+    "title": "UMC expands capital budget to NT$138.9B to target AI with SiPh and advanced packaging",
+    "link": "https://www.digitimes.com/news/a20261217PD237/umc-siph-budget-packaging-capacity-expansion.html",
+    "short_link": "digitimes.com/news/a20261217PD237/umc-siph-budget-packagin...",
+    "summary": "대만 파운드리 업체 UMC는 AI와 고성능 컴퓨팅 수요 증가에 대응하기 위해 이사회 승인을 거쳐 자본 예산을 1389억 대만달러로 확대",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-17T13:17:55+00:00",
+    "published_raw": "Thu, 17 Dec 2026 13:17:55 GMT"
+  },
+  {
+    "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설",
+    "link": "https://n.news.naver.com/mnews/article/032/0003489729",
+    "short_link": "n.news.naver.com/mnews/article/032/0003489729",
+    "summary": "삼성전자가 미국 텍사스주에 대한 반도체 투자 규모를 기존 50조원에서 180조원으로 늘리고 신규 반도체 팹 3곳을 건설하기로 발표",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-17T11:22:01+00:00",
+    "published_raw": "2026-12-17T11:22:01+00:00"
+  },
+  {
+    "title": "반도체협회 \"美는 수출통제, 中은 기술 자립…韓 소부장 위기\"[현장]",
+    "link": "https://n.news.naver.com/mnews/article/031/0001085103",
+    "short_link": "n.news.naver.com/mnews/article/031/0001085103",
+    "summary": "한국반도체산업협회는 미국의 대중국 수출통제 강화와 중국의 가속화되는 기술 자립 움직임이 국내 소재·부품·장비 산업에 심각한 이중 부담과 위기로 작용하고 있다고 분석",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-17T10:45:09+00:00",
+    "published_raw": "2026-12-17T10:45:09+00:00"
+  },
+  {
     "title": "삼성, 한미회담 맞춰 180조 쏜다…美 파운드리공장 3곳 추가건설",
     "link": "https://www.mk.co.kr/news/business/12237062",
     "short_link": "mk.co.kr/news/business/12237062",
-    "summary": "삼성전자가 미국 텍사스주 테일러 팹에 총 1330억달러 규모의 자금을 투자해 파운드리 공장 3개를 추가로 건설하고 첨단 패키징 시설을 구축하기로 결정함에 따라 대규모 투자를 본격화",
-    "published_ago": "34분 전",
+    "summary": "삼성전자가 미국 텍사스주 테일러 팹에 총 1330억달러를 투자해 파운드리 공장 3개를 추가 건설하고 첨단 패키징 시설을 구축하기로 투자",
+    "published_ago": "7시간 전",
     "published_at": "2026-12-17T10:16:38+00:00",
     "published_raw": "2026-12-17T10:16:38+00:00"
   },
@@ -12,26 +57,17 @@
     "title": "‘美파운드리 투자 4배’ 이재용의 승부수",
     "link": "https://www.dt.co.kr/article/12101281",
     "short_link": "dt.co.kr/article/12101281",
-    "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 기존 370억달러에서 최대 1330억달러로 대폭 확대하며 TSMC와의 격차 좁히기에 본격화",
-    "published_ago": "52분 전",
+    "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 대폭 확대하여 인공지능 반도체 시장 공략을 본격화할 계획",
+    "published_ago": "7시간 전",
     "published_at": "2026-12-17T10:02:09+00:00",
     "published_raw": "2026-12-17T10:02:09+00:00"
-  },
-  {
-    "title": "앤스로픽, Arm과 손잡고 인공지능 에이전트 표준 공동 개발",
-    "link": "https://www.digitimes.com/news/a20261217PR200/anthropic-arm-hardware-robot-chips.html",
-    "short_link": "digitimes.com/news/a20261217PR200/anthropic-arm-hardware-r...",
-    "summary": "앤스로픽이 앤과 협력하여 인공지능 에이전트가 물리적 기기를 제어하는 모델 하드웨어 표준을 네트워크 기기 및 저전력 칩으로 확장할 계획",
-    "published_ago": "50분 전",
-    "published_at": "2026-12-17T09:54:49+00:00",
-    "published_raw": "Thu, 17 Dec 2026 09:54:49 GMT"
   },
   {
     "title": "중고 메모리에 5년 된 GPU까지… 반도체 복고바람 괜찮을까",
     "link": "https://www.dt.co.kr/article/12101279",
     "short_link": "dt.co.kr/article/12101279",
-    "summary": "AI 열풍으로 반도체 부족과 가격 강세가 이어지면서 내년 재생 메모리 탑재 스마트폰이 5000만대를 넘어설 것으로 전망",
-    "published_ago": "1시간 전",
+    "summary": "인공지능 열풍으로 고부가가치 제품 생산이 집중되면서 내년 재생 메모리 탑재 스마트폰이 5000만대에 달하고 구형 그래픽카드까지 재등장할 것으로 전망",
+    "published_ago": "7시간 전",
     "published_at": "2026-12-17T09:54:07+00:00",
     "published_raw": "2026-12-17T09:54:07+00:00"
   },
@@ -40,16 +76,25 @@
     "link": "https://www.asiae.co.kr/article/enterprise-CEO/2026121718444234906",
     "short_link": "asiae.co.kr/article/enterprise-CEO/2026121718444234906",
     "summary": "한화에어로스페이스가 공정거래위원회의 2026 공정거래 자율준수 프로그램 평가에서 2024년에 이어 우수 등급인 AA등급을 연속으로 획득했다고 발표",
-    "published_ago": "1시간 전",
+    "published_ago": "7시간 전",
     "published_at": "2026-12-17T09:44:42+00:00",
     "published_raw": "2026-12-17T09:44:42+00:00"
+  },
+  {
+    "title": "삼성전자 추가로 지을 미국 공장서 HBM '베이스다이' 생산, 왜",
+    "link": "https://n.news.naver.com/mnews/article/469/0000972139",
+    "short_link": "n.news.naver.com/mnews/article/469/0000972139",
+    "summary": "삼성전자가 미국에 추가로 건설할 반도체 공장 3곳에서 고대역폭메모리 베이스다이 생산과 첨단 패키징을 진행할 계획",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-17T09:26:22+00:00",
+    "published_raw": "2026-12-17T09:26:22+00:00"
   },
   {
     "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설",
     "link": "https://www.hani.co.kr/arti/economy/marketing/1292508.html",
     "short_link": "hani.co.kr/arti/economy/marketing/1292508.html",
-    "summary": "삼성전자가 한미 정상회담을 앞두고 미국 텍사스주 반도체 투자 규모를 최대 180조원으로 늘려 첨단 패키징 공장과 팹 3개를 추가로 증설하기로 발표",
-    "published_ago": "1시간 전",
+    "summary": "삼성전자가 한미 정상회담을 앞두고 미국 텍사스주 반도체 투자 규모를 최대 180조원으로 늘려 첨단 팹 3개를 추가 증설하기로 발표",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-17T09:22:00+00:00",
     "published_raw": "2026-12-17T09:22:00+00:00"
   },
@@ -57,35 +102,35 @@
     "title": "미쓰이화학, 반도체 소재 공급 부족 해소에 수년 소요 전망",
     "link": "https://www.digitimes.com/news/a20261217VL218/mitsui-chemicals-materials-investment-production-capacity-acquisition.html",
     "short_link": "digitimes.com/news/a20261217VL218/mitsui-chemicals-materia...",
-    "summary": "미쓰이화학은 제이에스알 인수를 준비하는 과정에서 전자 재료 공급 제약을 완화하려면 생산 능력에 대한 수년간의 투자가 필요할 것으로 전망",
-    "published_ago": "1시간 전",
+    "summary": "미쓰이화학은 제이에스알 인수를 준비하는 가운데 전자 재료 공급 제약을 완화하기 위한 생산 능력 투자에 수년이 걸릴 것이라고 전망",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-17T08:59:00+00:00",
     "published_raw": "Thu, 17 Dec 2026 08:59:00 GMT"
   },
   {
-    "title": "호라이즌 로보틱스와 블랙 세세미 자율주행 칩, 미국 신규 BIS 규제 영향 면제",
+    "title": "미국의 신규 반도체 수출 통제 속 중국 호라이즌·블랙세사미 자율주행 칩 영향 없어",
     "link": "https://www.digitimes.com/news/a20261217PD233/chips-horizon-robotics-chipmakers-automakers-production.html",
     "short_link": "digitimes.com/news/a20261217PD233/chips-horizon-robotics-c...",
-    "summary": "미국의 새로운 반도체 수출 통제 강화 조치에도 불구하고 호라이즌 로보틱스와 블랙 세세미의 자율주행 칩은 규제 대상에 포함되지 않아 정상적인 생산과 출하가 가능함을 확인",
-    "published_ago": "1시간 전",
+    "summary": "미국 상무부의 새로운 반도체 수출 통제 발표 이후 호라이즌 로보틱스와 블랙세사미 테크놀로지스가 자사 자율주행 칩이 규제 대상에 포함되지 않아 정상적인 생산과 출하가 가능하다고 확인",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-17T08:53:50+00:00",
     "published_raw": "Thu, 17 Dec 2026 08:53:50 GMT"
   },
   {
-    "title": "삼성전자, 美에 180조 통큰 투자…AI칩 승부수",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=04234486645679504&mediaCodeNo=257",
-    "short_link": "edaily.co.kr/News/Read",
-    "summary": "삼성전자가 미국 텍사스주에 첨단 반도체 공장 3곳을 추가로 건설하는 등 총 180조원 규모의 대규모 투자를 단행하여 인공지능 반도체 생산거점을 구축하고 현지 수주를 늘려갈 계획",
-    "published_ago": "2시간 전",
-    "published_at": "2026-12-17T08:42:04+00:00",
-    "published_raw": "2026-12-17T08:42:04+00:00"
+    "title": "삼성 'HBM 베이스다이 생산' 파운드리 승부수…빅테크 고객 확보 올인",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nZWJMcmxhdzktQVprN0ZGUHlUNWYxcG1QR3VjaEN4VTB6X1QwY0F5NngxWGZQNjc0LTFfZTh0UHJkZTJVUU1JNGEtTEpyZE1vSzhfdW84dkJBVkxxTExBc3JrdDJkbmMwMGlOMVFROXpWSkk?oc=5&hl=ko&gl=KR&ceid=KR:ko",
+    "short_link": "news.google.com/rss/articles/CBMic0FVX3lxTE5nZWJMcmxhdzktQ...",
+    "summary": "삼성전자가 고대역폭 메모리의 두뇌 역할을 하는 베이스다이 시장에서 대만 TSMC에 맞서기 위해 빅테크 고객사 영입에 총력을 기울이며 파운드리 사업 경쟁력 강화를 추진",
+    "published_ago": "8시간 전",
+    "published_at": "2026-12-17T08:42:10+00:00",
+    "published_raw": "Thu, 17 Dec 2026 08:42:10 GMT"
   },
   {
     "title": "SK하이닉스, 日 반도체 공장 건설설에 “확정된 사항 없다”",
     "link": "https://www.edaily.co.kr/News/Read?newsId=04218086645679504&mediaCodeNo=257",
     "short_link": "edaily.co.kr/News/Read",
-    "summary": "SK하이닉스가 일본 반도체 공장 건설 보도와 관련해 생산기지 구축 등 다양한 방안을 검토 중이나 현재까지 확정된 사항은 없다고 발표",
-    "published_ago": "2시간 전",
+    "summary": "SK하이닉스가 일본 미야기현에 반도체 공장을 건설한다는 보도와 관련해 추가 생산기지 구축 등 여러 방안을 검토하고 있으나 현재까지 확정된 사항은 없다고 발표",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-17T08:39:53+00:00",
     "published_raw": "2026-12-17T08:39:53+00:00"
   },
@@ -93,8 +138,8 @@
     "title": "'미국산 메모리' 쓰겠다는 애플 … 삼전닉스, 고객사 이탈 촉각",
     "link": "https://www.mk.co.kr/news/business/12237015",
     "short_link": "mk.co.kr/news/business/12237015",
-    "summary": "애플이 마이크론과 손잡고 미국산 메모리 반도체 생산 확대에 나서며 삼성전자와 SK하이닉스의 고객사 이탈에 대한 우려가 커질 것으로 분석",
-    "published_ago": "2시간 전",
+    "summary": "애플이 마이크론과 손잡고 미국산 모뎀용 메모리 구매에 85억달러를 투입하며 삼성전자와 SK하이닉스의 고객사 이탈 우려가 고조되는 전망",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-17T08:38:21+00:00",
     "published_raw": "2026-12-17T08:38:21+00:00"
   },
@@ -102,8 +147,8 @@
     "title": "삼성 테일러팹서 '올인원'… 빅테크 안방서 TSMC 맹추격",
     "link": "https://www.mk.co.kr/news/business/12237016",
     "short_link": "mk.co.kr/news/business/12237016",
-    "summary": "삼성전자가 미국 테일러 팹에 대규모 투자를 단행해 설계부터 후공정까지 아우르는 올인원 공급망을 구축하고 빅테크 고객사 확보에 나섰다는 분석",
-    "published_ago": "2시간 전",
+    "summary": "삼성전자가 미국 텍사스주 테일러 팹에 대규모 투자를 단행해 2나노 이하 선단 공정부터 후공정까지 아우르는 올인원 턴키 공급망을 구축하며 TSMC 추격을 본격화",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-17T08:38:21+00:00",
     "published_raw": "2026-12-17T08:38:21+00:00"
   },
@@ -111,17 +156,17 @@
     "title": "삼성전자, 텍사스 투자 확대로 빅테크 '탈TSMC' 수요 정조준",
     "link": "https://www.etnews.com/20261217000441",
     "short_link": "etnews.com/20261217000441",
-    "summary": "삼성전자가 미국 텍사스 반도체 투자 규모를 최대 1330억달러로 확대해 초미세 공정과 고대역폭메모리 생산 체제를 구축하여 빅테크 고객사의 탈티에스엠씨 수요를 공략할 계획",
-    "published_ago": "2시간 전",
+    "summary": "삼성전자가 텍사스 반도체 투자 규모를 최대 1330억달러로 늘리며 미국 현지에 AI 반도체 턴키 기지를 구축하는 전략을 추진",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-17T08:00:00+00:00",
     "published_raw": "2026-12-17T08:00:00+00:00"
   },
   {
-    "title": "퀄리타스반도체, AI 반도체 IP 통합 공급…피지컬 AI 시장 공략",
-    "link": "https://www.etnews.com/20261217000227",
-    "short_link": "etnews.com/20261217000227",
-    "summary": "퀄리타스반도체가 고속 인터페이스 설계자산의 개별 판매를 넘어선 통합 번들 솔루션 공급을 통해 로봇과 자율주행 등 피지컬 AI 시장 공략을 본격화",
-    "published_ago": "2시간 전",
+    "title": "국산 NPU로 공공 CCTV 1만7613대 AI 전환…목표치 1.5배 초과 달성",
+    "link": "https://www.etnews.com/20261217000257",
+    "short_link": "etnews.com/20261217000257",
+    "summary": "과학기술정보통신부와 한국지능정보사회진흥원은 국산 NPU 기반 AI CCTV 전환 사업을 통해 당초 목표치의 1.5배인 1만7613대를 전환하는 데 성공했다고 발표",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-17T08:00:00+00:00",
     "published_raw": "2026-12-17T08:00:00+00:00"
   },
@@ -129,35 +174,35 @@
     "title": "파운드리 넘어 첨단 패키징까지…삼성전자, 美 반도체 승부수",
     "link": "https://www.mt.co.kr/industry/2026/12/17/2026121714182115563",
     "short_link": "mt.co.kr/industry/2026/12/17/2026121714182115563",
-    "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 최대 1330억 달러로 확대하고 파운드리를 넘어 최초로 첨단 패키징 인프라까지 구축하며 현지 생태계 강화에 나설 방침",
-    "published_ago": "3시간 전",
+    "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 최대 1330억 달러로 확대하고 파운드리를 넘어 최초로 현지에 첨단 패키징 생산 시설을 구축하기로 발표",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-17T07:40:37+00:00",
     "published_raw": "2026-12-17T07:40:37+00:00"
-  },
-  {
-    "title": "파운드리 넘어 첨단 패키징까지…삼성전자, 美 반도체 승부수",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00MHJ1djBaTlFaRkdXaEM3WGpxR1lXUUUwN3ZoX2NEbkFMRVdyWGRwZlJaU19ULWVGcG40bmlLckk5WmlldkkyRXcyTXhKRVpMZlVFb2ZBZ21wRjJQcTdEdGpyQWc3VzIteXFhb9IBckFVX3lxTFBnZGVMQXJFWG9Zd3BFaFBhV2VhYmtaUWl2WTNSQ3kzM3ZnYWlhR0t5a1BUdXpRdW13MjYyTC0xcFlJd1pRVnRoOGFOR0pLTi1CZnZnWGRCdWpodDYwcnRBTVFJUUtKQ1BXZkNvZzk2T2NSdw?oc=5&hl=ko&gl=KR&ceid=KR:ko",
-    "short_link": "news.google.com/rss/articles/CBMibEFVX3lxTE00MHJ1djBaTlFaR...",
-    "summary": "삼성전자가 미국 텍사스 파운드리 공장에 첨단 칩 허브를 구축하고 1330억달러 규모의 대규모 반도체 투자를 단행하며 빅테크 고객사 확보와 턴키 전략을 추진",
-    "published_ago": "3시간 전",
-    "published_at": "2026-12-17T07:40:37+00:00",
-    "published_raw": "Thu, 17 Dec 2026 07:40:37 GMT"
   },
   {
     "title": "SK하이닉스, TSMC·ASML 주도 12인치 EUV 마스크 컨소시엄 합류",
     "link": "https://www.digitimes.com/news/a20261217VL216/sk-hynix-asml-tsmc-euv-12-inch.html",
     "short_link": "digitimes.com/news/a20261217VL216/sk-hynix-asml-tsmc-euv-1...",
     "summary": "SK하이닉스가 TSMC와 ASML이 주도하는 대형 포토마스크 개발 컨소시엄에 가입하여 생산성 향상과 비용 절감을 위한 차세대 공정 기술 협력 추진",
-    "published_ago": "3시간 전",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-17T07:31:48+00:00",
     "published_raw": "Thu, 17 Dec 2026 07:31:48 GMT"
+  },
+  {
+    "title": "Samsung commits $133 billion to Texas chip expansion as TSMC, Tesla ramp up competition",
+    "link": "https://n.news.naver.com/mnews/ranking/article/640/0000098347?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/640/0000098347",
+    "summary": "삼성전자가 텍사스주 반도체 생산 거점 확장을 위해 기존 투자금을 대폭 늘려 총 1330억 달러를 투입하기로 결정하면서 현지 파운드리 시장 경쟁이 더욱 본격화",
+    "published_ago": "9시간 전",
+    "published_at": "2026-12-17T07:30:16+00:00",
+    "published_raw": "2026-12-17T07:30:16+00:00"
   },
   {
     "title": "화순 삼천지구 개발 속도…'호남 반도체 산단 배후 도시' 겨냥",
     "link": "https://www.yna.co.kr/view/AKR20261217143500054?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261217143500054",
-    "summary": "화순군이 호남권 반도체 산업단지 배후 주거 도시를 지향하는 삼천지구 도시개발 사업의 주민 의견 청취 절차를 마치고 2029년 착공을 목표로 추진",
-    "published_ago": "4시간 전",
+    "summary": "화순군이 호남권 반도체 산업단지 배후 주거 도시를 지향하며 69만여 제곱미터 규모의 삼천지구 도시개발 사업을 본격화",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-17T06:45:47+00:00",
     "published_raw": "2026-12-17T06:45:47+00:00"
   },
@@ -165,8 +210,8 @@
     "title": "AI 칩 커지자 기판도 대형화… 삼성전기·LG이노텍 '대면적 FC-BGA' 증설 전쟁",
     "link": "https://www.ddaily.co.kr/page/view/2026121714462955345",
     "short_link": "ddaily.co.kr/page/view/2026121714462955345",
-    "summary": "인공지능 가속기 고성능화로 대면적 FC-BGA 기판 수요가 급증하면서 삼성전기와 LG이노텍이 10조원 규모의 설비 투자를 단행해 하이엔드 시장 주도권 확보에 투자",
-    "published_ago": "4시간 전",
+    "summary": "인공지능 가속기 고성능화로 대면적 기판 수요가 폭증하자 삼성전기와 LG이노텍이 도합 10조 원 규모의 대규모 시설투자를 단행하며 하이엔드 시장 선점을 위한 주도권 경쟁을 본격화",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-17T06:45:00+00:00",
     "published_raw": "2026-12-17T06:45:00+00:00"
   },
@@ -174,35 +219,44 @@
     "title": "AI 서비스별 최적 차세대 메모리는…SK하이닉스 국제학회 논문",
     "link": "https://www.yna.co.kr/view/AKR20261217134300003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261217134300003",
-    "summary": "SK하이닉스가 글로벌 연구진과 공동으로 AI 서비스별 최적의 차세대 메모리 소자 특성을 분석하는 STCO 플랫폼을 구축하여 국제학회 IEDM 2026에서 발표",
-    "published_ago": "4시간 전",
+    "summary": "SK하이닉스가 글로벌 연구진과 함께 인공지능 서버 성능에 미치는 차세대 메모리 소자 특성을 분석하고 최적화하는 플랫폼을 국제학회에서 발표",
+    "published_ago": "11시간 전",
     "published_at": "2026-12-17T06:10:29+00:00",
     "published_raw": "2026-12-17T06:10:29+00:00"
+  },
+  {
+    "title": "\"모든 AI에 똑같은 메모리는 없다\"…SK하이닉스, 서비스별 최적 HBM 설계 제시",
+    "link": "https://www.asiae.co.kr/article/enterprise-CEO/2026121714583591416",
+    "short_link": "asiae.co.kr/article/enterprise-CEO/2026121714583591416",
+    "summary": "SK하이닉스가 IEDM 2026에서 인공지능 서비스별 특성에 맞춘 차세대 고대역폭 메모리 설계 방안인 시스템 기술 공동 최적화 플랫폼 연구 성과를 발표",
+    "published_ago": "11시간 전",
+    "published_at": "2026-12-17T05:58:36+00:00",
+    "published_raw": "2026-12-17T05:58:36+00:00"
   },
   {
     "title": "삼성전자, 美 텍사스 파운드리에 130조원 추가 투자… D램 전공정 해외 이전 부담 완화",
     "link": "https://www.ddaily.co.kr/page/view/2026121714070236697",
     "short_link": "ddaily.co.kr/page/view/2026121714070236697",
-    "summary": "삼성전자가 미국 텍사스주 파운드리와 첨단 패키징 시설에 130조원 규모의 추가 투자를 단행하며 D램 전공정의 해외 이전 부담을 덜고 양국 간 반도체 협력의 돌파구를 마련했다고 발표",
-    "published_ago": "5시간 전",
+    "summary": "삼성전자가 미국 텍사스주 파운드리와 첨단 패키징 시설에 130조원을 추가 투자하며 D램 전공정 해외 이전 부담을 완화",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-17T05:21:00+00:00",
     "published_raw": "2026-12-17T05:21:00+00:00"
   },
   {
-    "title": "대만 NSTC 장관, AI 거품론 일축하며 TSMC의 수혜 강조",
+    "title": "대만 NSTC 장관, AI 거품론 일축하며 지속적인 투자 필요성 강조",
     "link": "https://www.digitimes.com/news/a20261216PD213/nstc-tsmc-taiwan-government-investment.html",
     "short_link": "digitimes.com/news/a20261216PD213/nstc-tsmc-taiwan-governm...",
-    "summary": "대만 국가과학기술위원회 청원우 장관이 AI 거품론을 무지한 사람들의 주장이라며 일축하고 시장 수요가 여전히 충족되지 않아 투자를 지속해야 한다고 강조",
-    "published_ago": "5시간 전",
+    "summary": "우청원 대만 국가과학위원회 장관이 AI 시장 수요가 여전히 충족되지 않아 거품론은 무지에서 비롯된 것이라며 지속적인 투자가 필요하다고 강조",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-17T05:12:44+00:00",
     "published_raw": "Thu, 17 Dec 2026 05:12:44 GMT"
   },
   {
-    "title": "무라타, AI용 적층세라믹콘덴서 주문 폭증에 투자 확대 검토",
+    "title": "무라타, AI 수요 급증에 MLCC 생산 투자 확대 검토",
     "link": "https://www.digitimes.com/news/a20261216PD217/murata-investment-capacity-mlcc-demand.html",
     "short_link": "digitimes.com/news/a20261216PD217/murata-investment-capaci...",
-    "summary": "무라타제작소는 인공지능 서버용 적층세라믹콘덴서 주문이 공급 능력을 크게 초과함에 따라 향후 5년간 예정된 1조엔 규모의 시설 투자 확대를 검토",
-    "published_ago": "5시간 전",
+    "summary": "무라타제작소는 AI 서버용 적층세라믹콘덴서 주문이 현재 공급 능력을 크게 초과함에 따라 향후 5년간 예정된 1조 엔 규모의 시설 투자 계획을 상향 조정하는 방안을 검토",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-17T05:12:36+00:00",
     "published_raw": "Thu, 17 Dec 2026 05:12:36 GMT"
   },
@@ -210,8 +264,8 @@
     "title": "반도체 호황에 충남 수출 2천200억달러 넘어…역대 최대",
     "link": "https://www.yna.co.kr/view/AKR20261217113600063?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261217113600063",
-    "summary": "인공지능 투자 확대에 따른 반도체 수요 급증으로 올해 1월부터 11월까지 충남 지역 수출액이 2천200억달러를 넘어서며 역대 최대치를 경신할 것으로 전망",
-    "published_ago": "5시간 전",
+    "summary": "인공지능 투자 확대에 힘입어 올해 1월부터 11월까지 충남 수출액이 2천203억달러를 기록하며 증가",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-17T05:08:01+00:00",
     "published_raw": "2026-12-17T05:08:01+00:00"
   },
@@ -219,62 +273,44 @@
     "title": "삼성전기 6.8조·LG이노텍 3조…AI 반도체 기판 '공급난'에 증설 본격화",
     "link": "https://www.newsis.com/view/NISX20261217_0003912924",
     "short_link": "newsis.com/view/NISX20261217_0003912924",
-    "summary": "엔비디아가 우주 기반 데이터센터용 AI 인프라 출시를 발표하면서 관련 반도체 기판 시장의 공급난 속에서 관련 기업들의 투자가 본격화될 전망",
-    "published_ago": "5시간 전",
+    "summary": "엔비디아가 우주 기반 궤도 데이터센터를 위한 인프라 출시를 발표하면서 관련 업계의 관심이 집중",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-17T04:59:18+00:00",
     "published_raw": "2026-12-17T04:59:18+00:00"
   },
   {
-    "title": "애플, 비전 프로 판매 축소 및 스마트글로벌 전환 본격화",
+    "title": "애플, 출시 삼 년 만에 비전 프로 판매 축소 및 스마트글로벌 전환",
     "link": "https://www.digitimes.com/news/a20261217VL213/apple-sales-smart-glasses-bloomberg-headset.html",
     "short_link": "digitimes.com/news/a20261217VL213/apple-sales-smart-glasse...",
-    "summary": "미국에서 3699달러에 출시된 비전 프로 헤드셋의 판매가 부진해지면서 재고가 소진되고 관련 인력 구조조정까지 단행하는 등 애플이 스마트글래스로의 전환을 본격화",
-    "published_ago": "6시간 전",
+    "summary": "미국 시장에서 출시 삼 년 만에 재고가 고갈되는 등 판매가 부진해진 애플의 가상현실 헤드셋 비전 프로 사업이 축소",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-17T04:24:24+00:00",
     "published_raw": "Thu, 17 Dec 2026 04:24:24 GMT"
   },
   {
-    "title": "SK하이닉스, D램 가격 급등 속에서도 HBM 생산 확대",
+    "title": "SK하이닉스, D램 가격 급등에도 HBM 생산 확대",
     "link": "https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html",
     "short_link": "digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-...",
-    "summary": "SK하이닉스는 시장 지위 방어와 대형 고객사의 장기 수요 대응을 위해 D램 가격이 급등하는 상황에서도 고대역폭 메모리인 HBM 생산을 확대",
-    "published_ago": "6시간 전",
+    "summary": "SK하이닉스가 시장 주도권 방어와 고객사 수요 대응을 위해 D램 가격 급등 국면에서도 고대역폭 메모리인 HBM 생산을 확대",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-17T04:16:21+00:00",
     "published_raw": "Thu, 17 Dec 2026 04:16:21 GMT"
-  },
-  {
-    "title": "Samsung raises Texas chip investment to US$133 billion",
-    "link": "https://www.digitimes.com/news/a20261217VL208/samsung-investment-texas-hbm-austin.html",
-    "short_link": "digitimes.com/news/a20261217VL208/samsung-investment-texas...",
-    "summary": "삼성전자가 첨단 로직 반도체 생산을 위해 텍사스주 반도체 투자 규모를 1330억 달러로 대폭 늘리고 공장을 추가로 건설할 계획",
-    "published_ago": "7시간 전",
-    "published_at": "2026-12-17T03:07:48+00:00",
-    "published_raw": "Thu, 17 Dec 2026 03:07:48 GMT"
   },
   {
     "title": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",
     "link": "https://www.yna.co.kr/view/AKR20261217086000003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261217086000003",
-    "summary": "삼성전자가 한미정상회담을 앞두고 미국 텍사스주 테일러에 파운드리 공장 3곳과 첨단 패키징 공장을 신설하는 총 130조 원 규모의 추가 투자를 발표",
-    "published_ago": "8시간 전",
+    "summary": "삼성전자가 미국의 추가 투자 압박에 대응해 미국 텍사스주 테일러시에 파운드리 공장 3곳과 첫 첨단 패키징 공장을 짓는 등 130조원 규모의 추가 투자 계획을 발표",
+    "published_ago": "15시간 전",
     "published_at": "2026-12-17T02:21:31+00:00",
     "published_raw": "2026-12-17T02:21:31+00:00"
-  },
-  {
-    "title": "Nexchip to take 27% of CNY550 million Hefei venture for 2.5D and 3D chip packaging",
-    "link": "https://www.digitimes.com/news/a20261217VL205/nexchip-packaging-3d-high-end-capacity.html",
-    "short_link": "digitimes.com/news/a20261217VL205/nexchip-packaging-3d-hig...",
-    "summary": "중국 파운드리 업체 넥스칩이 인공지능과 고성능 컴퓨팅 칩을 위한 2.5차원 및 3차원 이종 통합 패키징 신규 합작법인 지분 27퍼센트를 확보",
-    "published_ago": "8시간 전",
-    "published_at": "2026-12-17T01:52:29+00:00",
-    "published_raw": "Thu, 17 Dec 2026 01:52:29 GMT"
   },
   {
     "title": "엔비디아 의존도 낮추는 일론 머스크…스페이스X, 브로드컴 손잡고 맞춤형 AI 칩 개발",
     "link": "https://www.ddaily.co.kr/page/view/2026121710192270138",
     "short_link": "ddaily.co.kr/page/view/2026121710192270138",
-    "summary": "일론 머스크의 스페이스X가 엔비디아 의존도를 낮추고 자체 인공지능 인프라를 구축하기 위해 브로드컴과 협력하여 맞춤형 AI 반도체 개발을 추진",
-    "published_ago": "9시간 전",
+    "summary": "일론 머스크의 스페이스X가 엔비디아 의존도를 낮추기 위해 브로드컴과 손잡고 자체 맞춤형 인공지능 반도체 공동 개발을 추진",
+    "published_ago": "16시간 전",
     "published_at": "2026-12-17T01:19:00+00:00",
     "published_raw": "2026-12-17T01:19:00+00:00"
   },
@@ -282,8 +318,8 @@
     "title": "삼성전자, 美 반도체 130조원 추가 투자 '베팅'…테일러 팹 3곳 신설 [반도체레이다]",
     "link": "https://www.ddaily.co.kr/page/view/2026121710110728237",
     "short_link": "ddaily.co.kr/page/view/2026121710110728237",
-    "summary": "삼성전자가 미국 텍사스주 테일러에 팹 3곳을 신설하는 등 최대 130조3000억원을 추가 투자해 첨단 반도체 파운드리 생산과 패키징 인프라를 확대할 계획",
-    "published_ago": "9시간 전",
+    "summary": "삼성전자가 미국 텍사스주에 130조원이 넘는 막대한 금액을 추가로 투자하여 테일러 지역에 첨단 파운드리 팹 3곳을 신설하고 첨단 패키징 인프라를 확충하기로 발표",
+    "published_ago": "16시간 전",
     "published_at": "2026-12-17T01:14:00+00:00",
     "published_raw": "2026-12-17T01:14:00+00:00"
   },
@@ -291,71 +327,17 @@
     "title": "애플 5G 모뎀에 미국산 LPDDR5X…마이크론 85억달러 규모 계약",
     "link": "https://www.ddaily.co.kr/page/view/2026121710130731417",
     "short_link": "ddaily.co.kr/page/view/2026121710130731417",
-    "summary": "마이크론과 애플이 미국 버지니아주 공장에서 자체 5G 모뎀용 LPDDR5X 메모리를 생산하기 위해 약 85억달러 규모의 전략적 계약을 체결하고 미국 내 반도체 공급망 구축을 본격화",
-    "published_ago": "9시간 전",
+    "summary": "마이크론과 애플이 85억달러 규모의 전략적 계약을 체결하고 버지니아주 공장에서 애플 자체 5G 모뎀용 LPDDR5X 메모리를 생산하여 미국 내 반도체 공급망 구축을 본격화",
+    "published_ago": "16시간 전",
     "published_at": "2026-12-17T01:14:00+00:00",
     "published_raw": "2026-12-17T01:14:00+00:00"
-  },
-  {
-    "title": "앤트로픽, 엔비디아 AI 칩 구매에 170억 달러 조달 추진",
-    "link": "https://zdnet.co.kr/view/?no=20261217081742",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "인공지능 기업 앤트로픽이 엔비디아의 인공지능 반도체 구매 대금을 마련하기 위해 170억 달러 규모의 대규모 자금 조달을 추진",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-17T00:36:24+00:00",
-    "published_raw": "2026-12-17T00:36:24+00:00"
-  },
-  {
-    "title": "미 백악관 엔비디아 제재 유보 속 중국 수출용 칩 공급 보류",
-    "link": "https://www.digitimes.com/news/a20261216PD216/nvidia-huawei-chips-market-shipments.html",
-    "short_link": "digitimes.com/news/a20261216PD216/nvidia-huawei-chips-mark...",
-    "summary": "미 의회의 엔비디아 칩 감시 강화로 인해 엔비디아가 중국 고객사를 대상으로 미국 수출 규정 준수 칩까지 일시적으로 공급을 보류한 것으로 확인",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-16T23:55:04+00:00",
-    "published_raw": "Wed, 16 Dec 2026 23:55:04 GMT"
-  },
-  {
-    "title": "대만 메리·프리맥스, 주식 교환 통해 전략적 제휴 체결",
-    "link": "https://www.digitimes.com/news/a20261216PD239/merry-primax-alliance-sensor-technology.html",
-    "short_link": "digitimes.com/news/a20261216PD239/merry-primax-alliance-se...",
-    "summary": "대만 전자음향 기업 메리와 프리맥스가 이사회를 열고 주식 교환을 통한 전략적 제휴를 결의하여 에지 인공지능 시장 공략을 본격화",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-16T23:54:13+00:00",
-    "published_raw": "Wed, 16 Dec 2026 23:54:13 GMT"
-  },
-  {
-    "title": "Apple commits US$8.5 billion to Micron's Virginia fab for first US-made LPDDR5X",
-    "link": "https://www.digitimes.com/news/a20261217VL201/apple-micron-fab-production-dram.html",
-    "short_link": "digitimes.com/news/a20261217VL201/apple-micron-fab-product...",
-    "summary": "애플이 마이크론의 버지니아 공장에서 미국산 LPDDR5X 생산을 위해 85억 달러를 투입하며 메모리 공급망 확보에 나선 투자",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-16T23:53:19+00:00",
-    "published_raw": "Wed, 16 Dec 2026 23:53:19 GMT"
-  },
-  {
-    "title": "TSMC의 텍사스 2나노 공장 건설로 삼성과의 정면 승부 예고",
-    "link": "https://www.digitimes.com/news/a20261217VL202/tsmc-texas-2nm-nvidia-fab.html",
-    "short_link": "digitimes.com/news/a20261217VL202/tsmc-texas-2nm-nvidia-fa...",
-    "summary": "대만 파운드리 기업 TSMC가 미국 텍사스주에 2나노미터 공장 설립을 추진하면서 삼성전자와의 치열한 경쟁 구도가 본격화",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-16T23:51:52+00:00",
-    "published_raw": "Wed, 16 Dec 2026 23:51:52 GMT"
-  },
-  {
-    "title": "TSMC, 226억 달러 규모 텍사스 반도체 공장 투자",
-    "link": "https://www.digitimes.com/news/a20261217PD209/tsmc-texas-electricity-taiwan-chips.html",
-    "short_link": "digitimes.com/news/a20261217PD209/tsmc-texas-electricity-t...",
-    "summary": "대만 파운드리 기업 TSMC가 미국 애리조나에 이어 브라조스 카운티에 226억 달러 규모의 신규 반도체 제조 시설 투자를 추진",
-    "published_ago": "10시간 전",
-    "published_at": "2026-12-16T23:49:44+00:00",
-    "published_raw": "Wed, 16 Dec 2026 23:49:44 GMT"
   },
   {
     "title": "방위사업청, 2026 국방반도체 발전포럼",
     "link": "https://www.yna.co.kr/view/AKR20261217026900504?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261217026900504",
-    "summary": "방위사업청은 성남에서 국방기술품질원 및 국방기술진흥연구소와 공동으로 국방반도체 발전포럼을 열어 연구개발부터 신뢰성 검증과 무기체계 적용까지 전 주기 지원을 강화할 방침",
-    "published_ago": "11시간 전",
+    "summary": "방위사업청은 17일 국방기술품질원 및 국방기술진흥연구소와 공동으로 2026 국방반도체 발전포럼을 개최하고 전 주기 지원 강화 방침을 발표",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-16T23:37:33+00:00",
     "published_raw": "2026-12-16T23:37:33+00:00"
   },
@@ -363,26 +345,17 @@
     "title": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
     "link": "https://zdnet.co.kr/view/?no=20261217074948",
     "short_link": "zdnet.co.kr/view",
-    "summary": "애플과 마이크론이 11조원 규모의 전략적 협력을 맺고 미국 공장에서 첨단 저전력 D램을 양산하여 공급하기로 발표",
-    "published_ago": "11시간 전",
+    "summary": "애플과 마이크론이 미국에서 첨단 저전력 D램을 양산하기 위해 85억 달러 규모의 메모리 개발 및 공급 협력을 체결하고 생산 능력을 확대하기 위한 투자를 본격화",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-16T23:21:54+00:00",
     "published_raw": "2026-12-16T23:21:54+00:00"
-  },
-  {
-    "title": "TSMC 2나노 텍사스 공장 건설에 미국 4사 환영",
-    "link": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
-    "short_link": "digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qu...",
-    "summary": "대만 TSMC가 텍사스에 2나노미터 공장 건설을 추진하는 가운데 애플과 에이엠디 등 주요 고객사는 지지 의사를 밝혔으나 엔비디아는 제외된 것으로 확인",
-    "published_ago": "11시간 전",
-    "published_at": "2026-12-16T23:04:41+00:00",
-    "published_raw": "Wed, 16 Dec 2026 23:04:41 GMT"
   },
   {
     "title": "애플, 마이크론에 11.5조원 투입…美 메모리 공급망 구축",
     "link": "https://www.etnews.com/20261217000015",
     "short_link": "etnews.com/20261217000015",
-    "summary": "애플이 마이크론과 손잡고 미국산 저전력 D램 등 메모리 솔루션 구매와 공급망 구축에 11조5000억원을 투입하기로 투자",
-    "published_ago": "12시간 전",
+    "summary": "애플이 마이크론과 협력하여 5세대 이동통신 모뎀에 탑재할 미국산 저전력 D램 구매와 생산을 위해 11조5000억원을 투입하기로 투자",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-16T22:31:53+00:00",
     "published_raw": "2026-12-16T22:31:53+00:00"
   },
@@ -390,54 +363,9 @@
     "title": "반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다",
     "link": "https://www.yna.co.kr/view/AKR20261215139300002?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261215139300002",
-    "summary": "인공지능 열풍에 따른 반도체 부문의 눈부신 질주에 힘입어 한국이 세계에서 네 번째로 연간 수출 1조달러를 돌파하고 사상 처음으로 1인당 국민소득 4만달러 시대를 열었음을 확인",
-    "published_ago": "12시간 전",
+    "summary": "인공지능 열풍에 따른 반도체 부문의 전례 없는 호황으로 한국이 세계 4번째로 연간 수출 1조달러를 돌파하고 1인당 국민소득 4만달러 시대에 진입할 것으로 전망",
+    "published_ago": "19시간 전",
     "published_at": "2026-12-16T22:11:25+00:00",
     "published_raw": "2026-12-16T22:11:25+00:00"
-  },
-  {
-    "title": "대만 주요 13개 공급사 11월 매출 성장의 70퍼센트는 CCL과 ASIC 서비스가 차지",
-    "link": "https://www.digitimes.com/news/a20261215VL222/asic-ccl-revenue-growth-taiwan-monthly-tracker.html",
-    "short_link": "digitimes.com/news/a20261215VL222/asic-ccl-revenue-growth-...",
-    "summary": "2026년 11월 대만 주요 13개 공급사의 연간 매출 증가분 중 동박적층판 제조사와 주문형반도체 설계 서비스 업체가 70퍼센트 이상을 기록하며 성장을 견인한 것으로 분석",
-    "published_ago": "16시간 전",
-    "published_at": "2026-12-16T18:37:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 18:37:00 GMT"
-  },
-  {
-    "title": "TSMC, A14 공정 진전 속 2나노 SRAM 셀 전류 7% 향상",
-    "link": "https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html",
-    "short_link": "digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production...",
-    "summary": "TSMC가 수율 저하 없이 2나노 플랫폼의 SRAM 셀 전류를 7% 높였으며 차세대 A14 공정을 위한 소형 SRAM 셀을 개발 중이라고 발표",
-    "published_ago": "17시간 전",
-    "published_at": "2026-12-16T17:05:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 17:05:00 GMT"
-  },
-  {
-    "title": "AI inference to lift NAND revenue to US$720 billion by 2031, Yole says",
-    "link": "https://www.digitimes.com/news/a20261216VL224/revenue-yole-nand-ai-inference-nand-flash.html",
-    "short_link": "digitimes.com/news/a20261216VL224/revenue-yole-nand-ai-inf...",
-    "summary": "AI 인프런스 워크로드에 따른 엔터프라이즈 스토리지 수요 증가로 2026년 낸드플래시 매출이 전년 대비 354퍼센트 급증할 것으로 예상",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-16T16:37:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 16:37:00 GMT"
-  },
-  {
-    "title": "2027년 ASIC 출하량 2배 증가 및 2028년 GPU 추월 전망",
-    "link": "https://www.digitimes.com/news/a20261216PD235/asic-shipments-2028-2027-financing.html",
-    "short_link": "digitimes.com/news/a20261216PD235/asic-shipments-2028-2027...",
-    "summary": "주요 시장조사기관들은 맞춤형 반도체인 ASIC의 출하량이 2027년에 두 배로 늘어나고 2028년에는 그래픽처리장치를 추월할 것으로 전망",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-16T16:20:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 16:20:00 GMT"
-  },
-  {
-    "title": "에이서 제이슨 첸 회장, 메모리 가격 하락이 PC 가격 인하로 이어지지 않는다고 언급",
-    "link": "https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
-    "short_link": "digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca...",
-    "summary": "저가형 메모리 공급 부족은 해소되었으나 고가형 메모리는 2027년까지 부족할 전망이므로 메모리 현물가 하락이 즉각적인 완제품 가격 인하로 이어지지 않고 소매가가 상승할 가능성",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-16T16:10:00+00:00",
-    "published_raw": "Wed, 16 Dec 2026 16:10:00 GMT"
   }
 ]
