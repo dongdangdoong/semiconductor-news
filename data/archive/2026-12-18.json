@@ -1,19 +1,100 @@
 [
   {
-    "title": "두산, 반도체 유리 기판 시장 진입 위한 소규모 투자 검토",
+    "title": "나노, 한국동서발전과 39억 규모 수주 계약",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=02128726645679832&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "나노가 한국동서발전으로부터 약 39억원 규모의 화력발전소 탈질설비용 촉매 제작 및 공급 프로젝트를 수주하며 국내 발전 시장 내 기술력과 안정적인 공급 역량을 확인",
+    "published_ago": "14분 전",
+    "published_at": "2026-12-17T23:59:39+00:00",
+    "published_raw": "2026-12-17T23:59:39+00:00"
+  },
+  {
+    "title": "현대트랜시스, 공정거래 자율준수 평가 2년 연속 'AA등급' 획득",
+    "link": "https://www.edaily.co.kr/news/read?newsId=02122166645679832&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/news/read",
+    "summary": "현대트랜시스가 공정거래 자율준수 프로그램 우수기업 등급평가 수여식에서 지난해에 이어 이년 연속 에이에이등급을 획득하며 투명한 준법경영 체계를 확고히 구축했음을 확인",
+    "published_ago": "17분 전",
+    "published_at": "2026-12-17T23:58:14+00:00",
+    "published_raw": "2026-12-17T23:58:14+00:00"
+  },
+  {
+    "title": "LS일렉트릭, AI데이터센터용 반도체 변압기 미국 특허 획득",
+    "link": "https://www.yna.co.kr/view/AKR20261218033500003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261218033500003",
+    "summary": "엘에스일렉트릭이 인공지능 데이터센터의 전력 효율을 높이고 장비를 소형화하는 반도체 변압기 관련 핵심 기술로 미국 특허청에서 특허를 획득하고 북미 시장 진출을 확대할 계획",
+    "published_ago": "13분 전",
+    "published_at": "2026-12-17T23:57:14+00:00",
+    "published_raw": "2026-12-17T23:57:14+00:00"
+  },
+  {
+    "title": "LS일렉트릭, 반도체 변압기 美 특허 확보…AI 데이터센터 공략",
+    "link": "https://zdnet.co.kr/view/?no=20261218085302",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "LS일렉트릭이 인공지능 데이터센터의 전력설비 크기와 제조 비용을 줄일 수 있는 차세대 반도체 변압기 기술의 미국 특허를 추가로 획득하며 북미 직류 배전 시장 공략을 본격화",
+    "published_ago": "19분 전",
+    "published_at": "2026-12-17T23:53:02+00:00",
+    "published_raw": "2026-12-17T23:53:02+00:00"
+  },
+  {
+    "title": "\"AI 코딩은 80점짜리 초안일 뿐\"…잇다반도체, 설계자동화로 칩 개발 시간 확 줄여",
+    "link": "https://zdnet.co.kr/view/?no=20261217153332",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "잇다반도체는 칩 설계 인프라스트럭처의 자동화 솔루션을 통해 반복 작업과 설계 난도를 낮추며 칩 개발에 소요되는 시간을 크게 단축시키는 방침",
+    "published_ago": "42분 전",
+    "published_at": "2026-12-17T23:30:01+00:00",
+    "published_raw": "2026-12-17T23:30:01+00:00"
+  },
+  {
+    "title": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
+    "link": "https://zdnet.co.kr/view/?no=20261218074044",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "마이크론이 미국 뉴욕주 마시 지역에 250억 달러를 투입해 현지 첫 최첨단 고대역폭메모리 패키징 시설을 건설하고 관련 연구개발 및 생산을 추진",
+    "published_ago": "54분 전",
+    "published_at": "2026-12-17T23:17:40+00:00",
+    "published_raw": "2026-12-17T23:17:40+00:00"
+  },
+  {
+    "title": "엔비디아·구글 '큰손'들이 다 그곳에…삼전닉스·TSMC 美 투자 이유",
+    "link": "https://www.mt.co.kr/industry/2026/12/18/2026121722090289140",
+    "short_link": "mt.co.kr/industry/2026/12/18/2026121722090289140",
+    "summary": "삼성전자와 SK하이닉스 그리고 TSMC 등 글로벌 반도체 기업들이 AI 핵심 고객사인 미국 빅테크 확보와 공급망 리스크 최소화를 위해 현지 생산능력 확충을 지속",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-17T21:30:00+00:00",
+    "published_raw": "2026-12-17T21:30:00+00:00"
+  },
+  {
+    "title": "산업부 \"기술혁신 인프라, 파일럿 실증·양산 검증까지 확대\"",
+    "link": "https://www.yna.co.kr/view/AKR20261217177500003?section=industry/technology-science",
+    "short_link": "yna.co.kr/view/AKR20261217177500003",
+    "summary": "산업통상부는 기술혁신 인프라 지원 범위를 기존 기술개발과 시험평가에서 파일럿 실증과 양산 검증까지 넓히고 인공지능 기반 지능형 인프라 구축을 추진",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-17T21:00:03+00:00",
+    "published_raw": "2026-12-17T21:00:03+00:00"
+  },
+  {
+    "title": "삼성전자, 美 반도체 투자 대폭 늘려 '181조원'…첨단 패키징까지 구축",
+    "link": "https://www.mt.co.kr/industry/2026/12/18/2026121722051491545",
+    "short_link": "mt.co.kr/industry/2026/12/18/2026121722051491545",
+    "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 181조원 규모로 확대하고 공장 3곳을 추가 건설하며 첨단 패키징까지 구축하기로 발표",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-17T21:00:00+00:00",
+    "published_raw": "2026-12-17T21:00:00+00:00"
+  },
+  {
+    "title": "두산, 반도체 유리 기판 시장 진입을 위한 소규모 투자 검토",
     "link": "https://www.digitimes.com/news/a20261216VL223/doosan-investment-glass-substrate-sk-siltron-production.html",
     "short_link": "digitimes.com/news/a20261216VL223/doosan-investment-glass-...",
-    "summary": "두산이 실리콘 웨이퍼 제조업체 인수 준비와 함께 반도체 유리 기판 시장 진입을 타진하기 위해 정밀 유리 가공 기업에 대한 소규모 투자를 검토",
-    "published_ago": "3시간 전",
+    "summary": "두산이 실리콘 웨이퍼 제조사 인수를 준비하는 과정에서 반도체 유리 기판 시장 진입 가능성을 모색하기 위해 정밀 유리 가공 기업에 대한 소규모 투자를 검토",
+    "published_ago": "6시간 전",
     "published_at": "2026-12-17T17:20:00+00:00",
     "published_raw": "Thu, 17 Dec 2026 17:20:00 GMT"
   },
   {
-    "title": "삼성전자, 2030년 DDR6 출시 전망 속 서버용 LPDDR 채택 확대",
+    "title": "삼성전자, LPDDR 서버 확산 속 2030년 DDR6 출시 전망",
     "link": "https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html",
     "short_link": "digitimes.com/news/a20261217PD220/samsung-2030-demand-band...",
-    "summary": "AI 서버의 고대역폭과 전력 효율성 수요로 모바일용을 넘어선 LPDDR 메모리의 채택이 가속화되는 가운데 삼성전자가 2030년 DDR6의 본격적인 출시를 전망",
-    "published_ago": "3시간 전",
+    "summary": "AI 서버에서 고대역폭과 전력 효율성 수요로 LPDDR 메모리의 활용도가 모바일 외의 영역으로 확대되면서 메모리 업계가 2030년 DDR6 출시를 추진",
+    "published_ago": "6시간 전",
     "published_at": "2026-12-17T17:19:00+00:00",
     "published_raw": "Thu, 17 Dec 2026 17:19:00 GMT"
   },
@@ -27,11 +108,20 @@
     "published_raw": "Thu, 17 Dec 2026 16:45:00 GMT"
   },
   {
-    "title": "미국 상무부, 백사이드 파워 반도체 설계 소프트웨어 수출 통제 신규 규칙 발표",
+    "title": "마이크론, 뉴욕 HBM 패키징시설에 250억달러 투자…美 공급망 강화",
+    "link": "https://n.news.naver.com/mnews/ranking/article/293/0000095008?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/293/0000095008",
+    "summary": "미국 메모리업체 마이크론이 AI 수요 급증과 미국 내 제조 역량 강화를 위해 뉴욕주에 250억달러를 투자하여 고대역폭메모리 첨단 패키징 생산시설을 건설하기로 투자",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-17T16:44:17+00:00",
+    "published_raw": "2026-12-17T16:44:17+00:00"
+  },
+  {
+    "title": "미국 상무부, 백사이드 전력 반도체 설계 소프트웨어에 엄격한 수출 통제 신규 규정 발표",
     "link": "https://www.digitimes.com/news/a20261217VL215/tsmc-software-design-chips-taiwan.html",
     "short_link": "digitimes.com/news/a20261217VL215/tsmc-software-design-chi...",
-    "summary": "미국 상무부 산업안보국이 극저온 작동 반도체 설계를 위한 특화 소프트웨어 수출에 엄격한 통제를 부과하는 임시 최종 규칙을 발표",
-    "published_ago": "4시간 전",
+    "summary": "미국 상무부 산업안보국이 절대영도 인근에서 작동하는 특수 반도체 설계 소프트웨어에 대해 더욱 엄격한 수출 통제 규정을 부과하는 임시 최종 규칙을 발표",
+    "published_ago": "7시간 전",
     "published_at": "2026-12-17T16:18:00+00:00",
     "published_raw": "Thu, 17 Dec 2026 16:18:00 GMT"
   },
