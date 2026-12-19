@@ -1,28 +1,37 @@
 [
   {
-    "title": "Lee appoints new spy chief, unification minister",
-    "link": "https://n.news.naver.com/mnews/ranking/article/044/0000293615?ntype=RANKING",
-    "short_link": "n.news.naver.com/mnews/ranking/article/044/0000293615",
-    "summary": "야당의 보이콧으로 국회에서 인사청문보고서 채택이 무산된 가운데 이재명 대통령이 강금실 국가정보원장과 홍익표 통일부 장관을 임명했다고 대통령실이 발표",
-    "published_ago": "1시간 전",
-    "published_at": "2026-12-19T02:13:07+00:00",
-    "published_raw": "2026-12-19T02:13:07+00:00"
+    "title": "\"새 스마트폰에 중고 반도체가\"…메모리 품귀에 달라지는 제조 전략",
+    "link": "https://n.news.naver.com/mnews/article/138/0002252699",
+    "short_link": "n.news.naver.com/mnews/article/138/0002252699",
+    "summary": "인공지능발 메모리 공급난 속에서 스마트폰 제조사들이 원가 절감과 수급 불안에 대응하기 위해 중고 반도체 재사용을 확대할 전망",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-19T06:50:12+00:00",
+    "published_raw": "2026-12-19T06:50:12+00:00"
   },
   {
-    "title": "Lee approves intelligence, unification appointments",
-    "link": "https://n.news.naver.com/mnews/ranking/article/640/0000098394?ntype=RANKING",
-    "short_link": "n.news.naver.com/mnews/ranking/article/640/0000098394",
-    "summary": "방미 중인 이재명 대통령이 인사청문보고서 채택 시한이 지난 강금실 국가정보원장 후보자와 홍익표 통일부 장관의 임명을 승인했다고 발표",
-    "published_ago": "1시간 전",
-    "published_at": "2026-12-19T01:44:30+00:00",
-    "published_raw": "2026-12-19T01:44:30+00:00"
+    "title": "AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末머니]",
+    "link": "https://www.asiae.co.kr/article/IT/2026121713575617545",
+    "short_link": "asiae.co.kr/article/IT/2026121713575617545",
+    "summary": "인공지능 해킹 위협에 따른 사이버보안 시장의 성장이 오픈AI와 앤스로픽의 수익성 개선을 이끌어내며 삼성전자와 SK하이닉스의 반도체 설비투자와 수요 확대를 뒷받침할 것으로 분석",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-19T05:59:00+00:00",
+    "published_raw": "2026-12-19T05:59:00+00:00"
   },
   {
-    "title": "미국 정부, 아시아 메모리 반도체 의존도 해소 추진",
+    "title": "Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization",
+    "link": "https://www.digitimes.com/news/a20261214PD235/foxconn-ion-cooling-quantum-computing-technology.html",
+    "short_link": "digitimes.com/news/a20261214PD235/foxconn-ion-cooling-quan...",
+    "summary": "폭스콘이 이온 트랩 기술을 주요 양자 컴퓨팅 아키텍처로 선택하며 글로벌 기업들의 상용화 움직임이 가속",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-19T05:47:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 05:47:00 GMT"
+  },
+  {
+    "title": "미국 반도체 자립을 위한 애플과 마이크론의 아시아산 메모리 의존 탈피 가능성",
     "link": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
     "short_link": "digitimes.com/news/a20261218VL220/micron-apple-manufacturi...",
-    "summary": "미국 워싱턴이 첨단 로직 반도체를 넘어 메모리 반도체 분야까지 제조 역량을 재구축하기 위해 애플과 마이크론 등 주요 기업들과 함께 아시아 의존도 탈피를 추진",
-    "published_ago": "3시간 전",
+    "summary": "미국 워싱턴 정부가 첨단 로직 반도체를 넘어 현대 기술 생태계의 필수 부품인 메모리 반도체까지 제조 역량을 재구축하려는 움직임을 본격화",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-19T00:22:13+00:00",
     "published_raw": "Sat, 19 Dec 2026 00:22:13 GMT"
   },
@@ -30,35 +39,26 @@
     "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
     "link": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html",
     "short_link": "digitimes.com/news/a20261218VL221/micron-efficiency-ssd-bu...",
-    "summary": "인공지능 모델의 효율성 혁신이 연산 속도가 아닌 계산 결과의 저렴한 저장과 검색에서 비롯될 가능성이 제기됨에 따라 마이크론의 130억 달러 규모 SSD 사업이 새로운 기회로 주목",
-    "published_ago": "3시간 전",
+    "summary": "인공지능 모델의 연산 결과 저장과 검색을 위한 비용 효율적 대안으로 마이크론의 SSD 사업이 새로운 기회로 주목",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-19T00:22:02+00:00",
     "published_raw": "Sat, 19 Dec 2026 00:22:02 GMT"
   },
   {
-    "title": "삼성전자 V10 투자 지연 속 V8·V9 낸드 고속 버전 개발 추진",
+    "title": "삼성전자 V10 투자 지연 속 차세대 V8 및 V9 낸드 고속 버전 개발 추진",
     "link": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
     "short_link": "digitimes.com/news/a20261216VL219/samsung-nand-investment-...",
-    "summary": "삼성전자는 차세대 V10 낸드 플래시 대규모 투자가 지연되는 가운데 고성능 스토리지 수요 대응을 위해 여덟 번째와 아홉 번째 세대의 더 빠른 낸드 플래시 칩 개발을 추진",
-    "published_ago": "3시간 전",
+    "summary": "삼성전자는 차세대 V10 낸드 플래시 대규모 투자가 지연되는 가운데 고성능 스토리지 수요 대응을 위해 여덟 번째와 아홉 번째 세대 낸드 플래시의 더 빠른 버전 개발을 추진",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-19T00:17:30+00:00",
     "published_raw": "Sat, 19 Dec 2026 00:17:30 GMT"
-  },
-  {
-    "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
-    "link": "https://n.news.naver.com/mnews/article/092/0002450246",
-    "short_link": "n.news.naver.com/mnews/article/092/0002450246",
-    "summary": "인텔의 차세대 프로세서 노바레이크가 최대 70 TOPS 급 NPU를 탑재해 로컬 AI 처리 성능을 대폭 강화할 것으로 예상",
-    "published_ago": "4시간 전",
-    "published_at": "2026-12-18T23:22:13+00:00",
-    "published_raw": "2026-12-18T23:22:13+00:00"
   },
   {
     "title": "삼성·TSMC '210조' 쏟아붓는 美 텍사스…반도체 거점 부상한 배경은",
     "link": "https://www.newsis.com/view/NISX20261218_0003915422",
     "short_link": "newsis.com/view/NISX20261218_0003915422",
-    "summary": "도널드 트럼프 미국 대통령이 애리조나주 피닉스에서 열린 대만 TSMC 반도체 파운드리 공장 기공식에 참석해 웨이저자 최고경영자와 함께 첫 삽을 뜨며 투자 협력 강화",
-    "published_ago": "6시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 애리조나주 피닉스의 대만 TSMC 공장 기공식에 참석해 웨이저자 최고경영자와 함께 반도체 투자 확대를 강조",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-18T21:36:25+00:00",
     "published_raw": "2026-12-18T21:36:25+00:00"
   },
@@ -66,17 +66,17 @@
     "title": "美, '엔비디아 칩 밀반출 의혹' 메가스피드 인니 법인 제재",
     "link": "https://www.newsis.com/view/NISX20261219_0003915785",
     "short_link": "newsis.com/view/NISX20261219_0003915785",
-    "summary": "미국 상무부는 엔비디아 AI 반도체를 중국에 밀반출한 의혹을 받는 메가스피드의 인도네시아 법인 등 47곳을 수출통제 명단에 추가했다고 발표",
-    "published_ago": "6시간 전",
+    "summary": "미국 상무부는 엔비디아의 첨단 AI 반도체를 중국에 밀반출했다는 의혹을 받는 싱가포르 기업 메가스피드의 인도네시아 법인을 포함해 47곳을 수출통제 명단에 추가했다고 발표",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-18T21:03:27+00:00",
     "published_raw": "2026-12-18T21:03:27+00:00"
   },
   {
-    "title": "TSMC·마이크론·ASE 증설에 대만 팹 엔지니어링 업계 수주 증가",
+    "title": "TSMC·마이크론·ASE 증설에 대만 반도체 엔지니어링 업계 미국 진출 가속",
     "link": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
     "short_link": "digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-ex...",
-    "summary": "TSMC와 마이크론 테크놀로지 등의 대규모 설비투자 확대와 인공지능 데이터센터 건설이 이어지면서 대만 팹 엔지니어링 업계의 수주가 장기간 증가",
-    "published_ago": "11시간 전",
+    "summary": "TSMC와 마이크론 등의 지속적인 설비 투자와 생산능력 확대로 대만의 반도체 팹 엔지니어링 기업들이 미국 시장에 본격적으로 진입",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-18T16:05:00+00:00",
     "published_raw": "Fri, 18 Dec 2026 16:05:00 GMT"
   },
@@ -84,8 +84,8 @@
     "title": "대덕전자, 반도체기판 5040억원 추가투자...올해만 1.8조원 투자발표",
     "link": "https://zdnet.co.kr/view/?no=20261218203410",
     "short_link": "zdnet.co.kr/view",
-    "summary": "반도체 기판업체 대덕전자가 수요 증가 대응과 생산설비 확보를 위해 5040억원의 추가 투자를 집행하면서 올해 총 투자 규모가 1조 8290억원으로 확대",
-    "published_ago": "16시간 전",
+    "summary": "대덕전자가 반도체 시장 수요 증가에 대응하기 위해 5040억원의 신규 시설 투자를 단행하면서 올해 총 투자 규모가 1조 8290억원으로 확대",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-18T11:34:10+00:00",
     "published_raw": "2026-12-18T11:34:10+00:00"
   },
@@ -93,261 +93,9 @@
     "title": "삼성전기·엔비디아, 세종 신공장 현장 점검…차세대 GPU 기판 공급 시동",
     "link": "https://www.mk.co.kr/news/business/12238067",
     "short_link": "mk.co.kr/news/business/12238067",
-    "summary": "삼성전기와 엔비디아가 세종 신공장 현장을 함께 점검하고 차세대 GPU 루빈용 기판의 2027년 하반기 양산을 목표로 협력을 추진",
-    "published_ago": "17시간 전",
+    "summary": "삼성전기와 엔비디아가 세종 신공장 현장을 점검하고 2027년 하반기 양산을 목표로 한 차세대 루빈 GPU용 기판 샘플 투입식을 개최하면서 인공지능 반도체 공급망 협력을 본격화",
+    "published_ago": "23시간 전",
     "published_at": "2026-12-18T09:39:45+00:00",
     "published_raw": "2026-12-18T09:39:45+00:00"
-  },
-  {
-    "title": "삼성전기, 엔비디아 '루빈' 기판 공급 시동…내년 하반기 양산",
-    "link": "https://www.mt.co.kr/industry/2026/12/18/2026121816153896271",
-    "short_link": "mt.co.kr/industry/2026/12/18/2026121816153896271",
-    "summary": "삼성전기는 엔비디아와 손잡고 차세대 AI 반도체용 패키지기판 공장을 증축하며 내년 하반기 루빈 GPU용 기판 양산을 본격화할 계획",
-    "published_ago": "18시간 전",
-    "published_at": "2026-12-18T09:12:00+00:00",
-    "published_raw": "2026-12-18T09:12:00+00:00"
-  },
-  {
-    "title": "삼성전자, 1년 만에 글로벌 D램 1위 탈환 전망…中 CXMT는 점유율 9%로 3위 마이크론 맹추격",
-    "link": "https://www.newsis.com/view/NISX20261218_0003915224",
-    "short_link": "newsis.com/view/NISX20261218_0003915224",
-    "summary": "카운터포인트리서치에 따르면 삼성전자는 올해 연간 기준 글로벌 D램 매출 점유율 38퍼센트를 기록하여 1위에 오를 전망",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-18T08:28:24+00:00",
-    "published_raw": "2026-12-18T08:28:24+00:00"
-  },
-  {
-    "title": "중국 공신부 등, 2028년까지 휴머노이드 로봇 핵심 표준 100개 제정 목표 발표",
-    "link": "https://www.digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html",
-    "short_link": "digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it....",
-    "summary": "중국 공업화신부 등 관계 부처가 2028년까지 휴머노이드 로봇 산업의 핵심 표준 100개 이상 제정을 목표로 하는 국가 표준 체계 구축 지침을 발표",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-18T08:20:00+00:00",
-    "published_raw": "Fri, 18 Dec 2026 08:20:00 GMT"
-  },
-  {
-    "title": "SK하이닉스 용인팹 … 방류수 개선 나선다",
-    "link": "https://www.mk.co.kr/news/business/12237946",
-    "short_link": "mk.co.kr/news/business/12237946",
-    "summary": "SK하이닉스가 정부 및 지자체와 상생 협약을 맺고 용인 반도체 클러스터의 방류수 우회 배출 관로 설치와 법적 기준보다 엄격한 수질 관리를 추진",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-18T08:14:27+00:00",
-    "published_raw": "2026-12-18T08:14:27+00:00"
-  },
-  {
-    "title": "반도체 소재 PFAS 대체 최대 25년 소요",
-    "link": "https://www.digitimes.com/news/a20261218PD209/materials-eu.html",
-    "short_link": "digitimes.com/news/a20261218PD209/materials-eu.html",
-    "summary": "유럽연합의 화학물질 규제 속에서 반도체 제조 공정에 사용되는 과불화화합물을 대체하는 데 최소 3년에서 최대 25년 이상의 오랜 기간이 소요될 것으로 예상",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-18T08:02:00+00:00",
-    "published_raw": "Fri, 18 Dec 2026 08:02:00 GMT"
-  },
-  {
-    "title": "JX어드밴스드메탈스, 인듐 인화물 기판 생산 능력 10배 확대",
-    "link": "https://www.digitimes.com/news/a20261217VL222/inp-capacity-substrate-investment-production.html",
-    "short_link": "digitimes.com/news/a20261217VL222/inp-capacity-substrate-i...",
-    "summary": "일본의 제이엑스 어드밴스드 메탈스가 데이터 센터의 광통신 수요 증가에 대응하기 위해 1,200억 엔 규모의 자금을 투입하여 인듐 인화물 기판 생산 능력을 10배 늘리는 투자",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-18T07:55:00+00:00",
-    "published_raw": "Fri, 18 Dec 2026 07:55:00 GMT"
-  },
-  {
-    "title": "삼성전자, V9 전환 가속화에 3년 만에 낸드 테스트 장비 구매 재개",
-    "link": "https://www.digitimes.com/news/a20261218VL224/samsung-equipment-nand-nand-flash-plant.html",
-    "short_link": "digitimes.com/news/a20261218VL224/samsung-equipment-nand-n...",
-    "summary": "삼성전자는 286단 9세대 V낸드 전환에 속도를 내며 약 3년 동안 중단했던 낸드 플래시 테스트 장비의 대규모 구매를 재개할 것으로 전망",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-18T07:51:09+00:00",
-    "published_raw": "Fri, 18 Dec 2026 07:51:09 GMT"
-  },
-  {
-    "title": "인텔, 한국 팹리스에 파운드리 전환 없는 디자인 서비스 제안",
-    "link": "https://www.digitimes.com/news/a20261217VL217/design-intel-intel-foundry-chipmakers-manufacturing.html",
-    "short_link": "digitimes.com/news/a20261217VL217/design-intel-intel-found...",
-    "summary": "인텔 파운드리가 국내 신경망처리장치 개발사들을 대상으로 타사 공정 유지를 허용하는 디자인 서비스 영업을 추진",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-18T07:50:08+00:00",
-    "published_raw": "Fri, 18 Dec 2026 07:50:08 GMT"
-  },
-  {
-    "title": "애플, 중국 계정 국가 전환 시 90일 대기 기간 및 휴대폰 인증 도입",
-    "link": "https://www.digitimes.com/news/a20261218PD223/apple-region-mobile-phone-apps-switch.html",
-    "short_link": "digitimes.com/news/a20261218PD223/apple-region-mobile-phon...",
-    "summary": "애플은 중국 지역으로 애플 계정 국가를 변경하려는 사용자를 대상으로 90일의 대기 기간을 추가하고 +86 휴대폰 번호 인증을 요구하는 규칙을 강화",
-    "published_ago": "19시간 전",
-    "published_at": "2026-12-18T07:40:35+00:00",
-    "published_raw": "Fri, 18 Dec 2026 07:40:35 GMT"
-  },
-  {
-    "title": "US steps up auto protectionism as Congress approves 15-year ban that keeps Chinese cars out until 2042",
-    "link": "https://www.digitimes.com/news/a20261218PD229/ban-automakers-market-2026-security.html",
-    "short_link": "digitimes.com/news/a20261218PD229/ban-automakers-market-20...",
-    "summary": "미국 하원이 중국산 차량의 미국 시장 진입을 2042년까지 금지하는 법안을 통과시키며 자동차 보호무역주의를 강화",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-18T07:30:21+00:00",
-    "published_raw": "Fri, 18 Dec 2026 07:30:21 GMT"
-  },
-  {
-    "title": "베트남, 첨단 반도체 패키징 연구소 개소로 고부가가치 공급망 전환",
-    "link": "https://www.digitimes.com/news/a20261218VL204/packaging-production-fc-bga-chips-testing.html",
-    "short_link": "digitimes.com/news/a20261218VL204/packaging-production-fc-...",
-    "summary": "베트남은 다낭에 첨단 반도체 패키징 프로토타이핑 연구소 1단계 시설을 개소하며 저부가가치 단순 조립 단계를 벗어나 고부가가치 공급망으로 전환",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-18T07:30:00+00:00",
-    "published_raw": "Fri, 18 Dec 2026 07:30:00 GMT"
-  },
-  {
-    "title": "전남광주 3개 자치구, 반도체 산단 개발행위 제한 주민의견 수렴",
-    "link": "https://www.yna.co.kr/view/AKR20261218136200054?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261218136200054",
-    "summary": "전남광주 지역 3개 자치구가 호남권 반도체 첨단 국가산업단지 조성 예정지의 무분별한 개발을 막고 투기를 방지하기 위해 3년간 개발행위허가를 제한하는 방안을 추진",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-18T07:21:31+00:00",
-    "published_raw": "2026-12-18T07:21:31+00:00"
-  },
-  {
-    "title": "충북도, '반도체 클러스터 지정' 위해 지자체·기업과 맞손",
-    "link": "https://www.yna.co.kr/view/AKR20261218134100064?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261218134100064",
-    "summary": "충북도가 청주시 및 괴산군과 SK하이닉스 등 주요 반도체 기업들과 함께 충북 반도체 클러스터 지정을 위한 업무협약을 체결하고 정부 건의문을 채택하며 협력 강화",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-18T07:11:19+00:00",
-    "published_raw": "2026-12-18T07:11:19+00:00"
-  },
-  {
-    "title": "“삼성전자, 올해 D램 점유율 38%…SK하닉 제치고 1위 탈환”",
-    "link": "https://www.dt.co.kr/article/12101352",
-    "short_link": "dt.co.kr/article/12101352",
-    "summary": "시장조사업체 카운터포인트리서치는 올해 글로벌 D램 시장에서 삼성전자가 38퍼센트의 점유율로 SK하이닉스를 제치고 1위를 탈환할 것이라는 전망을 발표",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-18T06:54:29+00:00",
-    "published_raw": "2026-12-18T06:54:29+00:00"
-  },
-  {
-    "title": "엔비디아 정치적 폭풍, 마이크론 맞춤형 HBM 야심 시험대에",
-    "link": "https://www.digitimes.com/news/a20261218VL218/micron-nvidia-chips-accelerator-hbm.html",
-    "short_link": "digitimes.com/news/a20261218VL218/micron-nvidia-chips-acce...",
-    "summary": "미국 정부가 첨단 인공지능 칩의 글로벌 유통과 배포에 대한 감시를 강화하면서 반도체 공급업체들이 새로운 형태의 지정학적 리스크에 직면하고 있음을 분석",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-18T06:54:01+00:00",
-    "published_raw": "Fri, 18 Dec 2026 06:54:01 GMT"
-  },
-  {
-    "title": "마이크론도 예고한 HBM發 메모리 공급난…삼전닉스 실적 '청신호'",
-    "link": "https://www.mt.co.kr/industry/2026/12/18/2026121813225823694",
-    "short_link": "mt.co.kr/industry/2026/12/18/2026121813225823694",
-    "summary": "마이크론이 고대역폭메모리 수요 급증으로 인한 메모리 반도체 공급난의 장기화를 예고하면서 삼성전자와 에스케이하이닉스의 중장기 실적에 긍정적인 영향을 미칠 것으로 전망",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-18T06:50:00+00:00",
-    "published_raw": "2026-12-18T06:50:00+00:00"
-  },
-  {
-    "title": "생성형 AI가 촉발한 통신 네트워크 트래픽 변화",
-    "link": "https://www.digitimes.com/news/a20261218PD220/telecom-mobile-development-5g-ai-applications.html",
-    "short_link": "digitimes.com/news/a20261218PD220/telecom-mobile-developme...",
-    "summary": "생성형 AI가 생성하는 새로운 네트워크 트래픽의 비중은 아직 전체에서 작지만 일반 모바일 트래픽보다 업링크가 차지하는 비율이 크게 증가",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-18T06:45:00+00:00",
-    "published_raw": "Fri, 18 Dec 2026 06:45:00 GMT"
-  },
-  {
-    "title": "쿠팡만 때렸다…美기업 앞에서 배민·네이버 꺼낸 공정위원장",
-    "link": "https://www.mt.co.kr/industry/2026/12/18/2026121813063666939",
-    "short_link": "mt.co.kr/industry/2026/12/18/2026121813063666939",
-    "summary": "주병기 공정거래위원장이 주한미국상공회의소 초청 간담회에서 미국 기업인들을 만나 쿠팡과 배달의민족 및 네이버 등 국내외 플랫폼 기업에 동일한 법 집행 원칙을 적용하고 있다고 강조",
-    "published_ago": "21시간 전",
-    "published_at": "2026-12-18T06:16:24+00:00",
-    "published_raw": "2026-12-18T06:16:24+00:00"
-  },
-  {
-    "title": "삼성전자, KV 캐시 수요 연간 150% 증가 전망",
-    "link": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
-    "short_link": "digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-...",
-    "summary": "삼성전자는 인공지능 추론 작업이 복잡해짐에 따라 핵심가치 캐시 용량 수요가 매년 150%씩 늘어나 저전력 디램과 낸드 플래시 분야에 새로운 기회가 창출될 것으로 전망",
-    "published_ago": "21시간 전",
-    "published_at": "2026-12-18T05:46:37+00:00",
-    "published_raw": "Fri, 18 Dec 2026 05:46:37 GMT"
-  },
-  {
-    "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
-    "link": "https://www.yna.co.kr/view/AKR20261218110200003?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261218110200003",
-    "summary": "시장조사업체 카운터포인트리서치는 올해 글로벌 D램 시장에서 삼성전자가 점유율 38퍼센트로 SK하이닉스를 제치고 1위를 탈환할 것으로 전망",
-    "published_ago": "21시간 전",
-    "published_at": "2026-12-18T05:40:02+00:00",
-    "published_raw": "2026-12-18T05:40:02+00:00"
-  },
-  {
-    "title": "호남 반도체 명칭 공모 수상작 '한반도체인밸리'",
-    "link": "https://www.yna.co.kr/view/AKR20261218100300054?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261218100300054",
-    "summary": "전남테크노파크가 호남 반도체 첨단국가산업단지 브랜드 명칭 시민 공모에서 한반도체인밸리를 수상작으로 선정해 정부 제출용 기초자료로 활용할 계획",
-    "published_ago": "22시간 전",
-    "published_at": "2026-12-18T05:07:05+00:00",
-    "published_raw": "2026-12-18T05:07:05+00:00"
-  },
-  {
-    "title": "용인 반도체 방류수, 고삼저수지 우회…농작물 피해보상체계 마련",
-    "link": "https://www.yna.co.kr/view/AKR20261218038300530?section=industry/electronics",
-    "short_link": "yna.co.kr/view/AKR20261218038300530",
-    "summary": "기후에너지환경부와 SK하이닉스 등이 용인 반도체클러스터 방류수가 고삼저수지 농업용수에 섞이지 않도록 우회관로를 설치하고 농작물 피해보상체계를 마련하기로 협력",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-18T04:30:01+00:00",
-    "published_raw": "2026-12-18T04:30:01+00:00"
-  },
-  {
-    "title": "SK하이닉스, 용인 반도체 클러스터 상생협력 강화…정부와 협약 체결",
-    "link": "https://zdnet.co.kr/view/?no=20261218104238",
-    "short_link": "zdnet.co.kr/view",
-    "summary": "SK하이닉스는 정부 및 지자체 등 관계기관과 용인 반도체 클러스터 방류수 관련 상생협력 강화를 위한 협약을 체결하고 수질 관리 대책을 추진",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-18T04:30:01+00:00",
-    "published_raw": "2026-12-18T04:30:01+00:00"
-  },
-  {
-    "title": "SK하이닉스, 정부·안성시 등과 용인 클러스터 상생협력 강화… 고삼저수지 우회 방류 추진",
-    "link": "https://www.ddaily.co.kr/page/view/2026121810592873566",
-    "short_link": "ddaily.co.kr/page/view/2026121810592873566",
-    "summary": "에스케이하이닉스가 용인 반도체 클러스터 방류수와 관련해 안성시 및 관계기관과 손잡고 고삼저수지 우회 관로 설치와 법적 기준보다 엄격한 수질 관리 대책을 추진",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-18T04:30:00+00:00",
-    "published_raw": "2026-12-18T04:30:00+00:00"
-  },
-  {
-    "title": "SK하이닉스, 정부·안성시와 반도체 클러스터 상생협력 강화",
-    "link": "https://www.etnews.com/20261218000250",
-    "short_link": "etnews.com/20261218000250",
-    "summary": "SK하이닉스가 용인 반도체 클러스터 방류수 관련 환경관리 기준을 높이고 지자체와 안성시 등 관계기관과의 상생협력을 강화",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-18T04:30:00+00:00",
-    "published_raw": "2026-12-18T04:30:00+00:00"
-  },
-  {
-    "title": "Alibaba's AI model service revenue run rate tops CNY30 billion on HappyWan launch",
-    "link": "https://www.digitimes.com/news/a20261218VL202/alibaba-revenue-launch-qwen-2027.html",
-    "short_link": "digitimes.com/news/a20261218VL202/alibaba-revenue-launch-q...",
-    "summary": "알리바바는 신형 비디오 생성 모델 해피완의 출시로 AI 모델 및 애플리케이션 서비스 연간 반복 매출이 300억 위안을 돌파해 목표를 조기 달성했다고 발표",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-18T04:29:36+00:00",
-    "published_raw": "Fri, 18 Dec 2026 04:29:36 GMT"
-  },
-  {
-    "title": "카카오와 네이버, 검색 API 제한 강화로 AI 스타트업 데이터 위협",
-    "link": "https://www.digitimes.com/news/a20261218PD206/data-naver-kakao-api-2027.html",
-    "short_link": "digitimes.com/news/a20261218PD206/data-naver-kakao-api-202...",
-    "summary": "카카오와 네이버가 검색 API 서비스를 강화하고 무료 지도 API 정책을 개편하면서 국내 중소 AI 개발자들의 데이터 접근성을 제한하는 방침",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-18T04:23:59+00:00",
-    "published_raw": "Fri, 18 Dec 2026 04:23:59 GMT"
-  },
-  {
-    "title": "Micron plans US$25B New York HBM packaging site",
-    "link": "https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html",
-    "short_link": "digitimes.com/news/a20261218VL208/micron-hbm-packaging-cle...",
-    "summary": "마이크론이 미국 뉴욕에 250억 달러를 투자해 고대역폭 메모리 첨단 패키징 공장을 건설하고 2031년 양산을 개시할 계획",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-18T04:15:14+00:00",
-    "published_raw": "Fri, 18 Dec 2026 04:15:14 GMT"
   }
 ]

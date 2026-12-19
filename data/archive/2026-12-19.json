@@ -1,5 +1,32 @@
 [
   {
+    "title": "\"새 스마트폰에 중고 반도체가\"…메모리 품귀에 달라지는 제조 전략",
+    "link": "https://n.news.naver.com/mnews/article/138/0002252699",
+    "short_link": "n.news.naver.com/mnews/article/138/0002252699",
+    "summary": "인공지능발 메모리 공급난 속에서 스마트폰 제조사들이 원가 절감과 수급 불안에 대응하기 위해 중고 반도체 재사용을 확대할 전망",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-19T06:50:12+00:00",
+    "published_raw": "2026-12-19T06:50:12+00:00"
+  },
+  {
+    "title": "AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末머니]",
+    "link": "https://www.asiae.co.kr/article/IT/2026121713575617545",
+    "short_link": "asiae.co.kr/article/IT/2026121713575617545",
+    "summary": "인공지능 해킹 위협에 따른 사이버보안 시장의 성장이 오픈AI와 앤스로픽의 수익성 개선을 이끌어내며 삼성전자와 SK하이닉스의 반도체 설비투자와 수요 확대를 뒷받침할 것으로 분석",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-19T05:59:00+00:00",
+    "published_raw": "2026-12-19T05:59:00+00:00"
+  },
+  {
+    "title": "Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization",
+    "link": "https://www.digitimes.com/news/a20261214PD235/foxconn-ion-cooling-quantum-computing-technology.html",
+    "short_link": "digitimes.com/news/a20261214PD235/foxconn-ion-cooling-quan...",
+    "summary": "폭스콘이 이온 트랩 기술을 주요 양자 컴퓨팅 아키텍처로 선택하며 글로벌 기업들의 상용화 움직임이 가속",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-19T05:47:00+00:00",
+    "published_raw": "Sat, 19 Dec 2026 05:47:00 GMT"
+  },
+  {
     "title": "Lee appoints new spy chief, unification minister",
     "link": "https://n.news.naver.com/mnews/ranking/article/044/0000293615?ntype=RANKING",
     "short_link": "n.news.naver.com/mnews/ranking/article/044/0000293615",
@@ -18,11 +45,11 @@
     "published_raw": "2026-12-19T01:44:30+00:00"
   },
   {
-    "title": "미국 정부, 아시아 메모리 반도체 의존도 해소 추진",
+    "title": "미국 반도체 자립을 위한 애플과 마이크론의 아시아산 메모리 의존 탈피 가능성",
     "link": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
     "short_link": "digitimes.com/news/a20261218VL220/micron-apple-manufacturi...",
-    "summary": "미국 워싱턴이 첨단 로직 반도체를 넘어 메모리 반도체 분야까지 제조 역량을 재구축하기 위해 애플과 마이크론 등 주요 기업들과 함께 아시아 의존도 탈피를 추진",
-    "published_ago": "3시간 전",
+    "summary": "미국 워싱턴 정부가 첨단 로직 반도체를 넘어 현대 기술 생태계의 필수 부품인 메모리 반도체까지 제조 역량을 재구축하려는 움직임을 본격화",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-19T00:22:13+00:00",
     "published_raw": "Sat, 19 Dec 2026 00:22:13 GMT"
   },
@@ -30,17 +57,17 @@
     "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
     "link": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html",
     "short_link": "digitimes.com/news/a20261218VL221/micron-efficiency-ssd-bu...",
-    "summary": "인공지능 모델의 효율성 혁신이 연산 속도가 아닌 계산 결과의 저렴한 저장과 검색에서 비롯될 가능성이 제기됨에 따라 마이크론의 130억 달러 규모 SSD 사업이 새로운 기회로 주목",
-    "published_ago": "3시간 전",
+    "summary": "인공지능 모델의 연산 결과 저장과 검색을 위한 비용 효율적 대안으로 마이크론의 SSD 사업이 새로운 기회로 주목",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-19T00:22:02+00:00",
     "published_raw": "Sat, 19 Dec 2026 00:22:02 GMT"
   },
   {
-    "title": "삼성전자 V10 투자 지연 속 V8·V9 낸드 고속 버전 개발 추진",
+    "title": "삼성전자 V10 투자 지연 속 차세대 V8 및 V9 낸드 고속 버전 개발 추진",
     "link": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
     "short_link": "digitimes.com/news/a20261216VL219/samsung-nand-investment-...",
-    "summary": "삼성전자는 차세대 V10 낸드 플래시 대규모 투자가 지연되는 가운데 고성능 스토리지 수요 대응을 위해 여덟 번째와 아홉 번째 세대의 더 빠른 낸드 플래시 칩 개발을 추진",
-    "published_ago": "3시간 전",
+    "summary": "삼성전자는 차세대 V10 낸드 플래시 대규모 투자가 지연되는 가운데 고성능 스토리지 수요 대응을 위해 여덟 번째와 아홉 번째 세대 낸드 플래시의 더 빠른 버전 개발을 추진",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-19T00:17:30+00:00",
     "published_raw": "Sat, 19 Dec 2026 00:17:30 GMT"
   },
@@ -57,8 +84,8 @@
     "title": "삼성·TSMC '210조' 쏟아붓는 美 텍사스…반도체 거점 부상한 배경은",
     "link": "https://www.newsis.com/view/NISX20261218_0003915422",
     "short_link": "newsis.com/view/NISX20261218_0003915422",
-    "summary": "도널드 트럼프 미국 대통령이 애리조나주 피닉스에서 열린 대만 TSMC 반도체 파운드리 공장 기공식에 참석해 웨이저자 최고경영자와 함께 첫 삽을 뜨며 투자 협력 강화",
-    "published_ago": "6시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 애리조나주 피닉스의 대만 TSMC 공장 기공식에 참석해 웨이저자 최고경영자와 함께 반도체 투자 확대를 강조",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-18T21:36:25+00:00",
     "published_raw": "2026-12-18T21:36:25+00:00"
   },
@@ -66,17 +93,17 @@
     "title": "美, '엔비디아 칩 밀반출 의혹' 메가스피드 인니 법인 제재",
     "link": "https://www.newsis.com/view/NISX20261219_0003915785",
     "short_link": "newsis.com/view/NISX20261219_0003915785",
-    "summary": "미국 상무부는 엔비디아 AI 반도체를 중국에 밀반출한 의혹을 받는 메가스피드의 인도네시아 법인 등 47곳을 수출통제 명단에 추가했다고 발표",
-    "published_ago": "6시간 전",
+    "summary": "미국 상무부는 엔비디아의 첨단 AI 반도체를 중국에 밀반출했다는 의혹을 받는 싱가포르 기업 메가스피드의 인도네시아 법인을 포함해 47곳을 수출통제 명단에 추가했다고 발표",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-18T21:03:27+00:00",
     "published_raw": "2026-12-18T21:03:27+00:00"
   },
   {
-    "title": "TSMC·마이크론·ASE 증설에 대만 팹 엔지니어링 업계 수주 증가",
+    "title": "TSMC·마이크론·ASE 증설에 대만 반도체 엔지니어링 업계 미국 진출 가속",
     "link": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
     "short_link": "digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-ex...",
-    "summary": "TSMC와 마이크론 테크놀로지 등의 대규모 설비투자 확대와 인공지능 데이터센터 건설이 이어지면서 대만 팹 엔지니어링 업계의 수주가 장기간 증가",
-    "published_ago": "11시간 전",
+    "summary": "TSMC와 마이크론 등의 지속적인 설비 투자와 생산능력 확대로 대만의 반도체 팹 엔지니어링 기업들이 미국 시장에 본격적으로 진입",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-18T16:05:00+00:00",
     "published_raw": "Fri, 18 Dec 2026 16:05:00 GMT"
   },
