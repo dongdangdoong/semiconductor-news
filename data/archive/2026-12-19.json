@@ -1,10 +1,37 @@
 [
   {
-    "title": "TSMC·마이크론·ASE 증설에 대만 팹 엔지니어링 업계 미국 진출",
+    "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
+    "link": "https://n.news.naver.com/mnews/article/092/0002450246",
+    "short_link": "n.news.naver.com/mnews/article/092/0002450246",
+    "summary": "HP가 공개한 행사 제원표를 통해 인텔의 차세대 노트북용 프로세서인 코어 울트라 시리즈4 노바레이크가 최대 70 TOPS 급 NPU를 탑재할 것으로 예상",
+    "published_ago": "43분 전",
+    "published_at": "2026-12-18T23:22:13+00:00",
+    "published_raw": "2026-12-18T23:22:13+00:00"
+  },
+  {
+    "title": "삼성·TSMC '210조' 쏟아붓는 美 텍사스…반도체 거점 부상한 배경은",
+    "link": "https://www.newsis.com/view/NISX20261218_0003915422",
+    "short_link": "newsis.com/view/NISX20261218_0003915422",
+    "summary": "도널드 트럼프 미국 대통령이 애리조나주 피닉스에서 열린 대만 TSMC 반도체 파운드리 공장 기공식에 참석해 웨이저자 최고경영자와 함께 첫 삽을 뜨며 양국 반도체 협력을 강조",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-18T21:36:25+00:00",
+    "published_raw": "2026-12-18T21:36:25+00:00"
+  },
+  {
+    "title": "美, '엔비디아 칩 밀반출 의혹' 메가스피드 인니 법인 제재",
+    "link": "https://www.newsis.com/view/NISX20261219_0003915785",
+    "short_link": "newsis.com/view/NISX20261219_0003915785",
+    "summary": "미국 상무부는 엔비디아의 첨단 AI 반도체를 중국에 밀반출한 의혹을 받는 메가스피드의 인도네시아 법인을 포함해 외국 기업과 개인 등 47곳을 수출통제 명단에 추가했다고 발표",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-18T21:03:27+00:00",
+    "published_raw": "2026-12-18T21:03:27+00:00"
+  },
+  {
+    "title": "TSMC·마이크론·ASE의 투자 확대로 대만 반도체 엔지니어링 업계 수주 증가",
     "link": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
     "short_link": "digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-ex...",
-    "summary": "TSMC와 마이크론 등 주요 반도체 기업들의 설비 투자와 생산 능력 확대로 대만 팹 엔지니어링 공급업체들의 수주가 지속적으로 확대",
-    "published_ago": "4시간 전",
+    "summary": "TSMC와 마이크론 테크놀로지 등의 대규모 설비 투자와 생산 능력 확대가 지속되면서 대만 팹 엔지니어링 공급업체들의 수주가 장기적인 증가",
+    "published_ago": "7시간 전",
     "published_at": "2026-12-18T16:05:00+00:00",
     "published_raw": "Fri, 18 Dec 2026 16:05:00 GMT"
   },
@@ -12,8 +39,8 @@
     "title": "“中기업, 한국 거쳐 첨단 AI 칩 밀반입”",
     "link": "https://n.news.naver.com/mnews/article/023/0004016291",
     "short_link": "n.news.naver.com/mnews/article/023/0004016291",
-    "summary": "중국 기업들이 한국을 거쳐 엔비디아 등 첨단 인공지능 칩을 밀반입하는 새로운 경로로 지목되면서 미국의 대중 반도체 수출 규제 여파가 한국의 인프라 구축 차질로 이어질 것이라는 우려",
-    "published_ago": "1시간 전",
+    "summary": "중국 기업들이 한국을 거쳐 첨단 인공지능 반도체를 밀반입하는 경로를 개척한 것으로 나타나면서 미국의 대중국 수출 규제 불똥이 국내 인프라 확충에 악영향을 미칠 우려",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-18T15:36:26+00:00",
     "published_raw": "2026-12-18T15:36:26+00:00"
   }
