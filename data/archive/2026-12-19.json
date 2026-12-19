@@ -1,10 +1,55 @@
 [
   {
+    "title": "Lee appoints new spy chief, unification minister",
+    "link": "https://n.news.naver.com/mnews/ranking/article/044/0000293615?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/044/0000293615",
+    "summary": "야당의 보이콧으로 국회에서 인사청문보고서 채택이 무산된 가운데 이재명 대통령이 강금실 국가정보원장과 홍익표 통일부 장관을 임명했다고 대통령실이 발표",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-19T02:13:07+00:00",
+    "published_raw": "2026-12-19T02:13:07+00:00"
+  },
+  {
+    "title": "Lee approves intelligence, unification appointments",
+    "link": "https://n.news.naver.com/mnews/ranking/article/640/0000098394?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/640/0000098394",
+    "summary": "방미 중인 이재명 대통령이 인사청문보고서 채택 시한이 지난 강금실 국가정보원장 후보자와 홍익표 통일부 장관의 임명을 승인했다고 발표",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-19T01:44:30+00:00",
+    "published_raw": "2026-12-19T01:44:30+00:00"
+  },
+  {
+    "title": "미국 정부, 아시아 메모리 반도체 의존도 해소 추진",
+    "link": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
+    "short_link": "digitimes.com/news/a20261218VL220/micron-apple-manufacturi...",
+    "summary": "미국 워싱턴이 첨단 로직 반도체를 넘어 메모리 반도체 분야까지 제조 역량을 재구축하기 위해 애플과 마이크론 등 주요 기업들과 함께 아시아 의존도 탈피를 추진",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-19T00:22:13+00:00",
+    "published_raw": "Sat, 19 Dec 2026 00:22:13 GMT"
+  },
+  {
+    "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
+    "link": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html",
+    "short_link": "digitimes.com/news/a20261218VL221/micron-efficiency-ssd-bu...",
+    "summary": "인공지능 모델의 효율성 혁신이 연산 속도가 아닌 계산 결과의 저렴한 저장과 검색에서 비롯될 가능성이 제기됨에 따라 마이크론의 130억 달러 규모 SSD 사업이 새로운 기회로 주목",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-19T00:22:02+00:00",
+    "published_raw": "Sat, 19 Dec 2026 00:22:02 GMT"
+  },
+  {
+    "title": "삼성전자 V10 투자 지연 속 V8·V9 낸드 고속 버전 개발 추진",
+    "link": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
+    "short_link": "digitimes.com/news/a20261216VL219/samsung-nand-investment-...",
+    "summary": "삼성전자는 차세대 V10 낸드 플래시 대규모 투자가 지연되는 가운데 고성능 스토리지 수요 대응을 위해 여덟 번째와 아홉 번째 세대의 더 빠른 낸드 플래시 칩 개발을 추진",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-19T00:17:30+00:00",
+    "published_raw": "Sat, 19 Dec 2026 00:17:30 GMT"
+  },
+  {
     "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
     "link": "https://n.news.naver.com/mnews/article/092/0002450246",
     "short_link": "n.news.naver.com/mnews/article/092/0002450246",
-    "summary": "HP가 공개한 행사 제원표를 통해 인텔의 차세대 노트북용 프로세서인 코어 울트라 시리즈4 노바레이크가 최대 70 TOPS 급 NPU를 탑재할 것으로 예상",
-    "published_ago": "43분 전",
+    "summary": "인텔의 차세대 프로세서 노바레이크가 최대 70 TOPS 급 NPU를 탑재해 로컬 AI 처리 성능을 대폭 강화할 것으로 예상",
+    "published_ago": "4시간 전",
     "published_at": "2026-12-18T23:22:13+00:00",
     "published_raw": "2026-12-18T23:22:13+00:00"
   },
@@ -12,8 +57,8 @@
     "title": "삼성·TSMC '210조' 쏟아붓는 美 텍사스…반도체 거점 부상한 배경은",
     "link": "https://www.newsis.com/view/NISX20261218_0003915422",
     "short_link": "newsis.com/view/NISX20261218_0003915422",
-    "summary": "도널드 트럼프 미국 대통령이 애리조나주 피닉스에서 열린 대만 TSMC 반도체 파운드리 공장 기공식에 참석해 웨이저자 최고경영자와 함께 첫 삽을 뜨며 양국 반도체 협력을 강조",
-    "published_ago": "2시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 애리조나주 피닉스에서 열린 대만 TSMC 반도체 파운드리 공장 기공식에 참석해 웨이저자 최고경영자와 함께 첫 삽을 뜨며 투자 협력 강화",
+    "published_ago": "6시간 전",
     "published_at": "2026-12-18T21:36:25+00:00",
     "published_raw": "2026-12-18T21:36:25+00:00"
   },
@@ -21,17 +66,17 @@
     "title": "美, '엔비디아 칩 밀반출 의혹' 메가스피드 인니 법인 제재",
     "link": "https://www.newsis.com/view/NISX20261219_0003915785",
     "short_link": "newsis.com/view/NISX20261219_0003915785",
-    "summary": "미국 상무부는 엔비디아의 첨단 AI 반도체를 중국에 밀반출한 의혹을 받는 메가스피드의 인도네시아 법인을 포함해 외국 기업과 개인 등 47곳을 수출통제 명단에 추가했다고 발표",
-    "published_ago": "3시간 전",
+    "summary": "미국 상무부는 엔비디아 AI 반도체를 중국에 밀반출한 의혹을 받는 메가스피드의 인도네시아 법인 등 47곳을 수출통제 명단에 추가했다고 발표",
+    "published_ago": "6시간 전",
     "published_at": "2026-12-18T21:03:27+00:00",
     "published_raw": "2026-12-18T21:03:27+00:00"
   },
   {
-    "title": "TSMC·마이크론·ASE의 투자 확대로 대만 반도체 엔지니어링 업계 수주 증가",
+    "title": "TSMC·마이크론·ASE 증설에 대만 팹 엔지니어링 업계 수주 증가",
     "link": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
     "short_link": "digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-ex...",
-    "summary": "TSMC와 마이크론 테크놀로지 등의 대규모 설비 투자와 생산 능력 확대가 지속되면서 대만 팹 엔지니어링 공급업체들의 수주가 장기적인 증가",
-    "published_ago": "7시간 전",
+    "summary": "TSMC와 마이크론 테크놀로지 등의 대규모 설비투자 확대와 인공지능 데이터센터 건설이 이어지면서 대만 팹 엔지니어링 업계의 수주가 장기간 증가",
+    "published_ago": "11시간 전",
     "published_at": "2026-12-18T16:05:00+00:00",
     "published_raw": "Fri, 18 Dec 2026 16:05:00 GMT"
   },
