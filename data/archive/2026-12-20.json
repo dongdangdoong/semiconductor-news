@@ -1,19 +1,37 @@
 [
   {
+    "title": "한미 '핵잠수함·마스가' 속도 내나..반도체·車 대미 투자는 부담",
+    "link": "https://www.mt.co.kr/industry/2026/12/20/2026122011155721550",
+    "short_link": "mt.co.kr/industry/2026/12/20/2026122011155721550",
+    "summary": "한미 정상회담을 계기로 핵추진잠수함 개발과 조선 협력이 탄력을 받는 동시에 삼성전자와 SK하이닉스 등 주요 기업의 추가 대미 투자 압박이 가중될 것이라는 우려",
+    "published_ago": "17분 전",
+    "published_at": "2026-12-20T06:30:06+00:00",
+    "published_raw": "2026-12-20T06:30:06+00:00"
+  },
+  {
     "title": "리벨리온, 글로벌 소버린 AI 공략 위해 대만 공급망 협력 추진",
     "link": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html",
     "short_link": "digitimes.com/news/a20261218PD214/government-ai-chip-start...",
-    "summary": "한국의 인공지능 반도체 스타트업 리벨리온이 공공 부문 확장과 국산 NPU 경쟁력 강화를 위해 대만의 제조 공급망을 활용하며 글로벌 소버린 인공지능 시장 진출을 본격화",
-    "published_ago": "32분 전",
+    "summary": "한국의 AI 반도체 스타트업 리벨리온이 공공 부문 확장과 NPU 경쟁력 강화를 위해 대만 공급망을 활용하며 글로벌 소버린 AI 시장 진출을 본격화",
+    "published_ago": "6시간 전",
     "published_at": "2026-12-20T00:40:25+00:00",
     "published_raw": "Sun, 20 Dec 2026 00:40:25 GMT"
+  },
+  {
+    "title": "호남 438만평 산단 확정·삼성 美 130조 추가 투자… AI 공급망 쟁탈전 격화 [위클리반도체]",
+    "link": "https://www.ddaily.co.kr/page/view/2026121919484855898",
+    "short_link": "ddaily.co.kr/page/view/2026121919484855898",
+    "summary": "호남권 반도체 첨단 국가산업단지가 438만평 규모로 확정되고 삼성전자가 미국 텍사스 파운드리와 패키징에 130조원을 추가 투입하면서 인공지능 공급망 쟁탈전이 본격화",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-19T23:54:00+00:00",
+    "published_raw": "2026-12-19T23:54:00+00:00"
   },
   {
     "title": "'얼마나 쌓나'서 '얼마나 담나'로…삼전닉스 낸드 경쟁도 치열[이슈속으로]",
     "link": "https://www.mt.co.kr/industry/2026/12/20/2026121813451897576",
     "short_link": "mt.co.kr/industry/2026/12/20/2026121813451897576",
-    "summary": "삼성전자와 SK하이닉스가 AI 데이터센터 확산에 따른 고용량 낸드플래시 수요 증가에 대응하여 적층 기술과 셀당 저장량을 늘리는 고용량화 경쟁을 본격화",
-    "published_ago": "1시간 전",
+    "summary": "AI 데이터센터 확산으로 고용량 저장장치 수요가 늘면서 삼성전자와 SK하이닉스가 적층 단수 중심에서 셀당 저장량을 늘리는 고용량 낸드플래시 기술 경쟁으로 확대",
+    "published_ago": "6시간 전",
     "published_at": "2026-12-19T23:50:00+00:00",
     "published_raw": "2026-12-19T23:50:00+00:00"
   },
@@ -30,8 +48,8 @@
     "title": "\"AI 붕괴 아닌 건전한 재편…반도체 넘어 '진짜 승자' SW에 주목해야\"",
     "link": "https://www.newsis.com/view/NISX20261217_0003913329",
     "short_link": "newsis.com/view/NISX20261217_0003913329",
-    "summary": "과거 광케이블 버블 이후 아마존과 구글이 클라우드 시대를 열었듯 앞으로는 데이터 활용 서비스를 만드는 소프트웨어 응용 기업에서 진짜 승자가 나올 것으로 전망",
-    "published_ago": "3시간 전",
+    "summary": "과거 광케이블 거품 이후 빅테크가 새로운 시대를 열었듯이 앞으로는 데이터를 활용해 최종 서비스를 창출하는 응용 소프트웨어 기업이 진정한 승자로 부상할 것으로 전망",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-19T22:18:24+00:00",
     "published_raw": "2026-12-19T22:18:24+00:00"
   },
@@ -48,8 +66,8 @@
     "title": "마이크론, 미국내 첫 HBM 패키징공장…한국 장비업계에 새 기회",
     "link": "https://www.yna.co.kr/view/AKR20261219026300003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261219026300003",
-    "summary": "마이크론이 미국 뉴욕주에 이십오억달러를 투자해 고대역폭 메모리 첨단 패키징 공장을 건설하면서 국내 반도체 장비업체들의 미국 시장 진출 기회가 확대될 것으로 전망",
-    "published_ago": "4시간 전",
+    "summary": "미국 메모리 반도체 기업 마이크론이 자국 내 첫 고대역폭 메모리 첨단 패키징 공장 건설에 나서면서 국내 반도체 장비업체들이 미국 시장에 진출할 수 있는 기회가 확대될 것으로 전망",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-19T21:11:01+00:00",
     "published_raw": "2026-12-19T21:11:01+00:00"
   },
@@ -75,8 +93,8 @@
     "title": "사상 최대 실적 쓴 K-반도체… 'HBM4·비메모리·인프라' 3色 승부수",
     "link": "https://www.ddaily.co.kr/page/view/2026121117285762973",
     "short_link": "ddaily.co.kr/page/view/2026121117285762973",
-    "summary": "인공지능 메모리 호황에 힘입어 사상 최대 실적을 기록한 삼성전자와 에스케이하이닉스가 고대역폭메모리와 비메모리 및 첨단 인프라 확충을 바탕으로 차세대 시장 주도권 선점에 나설 전망",
-    "published_ago": "4시간 전",
+    "summary": "인공지능 메모리 호황에 힘입어 사상 최대 수출과 실적을 기록한 삼성전자와 에스케이하이닉스가 고대역폭메모리와 비메모리 반도체 및 첨단 인프라를 중심으로 차세대 성장 전략을 본격화",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-19T21:00:00+00:00",
     "published_raw": "2026-12-19T21:00:00+00:00"
   },
@@ -102,8 +120,8 @@
     "title": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원",
     "link": "https://zdnet.co.kr/view/?no=20261220024538",
     "short_link": "zdnet.co.kr/view",
-    "summary": "원익머트리얼즈가 SK하이닉스와 EUV 공정용 주석 박막 특허를 공동 출원하여 향후 기술 개발 협력에 대한 기대감",
-    "published_ago": "7시간 전",
+    "summary": "원익머트리얼즈가 SK하이닉스와 함께 극자외선 공정에 쓰이는 주석 박막 소재 관련 특허를 처음으로 공동 출원하며 향후 관련 기술 개발과 사업화 과정에서 긴밀한 협력을 추진",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-19T17:45:38+00:00",
     "published_raw": "2026-12-19T17:45:38+00:00"
   },
@@ -111,8 +129,8 @@
     "title": "Foxconn interview, part 3: can Taiwan become quantum's TSMC",
     "link": "https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html",
     "short_link": "digitimes.com/news/a20261214PD210/taiwan-investment-materi...",
-    "summary": "홍하이연구소의 궈다린은 대만이 반도체와 정밀 공학 및 시스템 통합 역량을 바탕으로 양자 하드웨어 공급망에서 경쟁력을 확보할 수 있을 것으로 전망",
-    "published_ago": "8시간 전",
+    "summary": "대만 횬하이연구소의 린귄다는 대만 양자산업이 투자와 생태계 성숙도에서 경쟁국에 뒤처져 있으나 반도체와 정밀 공학 능력을 바탕으로 하드웨어 공급망에서 기회를 찾을 수 있다고 강조",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-19T16:47:00+00:00",
     "published_raw": "Sat, 19 Dec 2026 16:47:00 GMT"
   },
@@ -120,26 +138,26 @@
     "title": "일본 반도체 소재 기업, AI 패키징 수요 대응해 생산 능력 확대",
     "link": "https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html",
     "short_link": "digitimes.com/news/a20261218VL230/materials-packaging-capa...",
-    "summary": "일본의 반도체 소재 공급사들이 인공지능 칩의 첨단 패키징 수요 급증에 대응하기 위해 웨이퍼 가공용 테이프와 절연 소재의 생산 능력을 확대",
-    "published_ago": "6시간 전",
+    "summary": "일본 반도체 소재 공급업체들은 인공지능 칩의 첨단 패키징 수요 증가에 대응하기 위해 웨이퍼 가공용 테이프와 절연 소재의 생산 능력을 확대",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-19T16:25:00+00:00",
     "published_raw": "Sat, 19 Dec 2026 16:25:00 GMT"
   },
   {
-    "title": "애플, 마이크론 미국산 메모리 공급망 협력 확정",
+    "title": "애플, 마이크론과 미국산 메모리 공급망 협력 확대",
     "link": "https://www.digitimes.com/news/a20261218PD236/apple-micron-supply-chain-partnership-5g.html",
     "short_link": "digitimes.com/news/a20261218PD236/apple-micron-supply-chai...",
-    "summary": "애플이 마이크론의 버지니아주 공장에서 생산되는 저전력 메모리를 자사 5G 모뎀 칩에 탑재하기 위해 약 85억 달러 규모의 직접적인 재정적 투자를 단행하며 공급망 재편을 본격화",
-    "published_ago": "9시간 전",
+    "summary": "애플은 마이크론의 버지니아주 공장에서 생산되는 저전력 메모리를 구매하기 위해 약 85억 달러 규모의 직접적인 재정적 투자를 단행하며 공급망 협력",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-19T16:10:00+00:00",
     "published_raw": "Sat, 19 Dec 2026 16:10:00 GMT"
   },
   {
-    "title": "엔비디아 지원 유비투스 미 상무부 수출통제 대상 등재",
+    "title": "미국, 엔비디아 지원 클라우드 기업 유비투스 수출통제 명단 추가",
     "link": "https://www.digitimes.com/news/a20261219VL202.html",
     "short_link": "digitimes.com/news/a20261219VL202.html",
-    "summary": "미국 정부가 엔비디아의 지원을 받는 유비투스를 수출통제 블랙리스트에 올리면서 일본의 블랙웰 데이터센터 프로젝트 추진에 차질이 발생할 것으로 전망",
-    "published_ago": "9시간 전",
+    "summary": "미국 정부가 엔비디아와 텐센트 등의 지원을 받는 GPU 클라우드 기업 유비투스를 수출통제 명단에 추가하면서 일본 정부가 지원하는 170억 엔 규모의 블랙웰 데이터센터 프로젝트 추진",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-19T16:05:00+00:00",
     "published_raw": "Sat, 19 Dec 2026 16:05:00 GMT"
   }
