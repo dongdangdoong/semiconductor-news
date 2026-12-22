@@ -1,10 +1,19 @@
 [
   {
+    "title": "EU와 ASML, 美 반도체 장비 中 수출제한에 반발…\"공급망 교란 우려\"",
+    "link": "https://view.asiae.co.kr/article/2026122306352769368",
+    "short_link": "view.asiae.co.kr/article/2026122306352769368",
+    "summary": "유럽연합과 네덜란드의 노광장비 기업 ASML이 미국의 대중국 반도체 장비 수출통제 강화 법안인 매치법 의결에 일제히 반발하며 글로벌 공급망을 더욱 교란시킬 것이라고 우려",
+    "published_ago": "22분 전",
+    "published_at": "2026-12-22T21:35:27+00:00",
+    "published_raw": "2026-12-22T21:35:27+00:00"
+  },
+  {
     "title": "FICT, 다층 유리 기판 활용 칩렛 통합 기술 개발",
     "link": "https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html",
     "short_link": "digitimes.com/news/a20261222PD204/glass-substrate-packagin...",
-    "summary": "일본의 반도체 패키징 기업 FICT가 공정 중 발생하는 응력을 완화하여 휨과 균열을 억제할 수 있는 다층 유리 기판 개발",
-    "published_ago": "10분 전",
+    "summary": "일본의 반도체 패키징 기업 FICT가 가공 중 발생하는 응력을 완화하고 휨과 균열을 억제하기 위해 여러 유리 시트 사이에 수지를 사용하는 다층 유리 기판 개발",
+    "published_ago": "4시간 전",
     "published_at": "2026-12-22T16:55:00+00:00",
     "published_raw": "Tue, 22 Dec 2026 16:55:00 GMT"
   },
@@ -12,8 +21,8 @@
     "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
     "link": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
     "short_link": "digitimes.com/news/a20261222PD227/intel-ceo-market-product...",
-    "summary": "인텔이 코드명 크레센트 아일랜드로 명명된 D시리즈 인공지능 그래픽처리장치 제품군에 대해 대형 고객사로부터 22억 달러 규모의 구매 약속을 확보",
-    "published_ago": "13분 전",
+    "summary": "인텔은 코드명 크레센트 아일랜드로 불리는 D시리즈 인공지능 그래픽처리장치 구매 계약을 통해 관련 시장 진출을 강화",
+    "published_ago": "5시간 전",
     "published_at": "2026-12-22T16:52:00+00:00",
     "published_raw": "Tue, 22 Dec 2026 16:52:00 GMT"
   },
@@ -27,11 +36,11 @@
     "published_raw": "Tue, 22 Dec 2026 16:38:00 GMT"
   },
   {
-    "title": "넥세라 EDA 사업, 시놉시스 HAPS 모듈 매출 비중 50퍼센트 돌파",
+    "title": "넥세라 EDA 사업 매출 비중, 시놉시스 HAPS 모듈 힘입어 56.34% 돌파",
     "link": "https://www.digitimes.com/news/a20261222PD209/eda-revenue-synopsys-business-design.html",
     "short_link": "digitimes.com/news/a20261222PD209/eda-revenue-synopsys-bus...",
-    "summary": "대만 FPGA 디자인 기업 넥세라의 EDA 사업이 2026년 9개월 동안 전체 매출의 56.34퍼센트를 차지하며 주요 성장 동력으로 자리매김한 것으로 확인",
-    "published_ago": "36분 전",
+    "summary": "대만 FPGA 디자인 기업 넥세라의 전자설계자동화 사업이 시놉시스 고속 모듈 공급에 힘입어 전체 매출의 절반이 넘는 56.34퍼센트를 기록하며 주요 성장 동력으로 부각",
+    "published_ago": "5시간 전",
     "published_at": "2026-12-22T16:30:00+00:00",
     "published_raw": "Tue, 22 Dec 2026 16:30:00 GMT"
   },
