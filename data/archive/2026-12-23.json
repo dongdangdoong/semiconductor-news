@@ -1,5 +1,158 @@
 [
   {
+    "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+    "link": "https://www.yna.co.kr/view/AKR20261222163500017?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261222163500017",
+    "summary": "정부가 국산 인공지능 반도체 생태계 조성을 위해 금융권과 기업들이 참석한 가운데 간담회를 개최하고 의료와 국방 등 다른 산업 분야로 도입을 본격화",
+    "published_ago": "29분 전",
+    "published_at": "2026-12-23T01:30:01+00:00",
+    "published_raw": "2026-12-23T01:30:01+00:00"
+  },
+  {
+    "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+    "link": "https://www.yna.co.kr/view/AKR20261222163500017?section=industry/technology-science",
+    "short_link": "yna.co.kr/view/AKR20261222163500017",
+    "summary": "정부가 금융권을 시작으로 의료와 국방 등 산업 분야별 국산 인공지능 반도체 도입 확대에 나선 가운데 금융사들과 반도체 기업들이 간담회를 개최하고 협력 방안을 발표",
+    "published_ago": "30분 전",
+    "published_at": "2026-12-23T01:30:01+00:00",
+    "published_raw": "2026-12-23T01:30:01+00:00"
+  },
+  {
+    "title": "에코프로에이치엔, 마이크론에 허니컴 촉매 출하 개시",
+    "link": "https://zdnet.co.kr/view/?no=20261223102650",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "에코프로에이치엔은 글로벌 반도체 기업 마이크론을 대상으로 온실가스 저감용 차세대 허니컴 촉매 초도 물량을 출하하며 해외 시장 공략을 본격화",
+    "published_ago": "33분 전",
+    "published_at": "2026-12-23T01:29:02+00:00",
+    "published_raw": "2026-12-23T01:29:02+00:00"
+  },
+  {
+    "title": "\"100% 복귀\" 선언한 젠슨 황… 엔비디아, '반도체 임대' 승부수 던졌다",
+    "link": "https://www.newsis.com/view/NISX20261223_0003920387",
+    "short_link": "newsis.com/view/NISX20261223_0003920387",
+    "summary": "젠슨 황 엔비디아 최고경영자가 백퍼센트 복귀를 공식 선언하면서 새로운 반도체 임대 사업을 추진",
+    "published_ago": "34분 전",
+    "published_at": "2026-12-23T01:28:24+00:00",
+    "published_raw": "2026-12-23T01:28:24+00:00"
+  },
+  {
+    "title": "미국 대중국 반도체 규제 강화 속 엔비디아 서버 밀반입 적발",
+    "link": "https://www.digitimes.com/news/a20261223VL204/nvidia-chips-2025.html",
+    "short_link": "digitimes.com/news/a20261223VL204/nvidia-chips-2025.html",
+    "summary": "미국의 대중국 반도체 수출 통제가 강화되는 가운데 해외 데이터센터에 설치된 엔비디아 서버가 고철로 위장되어 밀반입되고 있는 것으로 확인",
+    "published_ago": "26분 전",
+    "published_at": "2026-12-23T01:27:33+00:00",
+    "published_raw": "Wed, 23 Dec 2026 01:27:33 GMT"
+  },
+  {
+    "title": "양산 스마트안경 부정행위 30대 구속송치…자격시험 7건서 범행",
+    "link": "https://www.yna.co.kr/view/AKR20261223057600052?section=industry/technology-science",
+    "short_link": "yna.co.kr/view/AKR20261223057600052",
+    "summary": "경남 양산시 국가기술자격시험장에서 스마트안경으로 인공지능 부정행위를 저지른 30대 남성이 경찰에 구속 송치되면서 시험 주관기관과의 협력을 강화",
+    "published_ago": "38분 전",
+    "published_at": "2026-12-23T01:21:47+00:00",
+    "published_raw": "2026-12-23T01:21:47+00:00"
+  },
+  {
+    "title": "반도체 클러스터 공모 대응…전남광주 3대 권역 산업전략 마련",
+    "link": "https://www.yna.co.kr/view/AKR20261223043000054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261223043000054",
+    "summary": "전남광주통합특별시가 반도체클러스터 지정 공모에 대응해 3대 권역을 연계하는 산업 육성 전략을 마련하고 내년 1월 신청을 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:58:18+00:00",
+    "published_raw": "2026-12-23T00:58:18+00:00"
+  },
+  {
+    "title": "엔비디아, 최종 용도가 불분명한 칩에 대해 판매 대신 대여 방침",
+    "link": "https://www.digitimes.com/news/a20261223VL200/nvidia-infrastructure-ceo-jensen-huang-technology.html",
+    "short_link": "digitimes.com/news/a20261223VL200/nvidia-infrastructure-ce...",
+    "summary": "엔비디아 최고경영자가 최종 용도가 불분명한 반도체 제품에 대해 판매 방식을 전환하여 직접 대여하는 새로운 컴플라이언스 체계를 발표",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:50:21+00:00",
+    "published_raw": "Wed, 23 Dec 2026 00:50:21 GMT"
+  },
+  {
+    "title": "에코프로에이치엔, 마이크론에 반도체 온실가스 분해 촉매 첫 출하",
+    "link": "https://view.asiae.co.kr/article/IT/2026122309443044845",
+    "short_link": "view.asiae.co.kr/article/IT/2026122309443044845",
+    "summary": "에코프로에이치엔이 진천 초평사업장에서 생산한 허니컴 촉매 초도 물량을 미국 마이크론 테크놀로지에 처음 공급하면서 국내외 탄소중립 시장에서의 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:44:30+00:00",
+    "published_raw": "2026-12-23T00:44:30+00:00"
+  },
+  {
+    "title": "도레이첨단소재, 산업용 나노여과막 3종 출시..수처리 사업 강화",
+    "link": "https://www.mt.co.kr/industry/2026/12/23/2026122309042826429",
+    "short_link": "mt.co.kr/industry/2026/12/23/2026122309042826429",
+    "summary": "도레이첨단소재가 리튬 회수용 LXM과 고압 대응용 HP3 및 황산이온 제거용 SRM2 등 산업용 차세대 나노여과막 3종을 새롭게 선보이며 관련 수처리 사업 경쟁력을 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:37:43+00:00",
+    "published_raw": "2026-12-23T00:37:43+00:00"
+  },
+  {
+    "title": "도레이첨단소재, 리튬 회수용 등 차세대 나노여과막 3종 출시",
+    "link": "https://view.asiae.co.kr/article/IT/2026122309312518363",
+    "short_link": "view.asiae.co.kr/article/IT/2026122309312518363",
+    "summary": "도레이첨단소재가 폐배터리 리튬 회수와 고압 운전 및 황산이온 제거 성능을 높인 산업용 나노여과막 3종을 새롭게 출시",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:31:25+00:00",
+    "published_raw": "2026-12-23T00:31:25+00:00"
+  },
+  {
+    "title": "PwC, 2030년 글로벌 반도체 시장 2.69조 달러 전망",
+    "link": "https://www.digitimes.com/news/a20261222PD202/pwc-ai-inference-data-center-2026-2030.html",
+    "short_link": "digitimes.com/news/a20261222PD202/pwc-ai-inference-data-ce...",
+    "summary": "PwC는 인공지능 수요 급증으로 2030년 세계 반도체 시장이 2조 6900억 달러에 이를 것으로 전망",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:27:27+00:00",
+    "published_raw": "Wed, 23 Dec 2026 00:27:27 GMT"
+  },
+  {
+    "title": "일본, 5년 방위 예산 1.5배 늘린 66조 엔 규모로 편성",
+    "link": "https://www.digitimes.com/news/a20261222PD205/security-government-2027-policy.html",
+    "short_link": "digitimes.com/news/a20261222PD205/security-government-2027...",
+    "summary": "일본 정부가 인공지능과 드론 등 첨단 기술 분야에 대한 투자를 확대하기 위해 2027회계연도부터 5년간 방위 예산을 기존 계획의 1.5배인 약 66조 엔 규모로 대폭 확대",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:26:14+00:00",
+    "published_raw": "Wed, 23 Dec 2026 00:26:14 GMT"
+  },
+  {
+    "title": "테라드론, 인도 뉴스페이스와 군집 드론 개발 협력",
+    "link": "https://www.digitimes.com/news/a20261222PD206/2026-technology-aircraft-personnel-partnership.html",
+    "short_link": "digitimes.com/news/a20261222PD206/2026-technology-aircraft...",
+    "summary": "일본 테라드론이 2026년 12월 인도 방산기업 뉴스페이스와 독점 파트너십을 체결하고 일본 방위성을 위한 인공지능 기반 군집 드론 시스템 공동 개발을 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:25:43+00:00",
+    "published_raw": "Wed, 23 Dec 2026 00:25:43 GMT"
+  },
+  {
+    "title": "삼성전자, 2026년 일반 D램 영업이익 HBM의 10배 전망",
+    "link": "https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html",
+    "short_link": "digitimes.com/news/a20261222VL225/samsung-hbm-dram-operati...",
+    "summary": "키움증권은 인공지능 서버 메모리 수요 급증으로 가격이 상승함에 따라 삼성전자의 2026년 일반 디램 영업이익이 고대역폭메모리의 열 배에 이를 것으로 전망",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:21:01+00:00",
+    "published_raw": "Wed, 23 Dec 2026 00:21:01 GMT"
+  },
+  {
+    "title": "인텔, 자체 생산 부담 줄이기 위해 차세대 노바 레이크 칩 생산 TSMC에 위탁 추진",
+    "link": "https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html",
+    "short_link": "digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing...",
+    "summary": "인텔이 자체 제조 공정의 부담을 완화하기 위해 차세대 노바 레이크 프로세서의 첨단 2나노미터 기술 기반 컴퓨트 타일 생산 물량을 TSMC에 추가로 확대할 계획",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-23T00:20:46+00:00",
+    "published_raw": "Wed, 23 Dec 2026 00:20:46 GMT"
+  },
+  {
+    "title": "최종현학술원 \"메모리 반도체, 고객과 공동설계로 HBM 한계 넘어야\"",
+    "link": "https://view.asiae.co.kr/article/IT/2026122308260527908",
+    "short_link": "view.asiae.co.kr/article/IT/2026122308260527908",
+    "summary": "최종현학술원이 발간한 보고서에서 한국 메모리 반도체 산업이 고대역폭메모리 호황 이후 주도권을 지키기 위해 고객과의 공동설계 역량을 확보해야 한다고 분석",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-22T23:26:05+00:00",
+    "published_raw": "2026-12-22T23:26:05+00:00"
+  },
+  {
     "title": "EU와 ASML, 美 반도체 장비 中 수출제한에 반발…\"공급망 교란 우려\"",
     "link": "https://view.asiae.co.kr/article/2026122306352769368",
     "short_link": "view.asiae.co.kr/article/2026122306352769368",
@@ -9,11 +162,20 @@
     "published_raw": "2026-12-22T21:35:27+00:00"
   },
   {
-    "title": "FICT, 다층 유리 기판 활용 칩렛 통합 기술 개발",
+    "title": "삼성전자 반도체부문, 오늘 마라톤 전략회의…\"메모리 주도권·파운드리 흑전 정조준\"",
+    "link": "https://www.newsis.com/view/NISX20261222_0003919536",
+    "short_link": "newsis.com/view/NISX20261222_0003919536",
+    "summary": "삼성전자가 메모리 반도체 주도권 확보와 파운드리 사업 흑자 전환을 목표로 마라톤 전략회의를 개최하며 경쟁력 강화",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-22T20:00:00+00:00",
+    "published_raw": "2026-12-22T20:00:00+00:00"
+  },
+  {
+    "title": "일본 FICT, 다층 유리 기판 활용 칩렛 통합 기술 개발",
     "link": "https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html",
     "short_link": "digitimes.com/news/a20261222PD204/glass-substrate-packagin...",
-    "summary": "일본의 반도체 패키징 기업 FICT가 가공 중 발생하는 응력을 완화하고 휨과 균열을 억제하기 위해 여러 유리 시트 사이에 수지를 사용하는 다층 유리 기판 개발",
-    "published_ago": "4시간 전",
+    "summary": "일본의 반도체 패키징 기업 FICT가 가공 중 발생하는 스트레스를 완화하고 균열을 억제하기 위해 여러 장의 유리 시트 사이에 수지를 사용하는 다층 유리 기판 개발",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-22T16:55:00+00:00",
     "published_raw": "Tue, 22 Dec 2026 16:55:00 GMT"
   },
@@ -21,8 +183,8 @@
     "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
     "link": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
     "short_link": "digitimes.com/news/a20261222PD227/intel-ceo-market-product...",
-    "summary": "인텔은 코드명 크레센트 아일랜드로 불리는 D시리즈 인공지능 그래픽처리장치 구매 계약을 통해 관련 시장 진출을 강화",
-    "published_ago": "5시간 전",
+    "summary": "인텔 최고경영자가 단일 고객사로부터 22억 달러 규모의 D시리즈 인공지능 그래픽처리장치 구매 약정을 확보했다고 밝히며 시장 공략을 본격화",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-22T16:52:00+00:00",
     "published_raw": "Tue, 22 Dec 2026 16:52:00 GMT"
   },
@@ -30,17 +192,17 @@
     "title": "South Korea grows oxide crystals 21-fold with aluminum, a step toward high-mobility displays and 3D memory",
     "link": "https://www.digitimes.com/news/a20261221PD216/display-3d-materials-aluminum-dram.html",
     "short_link": "digitimes.com/news/a20261221PD216/display-3d-materials-alu...",
-    "summary": "연세대 등 국내 공동 연구팀이 산화물 반도체에 알루미늄을 첨가하여 결정 크기를 21배 키우고 소자의 전기적 성능과 안정성을 향상시킨 연구 결과를 발표",
-    "published_ago": "28분 전",
+    "summary": "연세대 등 공동 연구팀이 인듐 갈륨 산화물 결정에 알루미늄을 첨가하여 평균 결정 크기를 21배 키우고 전기적 성능과 작동 안정성을 향상시켰음이 확인",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-22T16:38:00+00:00",
     "published_raw": "Tue, 22 Dec 2026 16:38:00 GMT"
   },
   {
-    "title": "넥세라 EDA 사업 매출 비중, 시놉시스 HAPS 모듈 힘입어 56.34% 돌파",
+    "title": "넥세라 EDA 사업, 시놉시스 HAPS 모듈 효과로 매출 절반 상회",
     "link": "https://www.digitimes.com/news/a20261222PD209/eda-revenue-synopsys-business-design.html",
     "short_link": "digitimes.com/news/a20261222PD209/eda-revenue-synopsys-bus...",
-    "summary": "대만 FPGA 디자인 기업 넥세라의 전자설계자동화 사업이 시놉시스 고속 모듈 공급에 힘입어 전체 매출의 절반이 넘는 56.34퍼센트를 기록하며 주요 성장 동력으로 부각",
-    "published_ago": "5시간 전",
+    "summary": "대만 FPGA 디자인 기업 넥세라의 EDA 사업이 시놉시스 HAPS 프로토타이핑 플랫폼 공급 확대를 바탕으로 전체 매출의 56%를 넘어선 것으로 확인",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-22T16:30:00+00:00",
     "published_raw": "Tue, 22 Dec 2026 16:30:00 GMT"
   },
