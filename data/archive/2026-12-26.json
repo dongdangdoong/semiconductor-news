@@ -1,10 +1,55 @@
 [
   {
+    "title": "인텔도 TSMC 2나노 택했다…차세대 CPU 칩 외주 확대[대만칩통신]",
+    "link": "https://view.asiae.co.kr/article/2026122411410535912",
+    "short_link": "view.asiae.co.kr/article/2026122411410535912",
+    "summary": "인텔이 차세대 중앙처리장치 노바레이크의 주력 및 고성능 연산 다이 생산을 대만 TSMC의 2나노급 공정에 위탁하여 외주를 확대할 것으로 전망",
+    "published_ago": "42분 전",
+    "published_at": "2026-12-25T23:00:00+00:00",
+    "published_raw": "2026-12-25T23:00:00+00:00"
+  },
+  {
+    "title": "인텔도 TSMC 2나노 택했다…차세대 CPU 칩 외주 확대[대만칩통신]",
+    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026122411410535912",
+    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612241141053591...",
+    "summary": "인텔이 차세대 CPU 노바레이크의 고성능 연산 다이 생산을 대만 TSMC의 2나노급 N2P 공정에 맡기며 외부 위탁을 확대할 전망",
+    "published_ago": "42분 전",
+    "published_at": "2026-12-25T23:00:00+00:00",
+    "published_raw": "2026-12-25T23:00:00+00:00"
+  },
+  {
+    "title": "삼전닉스 DRAM 아니네…요즘 AI 칩에 쓰는 이 메모리 [테크토크]",
+    "link": "https://view.asiae.co.kr/article/series/2026122210440661181",
+    "short_link": "view.asiae.co.kr/article/series/2026122210440661181",
+    "summary": "인공지능 고도화에 따라 빠른 데이터 처리 속도를 강점으로 지닌 에스램 메모리를 차세대 인공지능 칩에 적용하는 사례가 증가",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-25T22:25:00+00:00",
+    "published_raw": "2026-12-25T22:25:00+00:00"
+  },
+  {
+    "title": "반도체로 '신경다리' 만들었다…떨어진 두 신경망 연결 성공 [헬스LAB]",
+    "link": "https://n.news.naver.com/mnews/article/014/0005624702",
+    "short_link": "n.news.naver.com/mnews/article/014/0005624702",
+    "summary": "한국과학기술원 연구진이 살아 있는 신경세포와 실시간 전기 신호를 주고받는 실리콘 반도체 기반의 인공뉴런을 활용해 서로 떨어진 두 신경망을 연결하는 데 성공했다고 발표",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-25T20:01:11+00:00",
+    "published_raw": "2026-12-25T20:01:11+00:00"
+  },
+  {
+    "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
+    "link": "https://n.news.naver.com/mnews/article/138/0002253359",
+    "short_link": "n.news.naver.com/mnews/article/138/0002253359",
+    "summary": "트럼프 미 대통령이 중국의 첨단 AI 반도체 확보를 제한하는 법안 서명을 예고하자 중국이 단호한 대응을 경고하고 나서면서 두 나라 간의 무역 갈등이 고조될 가능성",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-25T19:58:09+00:00",
+    "published_raw": "2026-12-25T19:58:09+00:00"
+  },
+  {
     "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
     "link": "https://www.ddaily.co.kr/page/view/2026122604570996849",
     "short_link": "ddaily.co.kr/page/view/2026122604570996849",
-    "summary": "도널드 트럼프 미국 대통령이 중국의 첨단 인공지능 반도체 확보를 제한하는 수출통제 현대화법에 서명하겠다는 입장을 밝히면서 미중 간 갈등이 다시 커질 가능성",
-    "published_ago": "6분 전",
+    "summary": "도널드 트럼프 미국 대통령이 첨단 인공지능 반도체의 대중국 수출을 제한하는 수출통제 현대화법에 서명하겠다는 입장을 밝히면서 미중 간의 무역 갈등이 다시 커질 것으로 전망",
+    "published_ago": "3시간 전",
     "published_at": "2026-12-25T19:57:00+00:00",
     "published_raw": "2026-12-25T19:57:00+00:00"
   }

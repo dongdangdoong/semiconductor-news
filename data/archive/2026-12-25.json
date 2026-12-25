@@ -9,11 +9,20 @@
     "published_raw": "2026-12-25T08:00:15+00:00"
   },
   {
+    "title": "美수출통제에 더 멀어진 中 반도체 자립…DUV 장비 생산 목표 ‘반토막’",
+    "link": "https://www.dt.co.kr/article/12102395",
+    "short_link": "dt.co.kr/article/12102395",
+    "summary": "미국의 대중국 수출통제 강화와 핵심 부품 부족으로 인해 중국의 액침식 DUV 노광장비 생산량이 목표치의 절반에 그칠 것으로 전망",
+    "published_ago": "16시간 전",
+    "published_at": "2026-12-25T06:51:03+00:00",
+    "published_raw": "2026-12-25T06:51:03+00:00"
+  },
+  {
     "title": "‘반도체 소재 중심’ 체질 개선 나선 OCI...업황 회복 맞춰 설비투자 확대",
     "link": "https://www.mk.co.kr/news/business/12242872",
     "short_link": "mk.co.kr/news/business/12242872",
-    "summary": "OCI가 반도체 업황 회복에 맞춰 폴리실리콘과 인산 등 반도체 소재 부문의 생산 능력을 확충하고 2028년까지 4300억원 규모의 매출을 달성하겠다는 방침을 발표",
-    "published_ago": "13시간 전",
+    "summary": "OCI가 반도체 업황 회복에 맞춰 2028년 폴리실리콘 등 소재 매출 4300억원 규모 달성을 목표로 설비투자 확대",
+    "published_ago": "17시간 전",
     "published_at": "2026-12-25T06:28:33+00:00",
     "published_raw": "2026-12-25T06:28:33+00:00"
   },
@@ -21,26 +30,26 @@
     "title": "“대리직 버리고 신입사원으로” … 성과급 격차가 부른 인재 이동",
     "link": "https://www.mk.co.kr/news/business/12242796",
     "short_link": "mk.co.kr/news/business/12242796",
-    "summary": "반도체 슈퍼사이클로 인한 성과급 격차와 AI 발전 등의 영향으로 타 대기업의 대리급 직원들이 경력을 포기하고 삼성전자와 SK하이닉스의 신입사원으로 대거 이동하는 현상이 본격화",
-    "published_ago": "14시간 전",
+    "summary": "반도체 슈퍼사이클에 따른 성과급 기대감으로 타 대기업 대리급 직원이 경력을 포기하고 삼성전자와 SK하이닉스 등의 신입사원으로 대거 이직하는 현상이 본격화",
+    "published_ago": "18시간 전",
     "published_at": "2026-12-25T05:24:40+00:00",
     "published_raw": "2026-12-25T05:24:40+00:00"
   },
   {
-    "title": "2026년 메모리 가격 폭등에 따른 스마트폰 시장 재편",
+    "title": "2026년 메모리 가격 폭등으로 인한 스마트폰 시장 재편",
     "link": "https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html",
     "short_link": "digitimes.com/news/a20261224VL224/2026-market-2025-shipmen...",
-    "summary": "2026년 메모리 반도체 가격이 2025년 3분기 말 대비 5~6배 급등하면서 글로벌 스마트폰 가격 상승과 생산 제한이 지속",
-    "published_ago": "17시간 전",
+    "summary": "2026년 메모리 가격이 2025년 3분기 말 대비 5배에서 6배 수준으로 급등하면서 스마트폰 제조사들이 가격 인상과 저마진 모델 단종 및 생산 제한으로 대응하고 있는 것으로 분석",
+    "published_ago": "20시간 전",
     "published_at": "2026-12-25T02:55:37+00:00",
     "published_raw": "Fri, 25 Dec 2026 02:55:37 GMT"
   },
   {
-    "title": "AI 붐 속 TSMC, 3분기 파운드리 시장 선두 격차 확대",
+    "title": "인공지능 붐을 탄 TSMC, 3분기 파운드리 시장 선두 격차 확대",
     "link": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
     "short_link": "digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-mark...",
-    "summary": "인공지능 인프라 투자 급증에 힘입어 TSMC가 3분기 순수 파운드리 경쟁사들보다 두 배 가까운 매출 성장세를 기록하며 선두 격차를 확대",
-    "published_ago": "17시간 전",
+    "summary": "인공지능 인프라 투자 급증에 힘입어 TSMC가 2026년 3분기 다른 순수 파운드리 업체들보다 두 배 빠른 매출 성장세를 기록하며 경쟁사와의 격차를 확대",
+    "published_ago": "20시간 전",
     "published_at": "2026-12-25T02:55:19+00:00",
     "published_raw": "Fri, 25 Dec 2026 02:55:19 GMT"
   },
@@ -48,8 +57,8 @@
     "title": "에이아이비즈, '더치보이'로 반도체 불량 탐지 척척",
     "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026122409140967386",
     "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612240914096738...",
-    "summary": "에이아이비즈는 제조 현장의 시계열 데이터를 분석해 제품 불량 원인을 파악하고 공정 효율성을 높여주는 인공지능 플랫폼 더치보이를 활용하여 반도체 품질관리 경쟁력을 강화",
-    "published_ago": "19시간 전",
+    "summary": "에이아이비즈가 제조 AI 플랫폼 더치보이를 활용해 반도체와 배터리 등 공정의 불량 원인을 분석하고 적용 범위를 점차 확대",
+    "published_ago": "23시간 전",
     "published_at": "2026-12-25T00:32:14+00:00",
     "published_raw": "2026-12-25T00:32:14+00:00"
   },
@@ -59,6 +68,15 @@
     "short_link": "view.asiae.co.kr/article/series/2026122409140967386",
     "summary": "에이아이비즈는 제조 AI 플랫폼 더치보이를 통해 반도체 및 배터리 공장의 설비와 품질검사 데이터를 분석하여 불량 원인을 파악하고 공정 효율성을 향상할 계획",
     "published_ago": "19시간 전",
+    "published_at": "2026-12-25T00:32:14+00:00",
+    "published_raw": "2026-12-25T00:32:14+00:00"
+  },
+  {
+    "title": "에이아이비즈, '더치보이'로 반도체 불량 탐지 척척",
+    "link": "https://view.asiae.co.kr/article/2026122409140967386",
+    "short_link": "view.asiae.co.kr/article/2026122409140967386",
+    "summary": "에이아이비즈가 개발한 제조 인공지능 플랫폼 더치보이를 통해 반도체 공장의 불량 원인을 효과적으로 탐지하고 적용 범위를 점차 확대",
+    "published_ago": "23시간 전",
     "published_at": "2026-12-25T00:32:14+00:00",
     "published_raw": "2026-12-25T00:32:14+00:00"
   },
