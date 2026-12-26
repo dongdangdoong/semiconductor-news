@@ -1,5 +1,32 @@
 [
   {
+    "title": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01252966645682456&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "미국의 새로운 대중국 반도체 수출통제법과 단속 강화로 인해 양국 간 인공지능 기술 격차가 2개월 이상 더 벌어질 것이라는 분석",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-26T01:43:49+00:00",
+    "published_raw": "2026-12-26T01:43:49+00:00"
+  },
+  {
+    "title": "삼성 '엑시노스 2700' 양산…AI 성능 33%↑·갤S27 탑재 관심",
+    "link": "https://n.news.naver.com/mnews/article/421/0009365464",
+    "short_link": "n.news.naver.com/mnews/article/421/0009365464",
+    "summary": "삼성전자가 차세대 모바일 AP 엑시노스 2700의 양산에 돌입하며 AI 연산 성능과 전력 효율을 대폭 향상해 갤럭시S27 탑재 확대를 기대",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-26T01:01:00+00:00",
+    "published_raw": "2026-12-26T01:01:00+00:00"
+  },
+  {
+    "title": "\"속도만으론 부족해\"…AI 반도체, '저전력'으로 전선 확장[칩톡]",
+    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026122411450344483",
+    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612241145034448...",
+    "summary": "인공지능 데이터센터의 전력난 심화로 엔비디아에 집중됐던 저전력 메모리 모듈 소캠을 내년부터 다수의 그래픽처리장치와 중앙처리장치 업체들이 채택하면서 관련 시장이 확대될 전망",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "published_raw": "2026-12-26T00:00:00+00:00"
+  },
+  {
     "title": "인텔도 TSMC 2나노 택했다…차세대 CPU 칩 외주 확대[대만칩통신]",
     "link": "https://view.asiae.co.kr/article/2026122411410535912",
     "short_link": "view.asiae.co.kr/article/2026122411410535912",
@@ -12,8 +39,8 @@
     "title": "인텔도 TSMC 2나노 택했다…차세대 CPU 칩 외주 확대[대만칩통신]",
     "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026122411410535912",
     "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612241141053591...",
-    "summary": "인텔이 차세대 CPU 노바레이크의 고성능 연산 다이 생산을 대만 TSMC의 2나노급 N2P 공정에 맡기며 외부 위탁을 확대할 전망",
-    "published_ago": "42분 전",
+    "summary": "인텔이 차세대 중앙처리장치 노바레이크의 주력 및 고성능 연산 다이 생산을 대만 TSMC의 2나노급 첨단공정에 맡겨 외주를 확대할 것으로 전망",
+    "published_ago": "4시간 전",
     "published_at": "2026-12-25T23:00:00+00:00",
     "published_raw": "2026-12-25T23:00:00+00:00"
   },
@@ -21,8 +48,8 @@
     "title": "삼전닉스 DRAM 아니네…요즘 AI 칩에 쓰는 이 메모리 [테크토크]",
     "link": "https://view.asiae.co.kr/article/series/2026122210440661181",
     "short_link": "view.asiae.co.kr/article/series/2026122210440661181",
-    "summary": "인공지능 고도화에 따라 빠른 데이터 처리 속도를 강점으로 지닌 에스램 메모리를 차세대 인공지능 칩에 적용하는 사례가 증가",
-    "published_ago": "1시간 전",
+    "summary": "최근 인공지능 모델의 장기 추론 기능이 중요해지면서 초고속 데이터 전송이 가능한 에스램 탑재 칩이 빅테크 기업들 사이에서 주목",
+    "published_ago": "5시간 전",
     "published_at": "2026-12-25T22:25:00+00:00",
     "published_raw": "2026-12-25T22:25:00+00:00"
   },
@@ -48,8 +75,8 @@
     "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
     "link": "https://www.ddaily.co.kr/page/view/2026122604570996849",
     "short_link": "ddaily.co.kr/page/view/2026122604570996849",
-    "summary": "도널드 트럼프 미국 대통령이 첨단 인공지능 반도체의 대중국 수출을 제한하는 수출통제 현대화법에 서명하겠다는 입장을 밝히면서 미중 간의 무역 갈등이 다시 커질 것으로 전망",
-    "published_ago": "3시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 중국의 첨단 인공지능 반도체 확보를 제한하는 수출통제법안에 서명할 뜻을 밝히면서 미국과 중국 간의 갈등이 다시 커질 가능성",
+    "published_ago": "7시간 전",
     "published_at": "2026-12-25T19:57:00+00:00",
     "published_raw": "2026-12-25T19:57:00+00:00"
   }

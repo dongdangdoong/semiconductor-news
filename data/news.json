@@ -1,19 +1,37 @@
 [
   {
-    "title": "인텔도 TSMC 2나노 택했다…차세대 CPU 칩 외주 확대[대만칩통신]",
-    "link": "https://view.asiae.co.kr/article/2026122411410535912",
-    "short_link": "view.asiae.co.kr/article/2026122411410535912",
-    "summary": "인텔이 차세대 중앙처리장치 노바레이크의 주력 및 고성능 연산 다이 생산을 대만 TSMC의 2나노급 공정에 위탁하여 외주를 확대할 것으로 전망",
-    "published_ago": "42분 전",
-    "published_at": "2026-12-25T23:00:00+00:00",
-    "published_raw": "2026-12-25T23:00:00+00:00"
+    "title": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01252966645682456&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "미국의 새로운 대중국 반도체 수출통제법과 단속 강화로 인해 양국 간 인공지능 기술 격차가 2개월 이상 더 벌어질 것이라는 분석",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-26T01:43:49+00:00",
+    "published_raw": "2026-12-26T01:43:49+00:00"
+  },
+  {
+    "title": "삼성 '엑시노스 2700' 양산…AI 성능 33%↑·갤S27 탑재 관심",
+    "link": "https://n.news.naver.com/mnews/article/421/0009365464",
+    "short_link": "n.news.naver.com/mnews/article/421/0009365464",
+    "summary": "삼성전자가 차세대 모바일 AP 엑시노스 2700의 양산에 돌입하며 AI 연산 성능과 전력 효율을 대폭 향상해 갤럭시S27 탑재 확대를 기대",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-26T01:01:00+00:00",
+    "published_raw": "2026-12-26T01:01:00+00:00"
+  },
+  {
+    "title": "\"속도만으론 부족해\"…AI 반도체, '저전력'으로 전선 확장[칩톡]",
+    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026122411450344483",
+    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612241145034448...",
+    "summary": "인공지능 데이터센터의 전력난 심화로 엔비디아에 집중됐던 저전력 메모리 모듈 소캠을 내년부터 다수의 그래픽처리장치와 중앙처리장치 업체들이 채택하면서 관련 시장이 확대될 전망",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "published_raw": "2026-12-26T00:00:00+00:00"
   },
   {
     "title": "인텔도 TSMC 2나노 택했다…차세대 CPU 칩 외주 확대[대만칩통신]",
     "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026122411410535912",
     "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612241141053591...",
-    "summary": "인텔이 차세대 CPU 노바레이크의 고성능 연산 다이 생산을 대만 TSMC의 2나노급 N2P 공정에 맡기며 외부 위탁을 확대할 전망",
-    "published_ago": "42분 전",
+    "summary": "인텔이 차세대 중앙처리장치 노바레이크의 주력 및 고성능 연산 다이 생산을 대만 TSMC의 2나노급 첨단공정에 맡겨 외주를 확대할 것으로 전망",
+    "published_ago": "4시간 전",
     "published_at": "2026-12-25T23:00:00+00:00",
     "published_raw": "2026-12-25T23:00:00+00:00"
   },
@@ -21,35 +39,17 @@
     "title": "삼전닉스 DRAM 아니네…요즘 AI 칩에 쓰는 이 메모리 [테크토크]",
     "link": "https://view.asiae.co.kr/article/series/2026122210440661181",
     "short_link": "view.asiae.co.kr/article/series/2026122210440661181",
-    "summary": "인공지능 고도화에 따라 빠른 데이터 처리 속도를 강점으로 지닌 에스램 메모리를 차세대 인공지능 칩에 적용하는 사례가 증가",
-    "published_ago": "1시간 전",
+    "summary": "최근 인공지능 모델의 장기 추론 기능이 중요해지면서 초고속 데이터 전송이 가능한 에스램 탑재 칩이 빅테크 기업들 사이에서 주목",
+    "published_ago": "5시간 전",
     "published_at": "2026-12-25T22:25:00+00:00",
     "published_raw": "2026-12-25T22:25:00+00:00"
-  },
-  {
-    "title": "반도체로 '신경다리' 만들었다…떨어진 두 신경망 연결 성공 [헬스LAB]",
-    "link": "https://n.news.naver.com/mnews/article/014/0005624702",
-    "short_link": "n.news.naver.com/mnews/article/014/0005624702",
-    "summary": "한국과학기술원 연구진이 살아 있는 신경세포와 실시간 전기 신호를 주고받는 실리콘 반도체 기반의 인공뉴런을 활용해 서로 떨어진 두 신경망을 연결하는 데 성공했다고 발표",
-    "published_ago": "3시간 전",
-    "published_at": "2026-12-25T20:01:11+00:00",
-    "published_raw": "2026-12-25T20:01:11+00:00"
-  },
-  {
-    "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
-    "link": "https://n.news.naver.com/mnews/article/138/0002253359",
-    "short_link": "n.news.naver.com/mnews/article/138/0002253359",
-    "summary": "트럼프 미 대통령이 중국의 첨단 AI 반도체 확보를 제한하는 법안 서명을 예고하자 중국이 단호한 대응을 경고하고 나서면서 두 나라 간의 무역 갈등이 고조될 가능성",
-    "published_ago": "3시간 전",
-    "published_at": "2026-12-25T19:58:09+00:00",
-    "published_raw": "2026-12-25T19:58:09+00:00"
   },
   {
     "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
     "link": "https://www.ddaily.co.kr/page/view/2026122604570996849",
     "short_link": "ddaily.co.kr/page/view/2026122604570996849",
-    "summary": "도널드 트럼프 미국 대통령이 첨단 인공지능 반도체의 대중국 수출을 제한하는 수출통제 현대화법에 서명하겠다는 입장을 밝히면서 미중 간의 무역 갈등이 다시 커질 것으로 전망",
-    "published_ago": "3시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 중국의 첨단 인공지능 반도체 확보를 제한하는 수출통제법안에 서명할 뜻을 밝히면서 미국과 중국 간의 갈등이 다시 커질 가능성",
+    "published_ago": "7시간 전",
     "published_at": "2026-12-25T19:57:00+00:00",
     "published_raw": "2026-12-25T19:57:00+00:00"
   },
@@ -57,8 +57,8 @@
     "title": "美수출통제에 더 멀어진 中 반도체 자립…DUV 장비 생산 목표 ‘반토막’",
     "link": "https://www.dt.co.kr/article/12102395",
     "short_link": "dt.co.kr/article/12102395",
-    "summary": "미국의 대중국 수출통제 강화와 핵심 부품 부족으로 인해 중국의 액침식 DUV 노광장비 생산량이 목표치의 절반에 그칠 것으로 전망",
-    "published_ago": "16시간 전",
+    "summary": "미국의 대중국 반도체 수출통제로 핵심 부품 조달에 차질을 빚은 중국의 노광장비 업체 위량성이 올해 액침식 DUV 장비 생산 목표의 절반에도 미치지 못할 것으로 전망",
+    "published_ago": "20시간 전",
     "published_at": "2026-12-25T06:51:03+00:00",
     "published_raw": "2026-12-25T06:51:03+00:00"
   },
@@ -66,8 +66,8 @@
     "title": "‘반도체 소재 중심’ 체질 개선 나선 OCI...업황 회복 맞춰 설비투자 확대",
     "link": "https://www.mk.co.kr/news/business/12242872",
     "short_link": "mk.co.kr/news/business/12242872",
-    "summary": "OCI가 반도체 업황 회복에 맞춰 2028년 폴리실리콘 등 소재 매출 4300억원 규모 달성을 목표로 설비투자 확대",
-    "published_ago": "17시간 전",
+    "summary": "OCI가 반도체 업황 회복에 맞춰 2028년 폴리실리콘 등 소재 매출 4300억원 규모 달성을 목표로 설비투자를 확대",
+    "published_ago": "21시간 전",
     "published_at": "2026-12-25T06:28:33+00:00",
     "published_raw": "2026-12-25T06:28:33+00:00"
   },
@@ -75,45 +75,9 @@
     "title": "“대리직 버리고 신입사원으로” … 성과급 격차가 부른 인재 이동",
     "link": "https://www.mk.co.kr/news/business/12242796",
     "short_link": "mk.co.kr/news/business/12242796",
-    "summary": "반도체 슈퍼사이클에 따른 성과급 기대감으로 타 대기업 대리급 직원이 경력을 포기하고 삼성전자와 SK하이닉스 등의 신입사원으로 대거 이직하는 현상이 본격화",
-    "published_ago": "18시간 전",
+    "summary": "반도체 슈퍼사이클과 수억원대 성과급 기대감으로 인해 대기업 대리급 직원이 기존 직급을 포기하고 삼성전자와 SK하이닉스 등 반도체 기업 신입사원으로 대거 재입사하는 현상이 본격화",
+    "published_ago": "22시간 전",
     "published_at": "2026-12-25T05:24:40+00:00",
     "published_raw": "2026-12-25T05:24:40+00:00"
-  },
-  {
-    "title": "2026년 메모리 가격 폭등으로 인한 스마트폰 시장 재편",
-    "link": "https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html",
-    "short_link": "digitimes.com/news/a20261224VL224/2026-market-2025-shipmen...",
-    "summary": "2026년 메모리 가격이 2025년 3분기 말 대비 5배에서 6배 수준으로 급등하면서 스마트폰 제조사들이 가격 인상과 저마진 모델 단종 및 생산 제한으로 대응하고 있는 것으로 분석",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-25T02:55:37+00:00",
-    "published_raw": "Fri, 25 Dec 2026 02:55:37 GMT"
-  },
-  {
-    "title": "인공지능 붐을 탄 TSMC, 3분기 파운드리 시장 선두 격차 확대",
-    "link": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
-    "short_link": "digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-mark...",
-    "summary": "인공지능 인프라 투자 급증에 힘입어 TSMC가 2026년 3분기 다른 순수 파운드리 업체들보다 두 배 빠른 매출 성장세를 기록하며 경쟁사와의 격차를 확대",
-    "published_ago": "20시간 전",
-    "published_at": "2026-12-25T02:55:19+00:00",
-    "published_raw": "Fri, 25 Dec 2026 02:55:19 GMT"
-  },
-  {
-    "title": "에이아이비즈, '더치보이'로 반도체 불량 탐지 척척",
-    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026122409140967386",
-    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612240914096738...",
-    "summary": "에이아이비즈가 제조 AI 플랫폼 더치보이를 활용해 반도체와 배터리 등 공정의 불량 원인을 분석하고 적용 범위를 점차 확대",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-25T00:32:14+00:00",
-    "published_raw": "2026-12-25T00:32:14+00:00"
-  },
-  {
-    "title": "에이아이비즈, '더치보이'로 반도체 불량 탐지 척척",
-    "link": "https://view.asiae.co.kr/article/2026122409140967386",
-    "short_link": "view.asiae.co.kr/article/2026122409140967386",
-    "summary": "에이아이비즈가 개발한 제조 인공지능 플랫폼 더치보이를 통해 반도체 공장의 불량 원인을 효과적으로 탐지하고 적용 범위를 점차 확대",
-    "published_ago": "23시간 전",
-    "published_at": "2026-12-25T00:32:14+00:00",
-    "published_raw": "2026-12-25T00:32:14+00:00"
   }
 ]
