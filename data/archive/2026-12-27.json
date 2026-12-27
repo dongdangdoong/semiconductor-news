@@ -1,10 +1,127 @@
 [
   {
+    "title": "국내 소부장 기업, 차세대 3D 반도체 패키징 기술 개발에 매진",
+    "link": "https://www.etnews.com/20261227000152",
+    "short_link": "etnews.com/20261227000152",
+    "summary": "국내 소재 부품 장비 기업들이 우수한 내열성과 기계적 강도를 갖춘 글라스세라믹 기판을 활용해 차세대 3D 반도체 패키징 미세가공 패턴 기술 개발에 매진하고 있어 관련 업계의 주목",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-27T12:07:13+00:00",
+    "published_raw": "2026-12-27T12:07:13+00:00"
+  },
+  {
+    "title": "차세대 3D 반도체 패키징 기술 개발에 매진하는 국내 소부장 기업",
+    "link": "https://www.etnews.com/20261227000151",
+    "short_link": "etnews.com/20261227000151",
+    "summary": "국내 소재 부품 장비 기업들이 우수한 내열성과 기계적 강도를 갖춘 글라스세라믹 기판을 활용해 고집적 반도체 패키징에 적합한 차세대 3D 반도체 패키징 기술 개발에 집중",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-27T12:06:27+00:00",
+    "published_raw": "2026-12-27T12:06:27+00:00"
+  },
+  {
+    "title": "정부 지원 업은 일본 반도체, 검사 부품도 공격 증설",
+    "link": "https://www.dt.co.kr/article/12102595",
+    "short_link": "dt.co.kr/article/12102595",
+    "summary": "일본 정부가 막대한 자금을 투입해 반도체 재건을 지원하는 가운데 현지 소부장 업체들이 AI 반도체 수요에 맞춰 생산 거점 확보와 설비 투자를 대폭 확대",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-27T09:40:54+00:00",
+    "published_raw": "2026-12-27T09:40:54+00:00"
+  },
+  {
+    "title": "SK, HBM4E 8단 첫 양산…차세대 경쟁 총성 울렸다",
+    "link": "https://www.dt.co.kr/article/12102589",
+    "short_link": "dt.co.kr/article/12102589",
+    "summary": "SK하이닉스가 세계 최초로 7세대 고대역폭메모리 HBM4E 8단 제품 양산을 시작하며 차세대 인공지능 메모리 시장 선점을 본격화",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-27T09:30:04+00:00",
+    "published_raw": "2026-12-27T09:30:04+00:00"
+  },
+  {
+    "title": "삼성·SK의 '세계 최초' 경쟁… 공고해지는 'K-메모리' 철옹성",
+    "link": "https://www.dt.co.kr/article/12102584",
+    "short_link": "dt.co.kr/article/12102584",
+    "summary": "SK하이닉스의 7세대 고대역폭메모리 양산과 삼성전자의 다변화 전략으로 인공지능 메모리 시장의 주도권을 확보하며 한국의 점유율이 확대",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-27T09:15:25+00:00",
+    "published_raw": "2026-12-27T09:15:25+00:00"
+  },
+  {
+    "title": "S&P500 실적 '아직까지는'…엔비디아·마이크론에 달렸다",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01800726645682784&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "미국 S&P500 기업들의 내년 이익 성장이 엔비디아와 마이크론 두 반도체 기업의 실적에 크게 의존하고 있는 것으로 분석",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-27T08:10:02+00:00",
+    "published_raw": "2026-12-27T08:10:02+00:00"
+  },
+  {
+    "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+    "link": "https://www.etnews.com/20261227000005",
+    "short_link": "etnews.com/20261227000005",
+    "summary": "SK하이닉스는 27일 업계 최초로 데이터 처리 속도와 전력 효율을 끌어올린 HBM4E 8단 32GB 제품의 조기 양산에 본격적으로 돌입해 인공지능 메모리 시장 주도권을 선점할 계획",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-27T08:00:00+00:00",
+    "published_raw": "2026-12-27T08:00:00+00:00"
+  },
+  {
+    "title": "새해 '패널 레벨 패키징(PLP)' 공정 시장 본격 개화…공급망 구축 잰걸음",
+    "link": "https://www.etnews.com/20261223000320",
+    "short_link": "etnews.com/20261223000320",
+    "summary": "반도체 위탁생산 기업 TSMC와 인텔 등이 생산성 향상을 위해 사각 패널 기반의 패키징 공정 도입을 서두르면서 관련 소재와 부품 및 장비 생태계 성장이 본격화될 전망",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-27T08:00:00+00:00",
+    "published_raw": "2026-12-27T08:00:00+00:00"
+  },
+  {
+    "title": "머크, 한국서 첫 글로벌 전략 회의…반도체 소재 등 현지 대응력 강화",
+    "link": "https://www.etnews.com/20261223000281",
+    "short_link": "etnews.com/20261223000281",
+    "summary": "머크 일렉트로닉스가 다음달 한국에서 처음으로 글로벌 전략 회의를 열고 반도체와 디스플레이 소재 분야의 현지 대응력과 추가 투자 가능성을 검토할 전망",
+    "published_ago": "5시간 전",
+    "published_at": "2026-12-27T08:00:00+00:00",
+    "published_raw": "2026-12-27T08:00:00+00:00"
+  },
+  {
+    "title": "정부, 내년 민간 GPU 6000장 빌려 산·학·연 지원…3870억 투입",
+    "link": "https://n.news.naver.com/mnews/article/029/0003066421",
+    "short_link": "n.news.naver.com/mnews/article/029/0003066421",
+    "summary": "정부가 내년 3870억원의 예산을 투입해 인공지능 개발용 그래픽처리장치 약 6000장을 민간에서 임차하여 산·학·연에 지원하는 사업을 본격화",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-27T07:45:26+00:00",
+    "published_raw": "2026-12-27T07:45:26+00:00"
+  },
+  {
+    "title": "'HBM4E' 경쟁 점화…SK 8단 조기 양산·삼성 12단 퀄 완료(종합)",
+    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026122716420334822",
+    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612271642033482...",
+    "summary": "SK하이닉스가 HBM4E 8단 제품 조기 양산에 돌입하고 삼성전자 역시 12단 제품 품질 검증을 마치며 양사는 차세대 시장 주도권 경쟁 속에서 공급 확대에 집중할 계획",
+    "published_ago": "6시간 전",
+    "published_at": "2026-12-27T07:42:03+00:00",
+    "published_raw": "2026-12-27T07:42:03+00:00"
+  },
+  {
+    "title": "삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+    "link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+    "short_link": "hani.co.kr/arti/economy/economy_general/1293821.html",
+    "summary": "삼성전자 디바이스솔루션 부문의 외부 협력사가 해킹을 당하면서 업무용 클라우드에 보관되던 임직원 개인정보 1625건이 유출되어 개인정보보호위원회가 조사에 착수한 것으로 확인",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-27T06:32:00+00:00",
+    "published_raw": "2026-12-27T06:32:00+00:00"
+  },
+  {
+    "title": "SK, 첫 HBM4E 양산 발표…내년 차세대 AI메모리 '진검승부'",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2FGM0RiejFweFZySlRocFBaWXlpQnVtN2Z5cjRLS2ZReUlhVGEyd1RXdUZYU3ZTM1ptNUxIdFNuUllDekFzcnRPUEVnOVd1ejI5bDRTdXd0cUlJcVV0M2JJenp2TXFRYWhvc2s1cEpKZkl4WUJFN05oSUdROVRMSw?oc=5&hl=ko&gl=KR&ceid=KR:ko",
+    "short_link": "news.google.com/rss/articles/CBMigAFBVV95cUxOT2FGM0RiejFwe...",
+    "summary": "에스케이하이닉스가 업계 최초로 7세대 고대역폭메모리인 에이치비엠포이 팔단 제품의 양산을 개시하며 차세대 인공지능 메모리 시장 선점을 위한 공급을 본격화",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-27T06:07:03+00:00",
+    "published_raw": "Sun, 27 Dec 2026 06:07:03 GMT"
+  },
+  {
     "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망",
     "link": "https://www.yna.co.kr/view/AKR20261227036800063?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261227036800063",
-    "summary": "충남 천안의 반도체 공장 신축 현장에서 노동자 2명이 추락해 숨지는 사고가 발생해 경찰이 수사에 착수할 방침",
-    "published_ago": "39분 전",
+    "summary": "충남 천안의 한 반도체 검사공장 신축 공사 현장에서 에이치빔 계단 설치 작업 중 노동자 2명이 약 4층 높이에서 추락해 사망하는 사고가 발생하여 경찰이 수사 방침",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-27T05:33:43+00:00",
     "published_raw": "2026-12-27T05:33:43+00:00"
   },
@@ -21,17 +138,17 @@
     "title": "트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각",
     "link": "https://zdnet.co.kr/view/?no=20261227120019",
     "short_link": "zdnet.co.kr/view",
-    "summary": "도널드 트럼프 미국 대통령의 반도체 수출통제 강화 법안 서명 여부와 포스코홀딩스 회장추구위원회의 차기 회장 내부 후보군 선정 추진",
-    "published_ago": "2시간 전",
+    "summary": "도널드 트럼프 미국 대통령의 반도체 수출통제 강화 법안 서명 여부와 포스코홀딩스 회장후보추천위원회의 이달 말 내부 후보군 선정을 앞두고 업계의 관심이 집중",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-27T03:26:08+00:00",
     "published_raw": "2026-12-27T03:26:08+00:00"
   },
   {
-    "title": "일론 머스크의 엔비디아 의존 지속과 반도체 공급망의 양면성 분석",
+    "title": "일론 머스크의 엔비디아 의존성과 반도체 공급망의 양면적 상호의존성 분석",
     "link": "https://www.digitimes.com/news/a20261224VL208/nvidia-industrial-alliance-commercial-spacex.html",
     "short_link": "digitimes.com/news/a20261224VL208/nvidia-industrial-allian...",
-    "summary": "인공지능 기술의 급격한 발전으로 산업계 성장이 가속화되는 가운데 주요 기업들의 기술 자립 경쟁이 반도체 공급망에 복잡한 상호존재와 모순을 형성하는 분석",
-    "published_ago": "2시간 전",
+    "summary": "인공지능 기술의 급격한 발전으로 산업 전반의 기술 성장이 가속화되는 가운데 세계 핵심 반도체 공급망 속에서 기업 간의 복잡한 산업 동맹과 모순적 상호의존성이 부각",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-27T03:12:55+00:00",
     "published_raw": "Sun, 27 Dec 2026 03:12:55 GMT"
   },
@@ -39,8 +156,8 @@
     "title": "싱가포르, 범죄 수익 이전 혐의로 메가스피드 기소",
     "link": "https://www.digitimes.com/news/a20261224PD229/investigation-2026.html?chid=10",
     "short_link": "digitimes.com/news/a20261224PD229/investigation-2026.html",
-    "summary": "싱가포르 당국은 범죄 수익의 불법적인 전환과 이전 및 제거 혐의를 적용하여 메가스피드를 공식 기소할 계획",
-    "published_ago": "2시간 전",
+    "summary": "싱가포르 당국이 범죄 수익의 불법 이전과 처분 혐의를 적용해 메가스피드를 정식 기소할 방침",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-27T03:12:39+00:00",
     "published_raw": "Sun, 27 Dec 2026 03:12:39 GMT"
   },
@@ -63,11 +180,20 @@
     "published_raw": "2026-12-27T03:01:48+00:00"
   },
   {
+    "title": "네패스, 12인치 패키징 추가 증설 검토…고부가 시장 공략",
+    "link": "https://www.etnews.com/20261223000332",
+    "short_link": "etnews.com/20261223000332",
+    "summary": "네패스가 새해 12인치 웨이퍼 기반 첨단 반도체 패키징 생산능력을 확대하기 위해 추가 증설 방안을 검토",
+    "published_ago": "10시간 전",
+    "published_at": "2026-12-27T03:00:00+00:00",
+    "published_raw": "2026-12-27T03:00:00+00:00"
+  },
+  {
     "title": "무림SP, 패키징 산업 동반성장 이끌 디자인 인재 육성",
     "link": "https://www.mt.co.kr/industry/2026/12/27/2026122711304667986",
     "short_link": "mt.co.kr/industry/2026/12/27/2026122711304667986",
-    "summary": "친환경 특수지 전문기업 무림SP가 대한민국패키지디자인대전 대학생부문 수상자에게 장학금을 전달하며 미래 패키징 산업을 이끌 디자인 인재 육성에 적극적으로 나서는 방침",
-    "published_ago": "3시간 전",
+    "summary": "친환경 특수지 전문기업 무림SP가 대한민국패키지디자인대전에서 대학생 수상자에게 장학금을 전달하며 미래 패키징 산업을 이끌어갈 창의적인 디자인 인재 양성을 본격화",
+    "published_ago": "11시간 전",
     "published_at": "2026-12-27T02:33:18+00:00",
     "published_raw": "2026-12-27T02:33:18+00:00"
   },
@@ -90,11 +216,20 @@
     "published_raw": "2026-12-27T02:03:09+00:00"
   },
   {
+    "title": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다]",
+    "link": "https://www.ddaily.co.kr/page/view/2026122710265455869",
+    "short_link": "ddaily.co.kr/page/view/2026122710265455869",
+    "summary": "SK하이닉스가 1c 공정을 적용한 32GB 용량의 7세대 HBM4E 8단 개발을 완료하고 고객사 수요에 맞춰 조기 양산에 돌입했다고 발표",
+    "published_ago": "11시간 전",
+    "published_at": "2026-12-27T02:02:00+00:00",
+    "published_raw": "2026-12-27T02:02:00+00:00"
+  },
+  {
     "title": "전남광주 시민이 뽑은 최고 정책 호남 반도체 클러스터",
     "link": "https://www.yna.co.kr/view/AKR20261227023000054?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261227023000054",
-    "summary": "전남광주시가 시민과 전문가 8888명을 대상으로 진행한 올해의 베스트 10 정책 평가에서 호남권 반도체 클러스터 조성이 최고 정책으로 선정 발표",
-    "published_ago": "4시간 전",
+    "summary": "전남광주통합특별시는 시민과 전문가 8천888명의 평가를 거쳐 선정된 올해의 베스트 10 정책 가운데 호남권 반도체 클러스터가 최고 정책으로 뽑혔다고 발표",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-27T01:44:14+00:00",
     "published_raw": "2026-12-27T01:44:14+00:00"
   },
@@ -102,8 +237,8 @@
     "title": "내년 HBM '엔비디아 과반' 깨져…삼전닉스 7세대 경쟁 본격화(종합)",
     "link": "https://www.yna.co.kr/view/AKR20261226042751003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261226042751003",
-    "summary": "글로벌 고대역폭메모리 시장에서 엔비디아의 수요 비중이 내년에 50퍼센트를 밑돌 것으로 전망되는 가운데 삼성전자와 에스케이하이닉스의 7세대 제품 경쟁이 본격화",
-    "published_ago": "4시간 전",
+    "summary": "내년 글로벌 고대역폭메모리 시장에서 엔비디아의 수요 비중이 하락하고 삼성전자와 에스케이하이닉스의 7세대 제품을 둘러싼 주도권 경쟁이 본격화할 전망",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-27T01:39:24+00:00",
     "published_raw": "2026-12-27T01:39:24+00:00"
   },
@@ -111,8 +246,8 @@
     "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
     "link": "https://www.hani.co.kr/arti/economy/marketing/1293787.html",
     "short_link": "hani.co.kr/arti/economy/marketing/1293787.html",
-    "summary": "에스케이하이닉스가 고객 수요 증가에 대응하기 위해 7세대 고대역폭메모리인 HBM4E 8단 제품의 개발을 마치고 조기에 양산을 시작했다고 발표",
-    "published_ago": "4시간 전",
+    "summary": "SK하이닉스가 7세대 고대역폭메모리인 HBM4E 8단 제품의 개발을 완료하고 계획보다 일정을 앞당겨 양산에 착수하면서 글로벌 고객사들을 대상으로 시스템 최적화 작업을 본격화",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-27T01:29:00+00:00",
     "published_raw": "2026-12-27T01:29:00+00:00"
   },
@@ -129,8 +264,8 @@
     "title": "“HBM4E 8단 세계 첫 양산 시작”…SK하이닉스, AI 메모리 승부수",
     "link": "https://www.mk.co.kr/news/business/12243465",
     "short_link": "mk.co.kr/news/business/12243465",
-    "summary": "SK하이닉스가 세계 최초로 HBM4E 8단 제품 양산에 돌입해 차세대 인공지능 메모리 시장에서 고객 맞춤형 수요에 대응하며 주도권 확보를 본격화",
-    "published_ago": "4시간 전",
+    "summary": "SK하이닉스가 차세대 AI 메모리인 HBM4E 8단 제품의 개발을 완료하고 세계 최초로 양산에 돌입하여 고객 맞춤형 공급 전략을 본격화",
+    "published_ago": "12시간 전",
     "published_at": "2026-12-27T01:14:47+00:00",
     "published_raw": "2026-12-27T01:14:47+00:00"
   },
@@ -144,11 +279,20 @@
     "published_raw": "Sun, 27 Dec 2026 01:14:47 GMT"
   },
   {
+    "title": "SK하이닉스, 7세대 ‘HBM4E’… 삼성전자와 AI메모리 경쟁 격화",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUo1YTNKUlQ5c2xTSi1tUEgtelhkbFYyR2RVQ1JUd2RBTUtwYzV2d0k3WDlpNHFXMGh4Ukw2b2ZLdWNVV1ZlODQ1elVwVnF4MWY5RkxwZGV3Q0lFZHNaMk85SnpRTlh4WXJCSkdZSnF4UV9SaDRnSkpndHN0TkVnU011Z1h3dDct?oc=5&hl=ko&gl=KR&ceid=KR:ko",
+    "short_link": "news.google.com/rss/articles/CBMiiAFBVV95cUxQTUo1YTNKUlQ5c...",
+    "summary": "SK하이닉스가 7세대 HBM4E를 공개하며 삼성전자와의 인공지능 메모리 주도권 경쟁이 본격화",
+    "published_ago": "12시간 전",
+    "published_at": "2026-12-27T00:50:00+00:00",
+    "published_raw": "Sun, 27 Dec 2026 00:50:00 GMT"
+  },
+  {
     "title": "엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
     "link": "https://zdnet.co.kr/view/?no=20261226093239",
     "short_link": "zdnet.co.kr/view",
-    "summary": "엔비디아가 차세대 AI 반도체 베라 루빈의 판매 대신 임대 모델을 추진하고 미국이 첨단 반도체 수출통제 강화에 나서면서 국내 인프라 사업자의 투자 및 운영 구조에 미칠 영향을 검토",
-    "published_ago": "5시간 전",
+    "summary": "엔비디아가 차세대 GPU 판매를 대신해 임대 사업 모델을 추진하고 미국이 첨단 반도체 수출통제를 강화하면서 국내 AI 업계가 미칠 영향을 분석",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-27T00:31:58+00:00",
     "published_raw": "2026-12-27T00:31:58+00:00"
   },
@@ -162,11 +306,20 @@
     "published_raw": "2026-12-27T00:17:55+00:00"
   },
   {
+    "title": "SK하이닉스, 7세대 ‘HBM4E’ 조기 양산 돌입",
+    "link": "https://view.asiae.co.kr/article/2026122709175511215",
+    "short_link": "view.asiae.co.kr/article/2026122709175511215",
+    "summary": "SK하이닉스가 7세대 고대역폭메모리인 HBM4E 8단 제품의 조기 양산에 돌입해 글로벌 고객사에 대량 제공하고 공급을 확대할 계획",
+    "published_ago": "13시간 전",
+    "published_at": "2026-12-27T00:17:55+00:00",
+    "published_raw": "2026-12-27T00:17:55+00:00"
+  },
+  {
     "title": "SK하이닉스, HBM4E 양산 개시…'삼전닉스' 7세대 경쟁 본격화",
     "link": "https://www.mt.co.kr/industry/2026/12/27/2026122708473162083",
     "short_link": "mt.co.kr/industry/2026/12/27/2026122708473162083",
-    "summary": "에스케이하이닉스는 차세대 인공지능용 고대역폭메모리 7세대 제품의 개발을 완료하고 양산을 시작하여 삼성전자와의 시장 경쟁이 본격화할 것으로 전망",
-    "published_ago": "6시간 전",
+    "summary": "에스케이하이닉스는 에이아이용 고대역폭메모리 7세대 제품의 개발을 완료하고 양산을 시작하여 삼성전자와의 본격적인 시장 경쟁을 전망",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-27T00:11:42+00:00",
     "published_raw": "2026-12-27T00:11:42+00:00"
   },
@@ -174,8 +327,8 @@
     "title": "도미니카共, 정박중인 쿠바행 유조선과 디젤유 7만갤런 압류--AP",
     "link": "https://www.newsis.com/view/NISX20261227_0003924550",
     "short_link": "newsis.com/view/NISX20261227_0003924550",
-    "summary": "도미니카공화국이 쿠바로 향하던 중 정박 중이던 유조선과 디젤유 7만 갤런을 전격적으로 압류한 사실이 AP통신을 통해 확인",
-    "published_ago": "10분 전",
+    "summary": "도미니카공화국 당국이 자국 항구에 정박해 있던 쿠바행 유조선과 디젤유 7만 갤런을 전격적으로 압류한 사실이 AP통신을 통해 확인",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-27T00:08:44+00:00",
     "published_raw": "2026-12-27T00:08:44+00:00"
   },
@@ -183,8 +336,8 @@
     "title": "하이닉스맨에게 배우고 장비 직접 다룬다…반도체 인재 요람된 대학",
     "link": "https://www.newsis.com/view/NISX20261224_0003923618",
     "short_link": "newsis.com/view/NISX20261224_0003923618",
-    "summary": "서강대학교가 SK하이닉스 출신 교수진의 지도와 실제 장비 실습 환경을 구축하며 반도체 특성화 인재를 양성하는 주요 교육 기관으로 부각",
-    "published_ago": "6시간 전",
+    "summary": "서강대학교가 하이닉스 출신 교수진과 실제 장비 실습 교육을 통해 우수 반도체 인재를 양성하는 특성화 대학으로 본격화",
+    "published_ago": "13시간 전",
     "published_at": "2026-12-27T00:01:00+00:00",
     "published_raw": "2026-12-27T00:01:00+00:00"
   },
@@ -225,15 +378,6 @@
     "published_raw": "2026-12-26T23:44:16+00:00"
   },
   {
-    "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
-    "link": "https://www.etnews.com/20261227000005",
-    "short_link": "etnews.com/20261227000005",
-    "summary": "SK하이닉스가 인공지능 메모리 시장 주도권을 선점하기 위해 업계 최초로 고대역폭메모리인 HBM4E 8단 제품의 조기 양산에 돌입했다고 발표",
-    "published_ago": "35분 전",
-    "published_at": "2026-12-26T23:43:16+00:00",
-    "published_raw": "2026-12-26T23:43:16+00:00"
-  },
-  {
     "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mcDhVd2ZEcGhKeGxjZVo1SlhNSEtjMkFIWUVscVRBS0JQd2VkYzlaV1E5RWN2RjZuOWdwcGM5TlV6cl9HTjhWcDFOUFBSREhVWkhKcTBsU1VtODJtMVE?oc=5&hl=ko&gl=KR&ceid=KR:ko",
     "short_link": "news.google.com/rss/articles/CBMiXkFVX3lxTE5mcDhVd2ZEcGhKe...",
@@ -255,8 +399,8 @@
     "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란",
     "link": "https://zdnet.co.kr/view/?no=20261226153941",
     "short_link": "zdnet.co.kr/view",
-    "summary": "미국 인공지능 반도체 기업 세레브라스가 주력 칩의 실제 수명을 축소하고 은폐했다는 혐의로 투자자들에게 집단소송을 당한 것으로 확인",
-    "published_ago": "7시간 전",
+    "summary": "미국 인공지능 반도체 기업 세레브라스가 주력 칩의 실제 수명을 축소하고 은폐했다는 혐의로 투자자들로부터 집단소송을 당한 사실이 확인",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-26T23:00:02+00:00",
     "published_raw": "2026-12-26T23:00:02+00:00"
   },
@@ -264,8 +408,8 @@
     "title": "연고대 반도체 계약학과 10명 중 6명 등록 포기…서울대 의대 '0명'",
     "link": "https://www.newsis.com/view/NISX20261225_0003923926",
     "short_link": "newsis.com/view/NISX20261225_0003923926",
-    "summary": "종로학원의 수시 최초합격자 등록 현황 조사 결과 연세대와 고려대의 대기업 계약학과 합격자 중 과반수가 이탈한 것으로 분석",
-    "published_ago": "7시간 전",
+    "summary": "종로학원의 수시 최초합격자 등록 현황 분석에 따르면 연세대와 고려대의 대기업 계약학과 합격생 중 절반 이상이 등록을 포기한 것으로 확인",
+    "published_ago": "14시간 전",
     "published_at": "2026-12-26T23:00:00+00:00",
     "published_raw": "2026-12-26T23:00:00+00:00"
   },
@@ -273,8 +417,8 @@
     "title": "② 민형배 전남광주시장 \"반도체 산단, 호남차별 없앨 기회\"",
     "link": "https://www.yna.co.kr/view/AKR20261224114100054?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261224114100054",
-    "summary": "민형배 전남광주통합특별시장이 반도체 산업단지 조성이 현대사 속 호남의 사회적 차별과 경제적 수탈 구조를 근본적으로 전환할 수 있는 역사적인 첫 번째 기회라고 강조",
-    "published_ago": "8시간 전",
+    "summary": "민형배 전남광주통합특별시장이 반도체 산업단지 조성이 현대사 속에서 호남의 경제적 구조를 전환하는 결정적 기회가 될 것이라고 강조",
+    "published_ago": "15시간 전",
     "published_at": "2026-12-26T22:10:13+00:00",
     "published_raw": "2026-12-26T22:10:13+00:00"
   },
@@ -300,8 +444,8 @@
     "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
     "link": "https://www.yna.co.kr/view/AKR20261226042700003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261226042700003",
-    "summary": "내년 엔비디아의 HBM 수요 비중이 50%를 밑돌 것으로 전망되는 가운데 삼성전자가 HBM4E 양산을 앞세워 주도권 확보",
-    "published_ago": "9시간 전",
+    "summary": "내년 글로벌 HBM 시장에서 엔비디아의 수요 비중이 50퍼센트를 밑돌 것으로 전망되는 가운데 삼성전자가 차세대 제품인 HBM4E 양산을 앞세워 주도권 확보",
+    "published_ago": "16시간 전",
     "published_at": "2026-12-26T21:05:00+00:00",
     "published_raw": "2026-12-26T21:05:00+00:00"
   },
@@ -309,8 +453,8 @@
     "title": "9년 뒤 물량까지 예약…AI 반도체 ‘공장 쟁탈전’",
     "link": "https://www.dt.co.kr/article/12102458",
     "short_link": "dt.co.kr/article/12102458",
-    "summary": "인공지능 반도체 수요 급증으로 일본 이비덴의 2035년까지 기판 생산 물량이 대부분 예약되면서 고객사들이 증설 비용을 직접 부담하는 공급망 선점 경쟁이 본격화",
-    "published_ago": "9시간 전",
+    "summary": "인공지능 반도체 수요 급증으로 2035년까지의 기판 생산 물량이 대부분 예약되면서 고객사들이 증설 비용을 직접 부담하는 공급망 확보 경쟁이 가속",
+    "published_ago": "16시간 전",
     "published_at": "2026-12-26T21:00:09+00:00",
     "published_raw": "2026-12-26T21:00:09+00:00"
   },
