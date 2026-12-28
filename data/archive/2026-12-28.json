@@ -1,5 +1,149 @@
 [
   {
+    "title": "삼성 추격 속 SK하이닉스, '조기양산' 승부수…내년 HBM 시장 요동친다",
+    "link": "https://www.newsis.com/view/NISX20261228_0003925470",
+    "short_link": "newsis.com/view/NISX20261228_0003925470",
+    "summary": "삼성전자의 거센 추격을 받는 SK하이닉스가 고대역폭메모리 조기양산을 승부수로 내세우면서 내년 관련 시장이 크게 요동칠 것으로 예상",
+    "published_ago": "4분 전",
+    "published_at": "2026-12-28T02:34:24+00:00",
+    "published_raw": "2026-12-28T02:34:24+00:00"
+  },
+  {
+    "title": "‘가입은 쉽게, 탈퇴는 어렵게’ 공정위, 다크패턴 제동",
+    "link": "https://www.dt.co.kr/article/12102665",
+    "short_link": "dt.co.kr/article/12102665",
+    "summary": "공정거래위원회는 온라인 쇼핑몰에서 소비자의 회원 탈퇴와 계약 해지를 어렵게 만드는 눈속임 상술인 다크패턴 규제를 강화하기 위해 전자상거래법 소비자 보호 지침을 개정해 시행할 방침",
+    "published_ago": "5분 전",
+    "published_at": "2026-12-28T02:29:45+00:00",
+    "published_raw": "2026-12-28T02:29:45+00:00"
+  },
+  {
+    "title": "케이뱅크, 구로구 AI 데이터센터 신설…GPU 플랫폼 구축도",
+    "link": "https://www.yna.co.kr/view/AKR20261228072300002?section=industry/technology-science",
+    "short_link": "yna.co.kr/view/AKR20261228072300002",
+    "summary": "케이뱅크는 서울 구로구에 인공지능 전용 데이터센터를 신설하고 서비스별 연산 수요에 따라 자원을 유연하게 배분하기 위한 그래픽처리장치 플랫폼을 구축했다고 발표",
+    "published_ago": "14분 전",
+    "published_at": "2026-12-28T02:20:10+00:00",
+    "published_raw": "2026-12-28T02:20:10+00:00"
+  },
+  {
+    "title": "중국 반도체 붐, 2027년 메모리 가격과 AI 주문으로 정산 직면",
+    "link": "https://www.digitimes.com/news/a20261228PD206/2027-chipmakers-capacity-market-expansion.html",
+    "short_link": "digitimes.com/news/a20261228PD206/2027-chipmakers-capacity...",
+    "summary": "중국 반도체 제조사들이 대규모 증설을 추진하고 있으나 2027년 이후 공급 과잉과 수요 정체로 인해 리스크가 커질 것이라는 분석",
+    "published_ago": "45분 전",
+    "published_at": "2026-12-28T01:45:58+00:00",
+    "published_raw": "Mon, 28 Dec 2026 01:45:58 GMT"
+  },
+  {
+    "title": "구글과 아마존의 자체 AI 칩 양산으로 2027년 ASIC이 GPU 추월 전망",
+    "link": "https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html",
+    "short_link": "digitimes.com/news/a20261228PD203/google-2027-chips-amazon...",
+    "summary": "구글과 아마존의 자체 실리콘 생산 확대에 힘입어 2027년 고성능 AI 가속기 시장에서 주문형 반도체 출하량이 GPU를 처음으로 앞지를 것으로 전망",
+    "published_ago": "56분 전",
+    "published_at": "2026-12-28T01:35:02+00:00",
+    "published_raw": "Mon, 28 Dec 2026 01:35:02 GMT"
+  },
+  {
+    "title": "민형배 전남광주시장 \"새해 대한민국 반도체특별시 꿈을 현실로\"",
+    "link": "https://www.yna.co.kr/view/AKR20261228056100054?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261228056100054",
+    "summary": "민형배 전남광주시장은 새해를 맞아 상반기 설계 및 인허가를 거쳐 하반기 부지 공사에 착수하고 2029년 첫 팹 준공을 추진하며 반도체 특별시 조성을 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-28T01:30:11+00:00",
+    "published_raw": "2026-12-28T01:30:11+00:00"
+  },
+  {
+    "title": "텐센트, 자국산 AI 반도체 조달 확대…엔플레임과 2028년까지 공급 추진",
+    "link": "https://www.etnews.com/20261228000136",
+    "short_link": "etnews.com/20261228000136",
+    "summary": "텐센트가 미국의 대중 수출통제 강화에 대응하여 중국 AI 반도체 기업 엔플레임과 2028년까지 칩 납품을 보장받는 장기계약을 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-28T01:29:46+00:00",
+    "published_raw": "2026-12-28T01:29:46+00:00"
+  },
+  {
+    "title": "Albatron sees memory price hikes ease as consumer cost pressures drive K-shaped split in 2H26",
+    "link": "https://www.digitimes.com/news/a20261224PD232/price-2026-cost-albatron-training.html",
+    "short_link": "digitimes.com/news/a20261224PD232/price-2026-cost-albatron...",
+    "summary": "대만 IC 유통업체 알바트론이 AI 수요로 2026년 11월까지 역대 최고 매출을 기록했으나 하반기 소비자 비용 압박으로 메모리 가격 상승세가 완화됨을 분석",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-28T01:27:31+00:00",
+    "published_raw": "Mon, 28 Dec 2026 01:27:31 GMT"
+  },
+  {
+    "title": "Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices",
+    "link": "https://www.digitimes.com/news/a20261228PD204/samsung-2027-operating-profit-hbm-dram.html",
+    "short_link": "digitimes.com/news/a20261228PD204/samsung-2027-operating-p...",
+    "summary": "삼성전자가 HBM 계약 확대와 D램 가격 상승세를 바탕으로 2027년 영업이익을 580조 원으로 설정하고 실적 반등을 추진",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-28T01:21:00+00:00",
+    "published_raw": "Mon, 28 Dec 2026 01:21:00 GMT"
+  },
+  {
+    "title": "HannStar Display to invest US$44 million in new Singapore subsidiary",
+    "link": "https://www.digitimes.com/news/a20261227PD200/hannstouch-investment-panel-subsidiary-business.html",
+    "short_link": "digitimes.com/news/a20261227PD200/hannstouch-investment-pa...",
+    "summary": "대만의 중소형 패널 제조사인 한스타 디스플레이가 싱가포르에 전액 출자 자회사인 웰홀딩 싱가포르를 설립하기 위해 4400만 달러를 투입하기로 최종 결정하면서 자금 집행을 본격화",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-28T01:19:11+00:00",
+    "published_raw": "Mon, 28 Dec 2026 01:19:11 GMT"
+  },
+  {
+    "title": "엔비디아, 하드웨어 리스 사업 전환에 맞춰 싱가포르 사무소 확장",
+    "link": "https://www.digitimes.com/news/a20261228PD200/nvidia-hardware-sales-equipment-government.html",
+    "short_link": "digitimes.com/news/a20261228PD200/nvidia-hardware-sales-eq...",
+    "summary": "엔비디아가 해외 신흥 클라우드 사업자를 대상으로 서버 리스 방식을 추진하며 소유권을 유지하고 칩 유통 경로를 추적하기 위해 싱가포르 사무소를 확장하는 방침",
+    "published_ago": "1시간 전",
+    "published_at": "2026-12-28T00:39:11+00:00",
+    "published_raw": "Mon, 28 Dec 2026 00:39:11 GMT"
+  },
+  {
+    "title": "ST, PICadvanced 인수 완료…실리콘 포토닉스 설계·검증 역량 확보",
+    "link": "https://www.ddaily.co.kr/page/view/2026122809190432309",
+    "short_link": "ddaily.co.kr/page/view/2026122809190432309",
+    "summary": "에스티마이크로일렉트로닉스가 포르투갈 피아이씨어드밴스드 인수 절차를 최종 마무리하고 인공지능 데이터센터용 실리콘 포토닉스 설계와 검증 역량을 확보",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-28T00:19:00+00:00",
+    "published_raw": "2026-12-28T00:19:00+00:00"
+  },
+  {
+    "title": "대만 파운드리 AI 수요 집중 속 삼성전자의 TSMC 1.4나노 추격 계획",
+    "link": "https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html",
+    "short_link": "digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure...",
+    "summary": "인공지능 인프라 수요로 대만 파운드리 가동률이 상승하고 첨단 공정 확장이 이어지는 가운데 삼성전자가 1.4나노 공정으로 TSMC 추격을 추진",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-28T00:16:54+00:00",
+    "published_raw": "Mon, 28 Dec 2026 00:16:54 GMT"
+  },
+  {
+    "title": "일본 연구진, AI 칩 비용 절감하는 TSV 프리 메모리 적층 기술 개발",
+    "link": "https://www.digitimes.com/news/a20261224VL220/ai-chip-hbm-dram-technology-capacity.html",
+    "short_link": "digitimes.com/news/a20261224VL220/ai-chip-hbm-dram-technol...",
+    "summary": "도쿄대학교 연구진이 표준 D램 다이를 고대역폭 메모리에 적용해 인공지능 칩 제조 비용을 낮출 수 있는 48다이 메모리 적층 기술을 개발",
+    "published_ago": "2시간 전",
+    "published_at": "2026-12-27T23:42:29+00:00",
+    "published_raw": "Sun, 27 Dec 2026 23:42:29 GMT"
+  },
+  {
+    "title": "美트럼프 \"대중 반도체 수출통제 법안 서명 않겠다\"…발효는 허용",
+    "link": "https://zdnet.co.kr/view/?no=20261228082024",
+    "short_link": "zdnet.co.kr/view",
+    "summary": "트럼프 미국 대통령이 대중국 반도체 수출 규제 법안에 서명하지 않겠다고 밝히면서 중국과의 관계와 미국 농가에 미칠 부정적 영향으로 반도체 자체 생산이 가속할 전망",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-27T23:26:20+00:00",
+    "published_raw": "2026-12-27T23:26:20+00:00"
+  },
+  {
+    "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…거부권 행사는 안할 듯",
+    "link": "https://n.news.naver.com/mnews/article/030/0003501137",
+    "short_link": "n.news.naver.com/mnews/article/030/0003501137",
+    "summary": "도널드 트럼프 미국 대통령이 대중국 반도체 수출통제 강화법안에 서명하지 않겠다고 밝힌 가운데 거부권은 행사하지 않을 것으로 전망",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-27T22:40:18+00:00",
+    "published_raw": "2026-12-27T22:40:18+00:00"
+  },
+  {
     "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…거부권 행사는 안할 듯",
     "link": "https://www.etnews.com/20261228000015",
     "short_link": "etnews.com/20261228000015",
@@ -27,6 +171,15 @@
     "published_raw": "2026-12-27T22:25:08+00:00"
   },
   {
+    "title": "이재용 삼성전자 회장, 2655조원 결단…반도체 호황, 미래 투자로[올해의 CEO]",
+    "link": "https://n.news.naver.com/mnews/ranking/article/050/0000114973?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/050/0000114973",
+    "summary": "이재용 삼성전자 회장은 반도체 호황을 바탕으로 2655조원의 국내 중장기 투자와 사상 최대 규모의 인수합병을 통해 미래 성장동력 확보와 사업 다변화를 본격화",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-27T22:01:11+00:00",
+    "published_raw": "2026-12-27T22:01:11+00:00"
+  },
+  {
     "title": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권은 안 써 자동 발효 가능성",
     "link": "https://n.news.naver.com/mnews/article/138/0002253420",
     "short_link": "n.news.naver.com/mnews/article/138/0002253420",
@@ -39,8 +192,8 @@
     "title": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권은 안 써 자동 발효 가능성",
     "link": "https://www.ddaily.co.kr/page/view/2026122806441209488",
     "short_link": "ddaily.co.kr/page/view/2026122806441209488",
-    "summary": "도널드 트럼프 미국 대통령이 중국에 대한 반도체 수출통제를 강화하는 수출통제 현대화법에 서명하지 않겠다고 밝힌 가운데 거부권을 행사하지 않아 서명 없이 법이 발효될 가능성",
-    "published_ago": "1시간 전",
+    "summary": "도널드 트럼프 미국 대통령이 중국을 향한 첨단 반도체 수출통제를 강화하는 수출통제 현대화법에 서명하지 않겠다고 밝힌 가운데 거부권을 행사하지 않아 법안이 자동으로 발효될 가능성",
+    "published_ago": "4시간 전",
     "published_at": "2026-12-27T21:44:00+00:00",
     "published_raw": "2026-12-27T21:44:00+00:00"
   },
@@ -57,8 +210,8 @@
     "title": "SK하이닉스는 왜 일본에 입성하려 할까…어떤 메리트 있길래",
     "link": "https://www.newsis.com/view/NISX20261221_0003917627",
     "short_link": "newsis.com/view/NISX20261221_0003917627",
-    "summary": "SK하이닉스가 일본 시장에 진출하려는 이유와 현지에서 얻을 수 있는 사업적 메리트에 대한 업계의 관심이 지속",
-    "published_ago": "1시간 전",
+    "summary": "SK하이닉스가 일본 시장 진출을 모색하는 배경과 그에 따른 전략적 메리트에 업계의 이목이 집중",
+    "published_ago": "5시간 전",
     "published_at": "2026-12-27T21:00:00+00:00",
     "published_raw": "2026-12-27T21:00:00+00:00"
   },
@@ -75,8 +228,8 @@
     "title": "SK하이닉스, HBM4E 8단 조기양산",
     "link": "https://www.mt.co.kr/industry/2026/12/28/2026122718572763819",
     "short_link": "mt.co.kr/industry/2026/12/28/2026122718572763819",
-    "summary": "SK하이닉스가 차세대 AI 반도체 핵심 제품인 HBM4E 8단 개발을 완료하고 조기양산에 돌입해 내년 하반기 엔비디아의 차세대 AI 가속기에 적용할 계획",
-    "published_ago": "37분 전",
+    "summary": "에스케하이닉스가 차세대 인공지능 반도체인 에이치비엠포이 팔단 개발을 완료하고 조기양산에 돌입해 엔비디아의 차세대 가속기 적용을 추진",
+    "published_ago": "8시간 전",
     "published_at": "2026-12-27T18:05:00+00:00",
     "published_raw": "2026-12-27T18:05:00+00:00"
   },
@@ -84,10 +237,28 @@
     "title": "엄교섭 경기도의원, 용인반도체고 개교 앞두고 '통학·안전' 5억원 확보",
     "link": "https://www.etnews.com/20261228000011",
     "short_link": "etnews.com/20261228000011",
-    "summary": "내년 3월 개교를 앞둔 경기 용인반도체고의 원활한 통학 환경과 학생 안전을 위해 경기도의회가 통학버스 운영비와 안전관리 인력 배치 비용 등 총 5억원의 예산을 확보",
-    "published_ago": "6시간 전",
+    "summary": "경기도의회 교육행정위원회 엄교섭 부위원장이 내년 3월 개교를 앞둔 용인반도체고의 통학버스 운영과 학생 안전관리 지원을 위한 예산 5억원을 확보",
+    "published_ago": "10시간 전",
     "published_at": "2026-12-27T16:33:47+00:00",
     "published_raw": "2026-12-27T16:33:47+00:00"
+  },
+  {
+    "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+    "link": "https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html",
+    "short_link": "digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-...",
+    "summary": "TSMC가 2026년 첨단 공정과 패키징 기술을 바탕으로 파운드리 시장에서 압도적인 점유율을 기록하며 AI 칩 공급을 확대",
+    "published_ago": "10시간 전",
+    "published_at": "2026-12-27T16:05:00+00:00",
+    "published_raw": "Sun, 27 Dec 2026 16:05:00 GMT"
+  },
+  {
+    "title": "삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM0YwWjNGOXZ0Yl95VWNhNlpTS0p4OWVPXzdBRVB1c1NHTmR4d0cxaUxJWElqWGhsRk5QR0RhcmVzbzl5RGF0V1FCZy1UZEwtZExmd0t5SlZLcWlUTHBpY3FJTWE5Qkp1SEVCY1I5OHRWQ2VjLWZaSnJFMEp1WG9lT1F4SQ?oc=5&hl=ko&gl=KR&ceid=KR:ko",
+    "short_link": "news.google.com/rss/articles/CBMigwFBVV95cUxOM0YwWjNGOXZ0Y...",
+    "summary": "SK하이닉스가 삼성전자의 추격에 대응하기 위해 7세대 HBM4E의 조기 양산에 돌입하면서 내년 인공지능 메모리 시장의 주도권 경쟁이 본격화",
+    "published_ago": "10시간 전",
+    "published_at": "2026-12-27T15:31:00+00:00",
+    "published_raw": "Sun, 27 Dec 2026 15:31:00 GMT"
   },
   {
     "title": "용인 반도체에 양자·AI 더한다…용인산업진흥원, '융합기술' 육성에 첫발",
