@@ -1,10 +1,91 @@
 [
   {
+    "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+    "link": "https://www.yna.co.kr/view/AKR20270101032500003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20270101032500003",
+    "summary": "지난해 반도체 수출 호조에 힘입어 사상 처음으로 연간 수출 1조2천억달러에 육박한 가운데 인공지능 피크아웃 우려와 반도체 편중 현상 속에서 올해에도 이러한 상승세가 지속될지 주목",
+    "published_ago": "48분 전",
+    "published_at": "2027-01-01T02:14:45+00:00",
+    "published_raw": "2027-01-01T02:14:45+00:00"
+  },
+  {
+    "title": "반도체 호황에 지방재정 지도 변화…이천·용인·평택도 교부세 제외",
+    "link": "https://view.asiae.co.kr/article/2027010110052734532",
+    "short_link": "view.asiae.co.kr/article/2027010110052734532",
+    "summary": "반도체 호황으로 법인지방소득세가 증가하면서 이천과 용인 및 평택이 보통교부세 불교부단체로 새롭게 지정되어 지방재정 지도에 변화가 발생한 것으로 확인",
+    "published_ago": "1시간 전",
+    "published_at": "2027-01-01T01:05:27+00:00",
+    "published_raw": "2027-01-01T01:05:27+00:00"
+  },
+  {
+    "title": "'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
+    "link": "https://www.etnews.com/20270101000045",
+    "short_link": "etnews.com/20270101000045",
+    "summary": "챗GPT와 제미나이 등 주요 생성형 인공지능 서비스가 꼽은 올해 핫이슈로 AI 반도체 2차 패권전쟁과 피지컬 AI의 산업 현장 진입 등이 주목",
+    "published_ago": "2시간 전",
+    "published_at": "2027-01-01T00:54:18+00:00",
+    "published_raw": "2027-01-01T00:54:18+00:00"
+  },
+  {
+    "title": "반도체 208% 폭증에 작년 수출 1조1931억弗…세계 4강 눈앞(2보)",
+    "link": "https://www.newsis.com/view/NISX20270101_0003932140",
+    "short_link": "newsis.com/view/NISX20270101_0003932140",
+    "summary": "지난해 반도체 수출이 208퍼센트 폭증하면서 전체 수출액이 1조1931억 달러를 기록해 세계 4강 달성을 가속",
+    "published_ago": "2시간 전",
+    "published_at": "2027-01-01T00:19:20+00:00",
+    "published_raw": "2027-01-01T00:19:20+00:00"
+  },
+  {
+    "title": "12월 반도체 수출 745억달러…월간 첫 700억달러 돌파",
+    "link": "https://www.yna.co.kr/view/AKR20270101024900003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20270101024900003",
+    "summary": "지난 12월 반도체 수출액이 745억 달러를 기록하며 사상 최초로 월간 700억 달러 선을 넘어선 것으로 확인",
+    "published_ago": "2시간 전",
+    "published_at": "2027-01-01T00:04:57+00:00",
+    "published_raw": "2027-01-01T00:04:57+00:00"
+  },
+  {
+    "title": "작년 반도체 수출 5천342억달러로 208％↑…역대 최대",
+    "link": "https://www.yna.co.kr/view/AKR20270101025400003?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20270101025400003",
+    "summary": "지난해 반도체 수출액이 5천342억달러를 기록하며 208퍼센트 급증해 역대 최대 실적을 달성한 것으로 확인",
+    "published_ago": "2시간 전",
+    "published_at": "2027-01-01T00:04:39+00:00",
+    "published_raw": "2027-01-01T00:04:39+00:00"
+  },
+  {
+    "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+    "link": "https://n.news.naver.com/mnews/article/092/0002451557",
+    "short_link": "n.news.naver.com/mnews/article/092/0002451557",
+    "summary": "인공지능 활용 범위가 로봇과 자율주행 등 물리적 기기로 확대되면서 글로벌 칩 제조사들의 실시간 연산 및 전력 효율을 위한 반도체 확보전이 본격화될 전망",
+    "published_ago": "3시간 전",
+    "published_at": "2026-12-31T23:01:08+00:00",
+    "published_raw": "2026-12-31T23:01:08+00:00"
+  },
+  {
+    "title": "BNK금융, 국산 AI 반도체 탑재 서버 도입…AI 활용 확대",
+    "link": "https://www.yna.co.kr/view/AKR20261230108600051?section=industry/electronics",
+    "short_link": "yna.co.kr/view/AKR20261230108600051",
+    "summary": "BNK금융그룹은 퓨리오사AI의 국산 AI 반도체를 탑재한 서버를 금융권 최초로 도입하여 자체 AI 시스템을 구축하고 업무 전반에 인공지능 활용을 확대",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-31T23:00:04+00:00",
+    "published_raw": "2026-12-31T23:00:04+00:00"
+  },
+  {
+    "title": "BNK금융, 국산 AI 반도체 탑재 서버 도입…AI 활용 확대",
+    "link": "https://www.yna.co.kr/view/AKR20261230108600051?section=industry/technology-science",
+    "short_link": "yna.co.kr/view/AKR20261230108600051",
+    "summary": "BNK금융그룹이 퓨리오사AI의 레니게이드를 탑재한 서버를 도입하여 외부 인터넷과 분리된 자체 AI 시스템을 구축하고 금융 업무 전반에 걸친 인공지능 활용을 확대",
+    "published_ago": "4시간 전",
+    "published_at": "2026-12-31T23:00:04+00:00",
+    "published_raw": "2026-12-31T23:00:04+00:00"
+  },
+  {
     "title": "① 제조업 해킹 공포…반도체 공장 멈추면 시간당 1천억대 손실",
     "link": "https://www.yna.co.kr/view/AKR20261228126500003?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261228126500003",
-    "summary": "제조업을 향한 사이버 공격 위협이 고조되는 가운데 국내 수출과 생산을 이끄는 반도체 공장이 멈출 경우 시간당 1천억원대의 막대한 경제적 손실이 발생할 것이라는 분석",
-    "published_ago": "16분 전",
+    "summary": "제조업 전반으로 해킹 공포가 확산하는 가운데 국내 수출과 생산을 지탱하는 반도체 공장이 멈출 경우 시간당 1천억원대의 막대한 손실이 발생할 것이라는 분석",
+    "published_ago": "4시간 전",
     "published_at": "2026-12-31T22:13:00+00:00",
     "published_raw": "2026-12-31T22:13:00+00:00"
   },
@@ -12,8 +93,8 @@
     "title": "① 제조업 해킹 공포…반도체 공장 멈추면 시간당 1천억대 손실",
     "link": "https://www.yna.co.kr/view/AKR20261228126500003?section=industry/technology-science",
     "short_link": "yna.co.kr/view/AKR20261228126500003",
-    "summary": "제조업 분야에서 사이버 공격에 대한 우려가 커지는 가운데 반도체 공장이 가동을 멈출 경우 시간당 1천억 원대에 달하는 막대한 손실이 발생할 것이라는 분석",
-    "published_ago": "16분 전",
+    "summary": "제조업 전반에서 해킹 공포가 커지는 가운데 국내 반도체 공장이 사이버 공격으로 가동을 멈출 경우 시간당 1천억원대의 막대한 손실이 발생할 것이라는 분석",
+    "published_ago": "4시간 전",
     "published_at": "2026-12-31T22:13:00+00:00",
     "published_raw": "2026-12-31T22:13:00+00:00"
   },
@@ -27,11 +108,20 @@
     "published_raw": "2026-12-31T20:00:09+00:00"
   },
   {
-    "title": "SK하이닉스, AI 추론 효율성 향상을 위한 메모리 기술 혁신 추진",
+    "title": "숙련공 감각 심은 AI…하루 공정, 10분으로",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01371046648593456&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "전남 광양의 스테인리스 강관 제조기업 성원이 숙련공의 암묵지를 인공지능에 학습시켜 설비 조정 시간을 대폭 줄이고 자율제조 시스템을 통해 생산성을 높이는 목표",
+    "published_ago": "7시간 전",
+    "published_at": "2026-12-31T19:50:04+00:00",
+    "published_raw": "2026-12-31T19:50:04+00:00"
+  },
+  {
+    "title": "SK하이닉스, AI 추론 효율성 개선 위한 메모리 접근 기술 검토",
     "link": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
     "short_link": "digitimes.com/news/a20261228PD212/ai-inference-efficiency-...",
-    "summary": "AI 추론 시장 확대에 따라 SK하이닉스가 단순한 대역폭 확대를 넘어 시스템 기술 최적화를 통해 에너지 효율과 응답 시간을 개선할 전망",
-    "published_ago": "5시간 전",
+    "summary": "AI 추론 시장의 확대에 따라 고대역폭 메모리의 전력 효율성을 극대화하기 위해 시스템 기술 공동 최적화 등 차세대 설계 방식을 도입할 전망",
+    "published_ago": "9시간 전",
     "published_at": "2026-12-31T17:21:00+00:00",
     "published_raw": "Thu, 31 Dec 2026 17:21:00 GMT"
   },
