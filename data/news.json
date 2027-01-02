@@ -1,10 +1,19 @@
 [
   {
+    "title": "반도체까지 담보로…올해 AI 부채 조달 최대 9400억달러",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01148006648594112&mediaCodeNo=257",
+    "short_link": "edaily.co.kr/News/Read",
+    "summary": "인공지능 기업들의 투자 비용 감당을 위해 올해 반도체 담보 금융을 포함한 부채 조달 규모가 최대 9400억달러에 이를 것이라는 전망",
+    "published_ago": "1시간 전",
+    "published_at": "2027-01-02T20:00:03+00:00",
+    "published_raw": "2027-01-02T20:00:03+00:00"
+  },
+  {
     "title": "반도체 공급망 재정비의 시간",
     "link": "https://www.etnews.com/20261230000332",
     "short_link": "etnews.com/20261230000332",
-    "summary": "인공지능 수요와 수출 통제로 장비 리드타임이 길어짐에 따라 삼성전자와 에스케이하이닉스 등 국내 제조사들이 공급망 다변화와 국산화 투자를 본격화할 전망",
-    "published_ago": "11시간 전",
+    "summary": "인공지능 투자 확대에 따른 장비 병목 현상과 수출 통제 등 불확실성을 해소하기 위해 공급망 다변화와 국산화 투자가 필요하다는 분석",
+    "published_ago": "15시간 전",
     "published_at": "2027-01-02T06:00:00+00:00",
     "published_raw": "2027-01-02T06:00:00+00:00"
   },
@@ -12,8 +21,8 @@
     "title": "\"삼전·닉스 덕에 큰 수혜\"…日최대 반도체 전시회서 '시선 집중' [한일 경제협력, 새로운 미래로⑦]",
     "link": "https://www.newsis.com/view/NISX20261211_0003905165",
     "short_link": "newsis.com/view/NISX20261211_0003905165",
-    "summary": "도쿄빅사이트에서 개최된 일본 최대 규모의 반도체 전시회 현장에서 삼성전자와 SK하이닉스의 영향력으로 국내 장비 기업들이 큰 수혜를 입으며 주목",
-    "published_ago": "14시간 전",
+    "summary": "일본 도쿄에서 개최된 최대 규모의 반도체 전시회 세미콘 재팬 2026 현장에서 한국의 주요 반도체 기업들이 큰 수혜를 입으며 참관객들의 주목",
+    "published_ago": "18시간 전",
     "published_at": "2027-01-02T03:04:24+00:00",
     "published_raw": "2027-01-02T03:04:24+00:00"
   },
@@ -22,44 +31,44 @@
     "link": "https://www.etnews.com/20270102000029",
     "short_link": "etnews.com/20270102000029",
     "summary": "미국이 중국의 첨단 반도체 기술 접근을 차단하고 동맹국의 장비 수출과 기술지원을 제한하는 수출통제 강화 법안 시행을 앞두고 있어 미중 무역 갈등이 재점화될 전망",
-    "published_ago": "14시간 전",
+    "published_ago": "19시간 전",
     "published_at": "2027-01-02T02:36:40+00:00",
     "published_raw": "2027-01-02T02:36:40+00:00"
+  },
+  {
+    "title": "곽노정 SK하이닉스 사장 \"거안사위·초심불망 자세로 고객 맞춤형 AI 메모리 역량 강화\"",
+    "link": "https://www.ddaily.co.kr/page/view/2027010210245930269",
+    "short_link": "ddaily.co.kr/page/view/2027010210245930269",
+    "summary": "곽노정 SK하이닉스 사장이 2027년 신년사를 통해 기술 경쟁력 강화와 글로벌화 가속을 추진하며 고객 맞춤형 통합 인공지능 메모리 역량을 높이겠다고 강조",
+    "published_ago": "19시간 전",
+    "published_at": "2027-01-02T01:53:00+00:00",
+    "published_raw": "2027-01-02T01:53:00+00:00"
   },
   {
     "title": "호남 반도체산단 북측에 44만평 규모 배후도시 구상",
     "link": "https://www.yna.co.kr/view/AKR20261231122600054?section=industry/electronics",
     "short_link": "yna.co.kr/view/AKR20261231122600054",
-    "summary": "전남광주통합특별시는 호남권 반도체 첨단 국가산업단지 북측 확장부지인 44만평 규모의 부지에 주거와 교육 및 상업 기능을 갖춘 대규모 배후도시를 조성하는 구상을 추진",
-    "published_ago": "17시간 전",
+    "summary": "전남광주통합특별시는 호남권 반도체 첨단 국가산업단지 북측 확장부지에 대규모 주거와 교육 및 상업 시설을 갖춘 배후도시를 조성하는 구상을 추진",
+    "published_ago": "21시간 전",
     "published_at": "2027-01-02T00:03:01+00:00",
     "published_raw": "2027-01-02T00:03:01+00:00"
   },
   {
-    "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전' 치열 [CES 2027 프리뷰②]",
-    "link": "https://www.newsis.com/view/NISX20261230_0003929574",
-    "short_link": "newsis.com/view/NISX20261230_0003929574",
-    "summary": "삼성전자와 SK하이닉스가 연초 미국 라스베이거스에서 열리는 CES 2027 행사를 계기로 차세대 메모리 반도체 시장 선점을 위한 치열한 물밑 영업전을 본격화",
-    "published_ago": "19시간 전",
-    "published_at": "2027-01-01T21:36:24+00:00",
-    "published_raw": "2027-01-01T21:36:24+00:00"
+    "title": "\"미 정보기관들, 쿠바의 임박한 무인기 공격 계획 증거 제시 못 해\" AP",
+    "link": "https://n.news.naver.com/mnews/ranking/article/310/0000143186?ntype=RANKING",
+    "short_link": "n.news.naver.com/mnews/ranking/article/310/0000143186",
+    "summary": "미국 정보기관들이 의회 보고를 통해 쿠바가 잠재적 군사 행동에 대비해 무인기 개발을 가속하고 있으나 임박한 공격 계획의 증거는 제시하지 않았다고 AP통신이 분석",
+    "published_ago": "22시간 전",
+    "published_at": "2027-01-01T23:10:15+00:00",
+    "published_raw": "2027-01-01T23:10:15+00:00"
   },
   {
-    "title": "윤지원 SDT 대표 \"양자컴퓨터 분야 TSMC 될 것\"",
-    "link": "https://view.asiae.co.kr/article/enterprise-CEO/2026123112070839696",
-    "short_link": "view.asiae.co.kr/article/enterprise-CEO/202612311207083969...",
-    "summary": "국내 유일의 양자컴퓨터 제조기업인 SDT가 미국의 아이온큐와 협력해 아시아태평양 지역 위탁생산을 맡고 오는 2028년부터 본격 양산에 돌입할 계획",
-    "published_ago": "19시간 전",
-    "published_at": "2027-01-01T21:30:00+00:00",
-    "published_raw": "2027-01-01T21:30:00+00:00"
-  },
-  {
-    "title": "윤지원 SDT 대표 \"양자컴퓨터 분야 TSMC 될 것\"",
-    "link": "https://view.asiae.co.kr/article/2026123112070839696",
-    "short_link": "view.asiae.co.kr/article/2026123112070839696",
-    "summary": "국내 유일의 양자컴퓨터 제조기업인 SDT가 미국 아이온큐와 협력해 아시아태평양지역 위탁생산을 맡고 오는 2028년부터 본격적인 상업 생산에 돌입할 계획",
-    "published_ago": "19시간 전",
-    "published_at": "2027-01-01T21:30:00+00:00",
-    "published_raw": "2027-01-01T21:30:00+00:00"
+    "title": "對中 무역 4년 만에 흑자, 655억弗 역대 최대…반도체 빼면 적자",
+    "link": "https://www.newsis.com/view/NISX20270101_0003932290",
+    "short_link": "newsis.com/view/NISX20270101_0003932290",
+    "summary": "산업통상부는 대중국 무역이 4년 만에 흑자를 기록하며 역대 최대 규모인 655억 달러를 달성했다고 발표",
+    "published_ago": "23시간 전",
+    "published_at": "2027-01-01T22:16:24+00:00",
+    "published_raw": "2027-01-01T22:16:24+00:00"
   }
 ]
